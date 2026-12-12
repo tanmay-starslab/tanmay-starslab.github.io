@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Generated with tools/projects/build.py from tools/projects/mgii.html.in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    /* Theme before first paint, so the page never flashes the wrong one: the
+       visitor's own choice if they have made one (light, dark or midnight; a
+       "dark" stored before midnight existed is the new dark), otherwise their
+       system's (light -> light, dark -> dark). */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) { /* blocked storage */ }
+      if (t !== "light" && t !== "dark" && t !== "midnight") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>What do Mg II lines tell us about gas around galaxies? | Tanmay Singh</title>
+  <meta name="description" content="A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.">
+  <meta name="author" content="Tanmay Singh">
+  <link rel="canonical" href="https://tanmaysingh.uk/research/mgii/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tanmay Singh">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="What do Mg II lines tell us about gas around galaxies?">
+  <meta property="og:url" content="https://tanmaysingh.uk/research/mgii/">
+  <meta property="og:description" content="A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.">
+  <meta property="og:image" content="https://tanmaysingh.uk/research/mgii/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="What do Mg II lines tell us about gas around galaxies? — Tanmay Singh">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@TanmayS32807693">
+  <meta name="twitter:title" content="What do Mg II lines tell us about gas around galaxies?">
+  <meta name="twitter:description" content="A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.">
+  <meta name="twitter:image" content="https://tanmaysingh.uk/research/mgii/preview.jpg">
+  <meta name="twitter:image:alt" content="What do Mg II lines tell us about gas around galaxies? — Tanmay Singh">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "url": "https://tanmaysingh.uk/research/mgii/",
+      "headline": "What do Mg II lines tell us about gas around galaxies?",
+      "description": "A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.",
+      "inLanguage": "en",
+      "image": "https://tanmaysingh.uk/research/mgii/preview.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Tanmay Singh",
+        "url": "https://tanmaysingh.uk/"
+      }
+    }
+  </script>
+  <link rel="icon" href="/images/favicon/favicon-32.png">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <link rel="stylesheet" href="/assets/css/project.css?v=1">
+  <link rel="preload" href="/assets/fonts/plate-display-common.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plate-text-common.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/assets/js/theme-toggle.js?v=5" defer></script>
+  <script src="/assets/js/analytics.js?v=2" async></script>
+</head>
+<body class="project-page">
+  <header class="masthead">
+    <a href="/">Tanmay Singh</a>
+    <button type="button" class="theme-toggle"><span>Theme</span></button>
+  </header>
+  <main>
+    <article>
+      <a class="return" href="/#mgii">← Back to research</a>
+      <h1>What do Mg II lines tell us about gas around galaxies?</h1>
+      <p class="lead">A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.</p>
+
+      <p>When a quasar’s light passes through a cloud containing singly ionized magnesium, the cloud leaves two absorption lines in the spectrum. The pair is easy to recognise. Working out how the cloud got there is harder.</p>
+
+      <h2>A wind or a rotating disk?</h2>
+      <p>One possibility is that star formation in a nearby galaxy drove the gas out into its surroundings. Another is that we’re looking through a large rotating disk that’s drawing in fresh gas. In either case, an observer measures only the part of the motion along the line of sight.</p>
+      <p>I use the <a href="https://www.tng-project.org/">IllustrisTNG</a> and <a href="https://arxiv.org/abs/1901.10203">SIMBA</a> simulations to make mock quasar spectra. In a simulation I can trace a sightline back through the gas that produced the absorption. That gives me a way to ask which features of a spectrum can distinguish these two explanations.</p>
+      <p>There’s a related question further out in the halo. <a href="/research/kinematics/">Does the gas rotate with the galaxy?</a></p>
+    </article>
+  </main>
+  <footer>
+    <nav aria-label="More from Tanmay Singh">
+      <a href="/#publications">Publications</a>
+      <a href="/#notebook">Research notebook</a>
+    </nav>
+    <a href="mailto:tsingh65@asu.edu">tsingh65@asu.edu</a>
+  </footer>
+</body>
+</html>

@@ -23,7 +23,7 @@ Do not edit generated language HTML directly. The builder maintains marked
 `i18n:head`, `i18n:picker`, `i18n:note` and `i18n:script` blocks in both English
 pages. Existing English prose and other markup remain the source of truth.
 Keys of unchanged English strings remain stable. The current catalogue has
-353 entries, including runtime controls and contact-form messages.
+379 entries, including runtime controls and contact-form messages.
 
 ```sh
 python3 tools/i18n/extract.py --check
@@ -70,3 +70,16 @@ the text embedded in existing research-figure images.
 Translations received an automated content/terminology review and rendered
 browser checks; they have not been certified by independent native speakers.
 The English original remains available on every translated page.
+
+## Related pages and checks
+
+The five standalone [project articles](../projects/README.md) are English.
+The homepage summaries, direct links, notebook and controls are translated.
+For a paper or project update, regenerate the [bibliography](../publications/README.md)
+and project articles before building the catalogues and sitemap.
+
+Run `python3 tools/check_references.py` to check external URLs. It also runs
+on trusted pushes to master and manual workflow runs on that branch. A 404
+or 410 fails the job. Verify other warnings in a browser, since some sites
+block automated readers. Pull requests check local pages, links and assets
+without visiting external destinations.

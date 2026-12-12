@@ -51,7 +51,7 @@
   <meta property="og:locale:alternate" content="de_DE">
   <meta property="og:locale:alternate" content="ko_KR">
   <link href="/assets/css/i18n.css?v=3" rel="stylesheet">
-  <script>window.I18N = {"js.bibtex_copied": "BibTeX copiado al portapapeles", "js.bibtex_failed": "No se pudo copiar el BibTeX", "js.cite": "Citar", "js.cite_for": "Copiar BibTeX de {title}", "js.copied": "Copiado", "js.copy_failed": "Error al copiar", "js.form_captcha": "Complete primero el CAPTCHA.", "js.form_checking": "Comprobando su dirección de correo...", "js.form_disposable": "Use una dirección de correo que consulte habitualmente, para que pueda responderle.", "js.form_domain": "Ese dominio de correo no parece existir o no acepta mensajes. Revise la dirección.", "js.form_email": "Introduzca una dirección de correo válida para que pueda responderle.", "js.form_failed": "No se pudo enviar; también puede escribirme a {email}.", "js.form_mailapp": "Su aplicación de correo debería abrirse con el mensaje listo para enviar.", "js.form_name": "Por favor, indique su nombre.", "js.form_offline": "No se pudo enviar. Revise su conexión o escríbame a {email}.", "js.form_ratelimit": "Demasiados mensajes desde esta conexión. Inténtelo de nuevo dentro de una hora.", "js.form_sending": "Enviando...", "js.form_sent": "Gracias, su mensaje está en camino. Le responderé pronto.", "js.form_short": "Por favor, escriba un poco más en su mensaje.", "js.motion_system": "Tu sistema ya solicita reducir el movimiento.", "js.nav_close": "Cerrar menú", "js.nav_open": "Abrir menú", "js.new_tab": "Se abre en una pestaña nueva", "js.pubs_all": "Ver todas las publicaciones", "js.pubs_fewer": "Ver menos publicaciones", "js.read_less": "Leer menos", "js.read_more": "Leer más", "js.theme_button": "Tema: {current}. Cambiar a {next}.", "js.theme_current": "Tema: {name}", "js.theme_name_dark": "Oscuro", "js.theme_name_light": "Claro", "js.theme_name_midnight": "Medianoche", "js.this_paper": "este artículo"};</script>
+  <script>window.I18N = {"js.bibtex_copied": "BibTeX copiado al portapapeles", "js.bibtex_failed": "No se pudo copiar el BibTeX", "js.cite": "Citar", "js.cite_for": "Copiar BibTeX de {title}", "js.close": "Cerrar", "js.copied": "Copiado", "js.copy_failed": "Error al copiar", "js.form_captcha": "Complete primero el CAPTCHA.", "js.form_checking": "Comprobando su dirección de correo...", "js.form_disposable": "Use una dirección de correo que consulte habitualmente, para que pueda responderle.", "js.form_domain": "Ese dominio de correo no parece existir o no acepta mensajes. Revise la dirección.", "js.form_email": "Introduzca una dirección de correo válida para que pueda responderle.", "js.form_failed": "No se pudo enviar; también puede escribirme a {email}.", "js.form_mailapp": "Su aplicación de correo debería abrirse con el mensaje listo para enviar.", "js.form_name": "Por favor, indique su nombre.", "js.form_offline": "No se pudo enviar. Revise su conexión o escríbame a {email}.", "js.form_ratelimit": "Demasiados mensajes desde esta conexión. Inténtelo de nuevo dentro de una hora.", "js.form_sending": "Enviando...", "js.form_sent": "Gracias, su mensaje está en camino. Le responderé pronto.", "js.form_short": "Por favor, escriba un poco más en su mensaje.", "js.motion_system": "Tu sistema ya solicita reducir el movimiento.", "js.nav_close": "Cerrar menú", "js.nav_open": "Abrir menú", "js.new_tab": "Se abre en una pestaña nueva", "js.pubs_all": "Ver todas las publicaciones", "js.pubs_fewer": "Ver menos publicaciones", "js.read_less": "Leer menos", "js.read_more": "Leer más", "js.theme_button": "Tema: {current}. Cambiar a {next}.", "js.theme_current": "Tema: {name}", "js.theme_name_dark": "Oscuro", "js.theme_name_light": "Claro", "js.theme_name_midnight": "Medianoche", "js.this_paper": "este artículo", "js.zoom_in": "Acercar", "js.zoom_out": "Alejar"};</script>
   <!-- /i18n:head -->
 
   <!-- Link previews (Open Graph and X/Twitter). The card is a 1200x630
@@ -82,7 +82,7 @@
   <link rel="manifest" href="/images/favicon/site.webmanifest">
   <meta name="theme-color" content="#03050b">
   <link href="/assets/vendor/bootstrap-icons/bootstrap-icons-subset.css?v=1" rel="stylesheet">
-  <link href="/assets/css/site.css?v=1" rel="stylesheet">
+  <link href="/assets/css/site.css?v=2" rel="stylesheet">
   <link href="/assets/css/liquid-nav.css?v=3" rel="stylesheet">
   <link href="/assets/css/liquid-glass.css?v=1" rel="stylesheet">
   <link rel="preload" href="/assets/fonts/plate-display-common.woff2" as="font" type="font/woff2" crossorigin>
@@ -92,6 +92,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": "https://tanmaysingh.uk/#tanmay-singh",
     "name": "Tanmay Singh",
     "jobTitle": "Estudiante de doctorado",
     "description": "Estudiante de doctorado en Astrofísica en la Arizona State University que investiga la formación y evolución de galaxias.",
@@ -106,6 +107,7 @@
     "image": "https://tanmaysingh.uk/images/headshot_tanmay.jpeg",
     "mainEntityOfPage": "https://tanmaysingh.uk/",
     "sameAs": [
+      "https://orcid.org/0009-0001-5959-9105",
       "https://scholar.google.com/citations?user=Sfeb8fMAAAAJ&hl=en",
       "https://github.com/tanmay-starslab",
       "https://www.linkedin.com/in/tanmay-singh-21574a1aa/",
@@ -114,6 +116,9 @@
     ]
   }
   </script>
+  <!-- publications:schema -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ScholarlyArticle","name":"Analysis of Synthetic O VI Absorption Associated with Galaxy Groups in SIMBA and TNG50 Simulations","author":[{"@id":"https://tanmaysingh.uk/#tanmay-singh"},{"@type":"Person","name":"Sanchayeeta Borthakur"},{"@type":"Person","name":"Dylan Nelson"},{"@type":"Person","name":"Romeel Davé"},{"@type":"Person","name":"Tyler McCabe"}],"datePublished":"2026","genre":"Peer-reviewed articles","@id":"https://doi.org/10.3847/1538-4357/ae632b","url":"https://doi.org/10.3847/1538-4357/ae632b","identifier":"10.3847/1538-4357/ae632b","isPartOf":{"@type":"PublicationVolume","volumeNumber":"1003","isPartOf":{"@type":"Periodical","name":"The Astrophysical Journal"}},"pagination":"110"},{"@type":"ScholarlyArticle","name":"Site Quality Analysis for an Indian Submillimeter Telescope: A Reanalysis-based Approach","author":[{"@id":"https://tanmaysingh.uk/#tanmay-singh"},{"@type":"Person","name":"Mayuri Sathyanarayana Rao"},{"@type":"Person","name":"Ritoban Basu Thakur"}],"datePublished":"2026","genre":"Peer-reviewed articles","@id":"https://doi.org/10.3847/1538-3881/ae5e4e","url":"https://doi.org/10.3847/1538-3881/ae5e4e","identifier":"10.3847/1538-3881/ae5e4e","isPartOf":{"@type":"PublicationVolume","volumeNumber":"171","isPartOf":{"@type":"Periodical","name":"The Astronomical Journal"}},"pagination":"331"},{"@type":"ScholarlyArticle","name":"Scattering angle dependence of Fano resonance profiles in cold atomic collisions analyzed with the complex valued w parameter","author":[{"@id":"https://tanmaysingh.uk/#tanmay-singh"},{"@type":"Person","name":"Raj Aryan Singh"},{"@type":"Person","name":"Fumihiro Koike"},{"@type":"Person","name":"Masatomi Iizawa"},{"@type":"Person","name":"Yoshiro Azuma"}],"datePublished":"2026","genre":"Peer-reviewed articles","@id":"https://doi.org/10.1007/s12648-026-03956-2","url":"https://doi.org/10.1007/s12648-026-03956-2","identifier":"10.1007/s12648-026-03956-2","isPartOf":{"@type":"PublicationVolume","volumeNumber":"100","isPartOf":{"@type":"Periodical","name":"Indian Journal of Physics"}},"pagination":"2179–2187"},{"@type":"ScholarlyArticle","name":"Lighting Up the Circumgalactic Medium: Strong, Jet-aligned Hα Emission around Radio Galaxies","author":[{"@type":"Person","name":"Namrata Roy"},{"@type":"Person","name":"Sanchayeeta Borthakur"},{"@type":"Person","name":"Timothy Heckman"},{"@id":"https://tanmaysingh.uk/#tanmay-singh"}],"datePublished":"2026","genre":"Peer-reviewed articles","@id":"https://doi.org/10.3847/2041-8213/ae9cbd","url":"https://doi.org/10.3847/2041-8213/ae9cbd","identifier":"10.3847/2041-8213/ae9cbd","isPartOf":{"@type":"PublicationVolume","volumeNumber":"1009","isPartOf":{"@type":"Periodical","name":"The Astrophysical Journal Letters"}},"pagination":"L34"},{"@type":"ScholarlyArticle","name":"Revealing Cosmic Ecosystems with the Hubble Space Telescope in 2030s and Beyond","author":[{"@type":"Person","name":"Sanchayeeta Borthakur"},{"@id":"https://tanmaysingh.uk/#tanmay-singh"},{"@type":"Person","name":"David French"},{"@type":"Person","name":"Yakov Faerman"},{"@type":"Person","name":"Kate Rubin"},{"@type":"Person","name":"Brad Koplitz"},{"@type":"Person","name":"Rongmon Bordoloi"},{"@type":"Person","name":"Frances H. Cashman"},{"@type":"Person","name":"Matthew J. Hayes"},{"@type":"Person","name":"Yong Zheng"},{"@type":"Person","name":"Joseph N. Burchett"},{"@type":"Person","name":"Jane C. Charlton"},{"@type":"Person","name":"Hsiao-Wen Chen"},{"@type":"Person","name":"Andrew J. Fox"},{"@type":"Person","name":"Yucheng Guo"},{"@type":"Person","name":"Timothy M. Heckman"},{"@type":"Person","name":"Christopher J. Howk"},{"@type":"Person","name":"Sean D. Johnson"},{"@type":"Person","name":"Glenn G. Kacprzak"},{"@type":"Person","name":"Varsha P. Kulkarni"},{"@type":"Person","name":"Nicolas Lehner"},{"@type":"Person","name":"Sowgat Muzahid"},{"@type":"Person","name":"Namrata Roy"},{"@type":"Person","name":"Evan Scannapieco"},{"@type":"Person","name":"Jessica K. Werk"}],"datePublished":"2026","genre":"White papers and preprints","@id":"https://arxiv.org/abs/2606.11506","url":"https://arxiv.org/abs/2606.11506"},{"@type":"ScholarlyArticle","name":"Analysis of synthetic O VI absorption in galaxy groups of SIMBA and IllustrisTNG simulations","author":[{"@id":"https://tanmaysingh.uk/#tanmay-singh"},{"@type":"Person","name":"Sanchayeeta Borthakur"},{"@type":"Person","name":"Dylan Nelson"},{"@type":"Person","name":"Tyler McCabe"}],"datePublished":"2026","genre":"Conference abstracts","isPartOf":{"@type":"PublicationVolume","volumeNumber":"247","isPartOf":{"@type":"Periodical","name":"American Astronomical Society Meeting Abstracts"}},"pagination":"174.05"}]}</script>
+  <!-- /publications:schema -->
 
   <!-- =======================================================
   * Template Name: SnapFolio
@@ -220,11 +225,13 @@
           <li><a href="#home" class="active"><i class="bi bi-house navicon" aria-hidden="true"></i><span>Inicio</span></a></li>
           <li><a href="#about"><i class="bi bi-person navicon" aria-hidden="true"></i><span>Sobre mí</span></a></li>
           <li><a href="#research"><i class="bi bi-stars navicon" aria-hidden="true"></i><span>Investigación</span></a></li>
+          <li><a href="#notebook"><i class="bi bi-book navicon" aria-hidden="true"></i><span>Cuaderno de investigación</span></a></li>
           <li><a href="#past-projects"><i class="bi bi-grid-3x3-gap navicon" aria-hidden="true"></i><span>Proyectos anteriores</span></a></li>
           <li><a href="#publications"><i class="bi bi-journal-text navicon" aria-hidden="true"></i><span>Publicaciones</span></a></li>
           <li><a href="#talks"><i class="bi bi-mic navicon" aria-hidden="true"></i><span>Charlas</span></a></li>
           <li><a href="#recognition"><i class="bi bi-award navicon" aria-hidden="true"></i><span>Premios y servicio</span></a></li>
           <li><a href="#timeline"><i class="bi bi-diagram-3 navicon" aria-hidden="true"></i><span>Formación</span></a></li>
+          <li><a href="#teaching"><i class="bi bi-mortarboard-fill navicon" aria-hidden="true"></i><span>Docencia</span></a></li>
           <li><a href="#personal-interests"><i class="bi bi-compass navicon" aria-hidden="true"></i><span>Intereses personales</span></a></li>
           <li><a href="/es/useful-links.html"><i class="bi bi-link-45deg navicon" aria-hidden="true"></i><span>Enlaces útiles</span></a></li>
           <li><a href="#contact"><i class="bi bi-envelope navicon" aria-hidden="true"></i><span>Contacto</span></a></li>
@@ -285,8 +292,9 @@
         <div class="hero-shell">
           <div class="hero-copy reveal">
             <h1 id="hero-title">Tanmay Singh</h1>
-            <p class="hero-role">Estudiante de doctorado de cuarto año | Astrofísica</p>
-            <p class="hero-subtitle">¡Hola! Soy Tanmay, estudiante de doctorado en la <a href="https://sese.asu.edu/" target="_blank" rel="noopener">School of Earth and Space Exploration</a> de la <a href="https://www.asu.edu/" target="_blank" rel="noopener">Arizona State University</a>, bajo la dirección de la <a href="https://search.asu.edu/profile/3187334" target="_blank" rel="noopener">Prof. Sanchayeeta Borthakur</a>. Mis intereses de investigación abarcan, en general, la formación de galaxias y los procesos que influyen en su evolución, principalmente a través de simulaciones cosmológicas.</p>
+            <p class="hero-role"><span>Doctorando en Astrofísica</span> <a href="https://www.asu.edu/">Arizona State University</a></p>
+            <p class="hero-subtitle">Estudio el gas que rodea a las galaxias. ¿Cae hacia ellas, se aleja o gira con ellas? Uso simulaciones para ver cómo se reflejaría cada movimiento en el espectro de un cuásar lejano.</p>
+            <a class="explore-link" href="https://galaxies.tanmaysingh.uk/"><i class="bi bi-bullseye" aria-hidden="true"></i> <span>Explora el espectro simulado de un cuásar</span> <span aria-hidden="true">↗</span></a>
             <div class="hero-actions" role="group" aria-label="Acciones principales">
               <a class="btn btn-primary" href="/files/cv.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person" aria-hidden="true"></i> CV</a>
               <a class="btn btn-outline" href="#research"><i class="bi bi-stars" aria-hidden="true"></i>Investigación</a>
@@ -332,15 +340,40 @@
         <div class="about-panel reveal">
           <div class="about-text">
             <p>Antes de llegar a la ASU, obtuve el B.Tech en Ingeniería Física por el <a href="https://en.wikipedia.org/wiki/IIT_Delhi" target="_blank" rel="noopener">Indian Institute of Technology Delhi</a> en julio de 2023. También fui estudiante visitante en el <a href="https://en.wikipedia.org/wiki/Raman_Research_Institute" target="_blank" rel="noopener">Raman Research Institute</a> de Bangalore entre mayo y julio de 2022. Nací y crecí en <a href="https://en.wikipedia.org/wiki/Lucknow" target="_blank" rel="noopener">Lucknow, India</a>.</p>
-            <p>Mi investigación actual combina simulaciones cosmológicas y espectros sintéticos de absorción de cuásares para estudiar el gas asociado a galaxias y grupos de galaxias. También trabajo en la clasificación espectral probabilística de AGN y supernovas mediante <a href="https://bayesianlogic.github.io/" target="_blank" rel="noopener">lógica bayesiana</a>. Hay más información sobre los proyectos actuales en la <a href="#research">sección de investigación</a>, y sobre mis intereses fuera del ámbito académico en <a href="#personal-interests">Intereses personales</a>.</p>
+            <p>En ASU trabajo con la <a href="https://search.asu.edu/profile/3187334">profesora Sanchayeeta Borthakur</a> en el estudio del gas que rodea a las galaxias y del que hay en los grupos de galaxias.</p>
+            <p>También uso la <a href="https://bayesianlogic.github.io/">lógica bayesiana</a> para clasificar espectros de núcleos galácticos activos y supernovas.</p>
           </div>
           <dl class="fact-grid" aria-label="Datos breves">
             <div><dt>Puesto actual</dt><dd>Estudiante de doctorado en Astrofísica</dd></div>
             <div><dt>Institución</dt><dd>Arizona State University</dd></div>
-            <div><dt>Escuela</dt><dd>School of Earth and Space Exploration</dd></div>
+            <div><dt>Escuela</dt><dd><a href="https://sese.asu.edu/">School of Earth and Space Exploration</a></dd></div>
             <div><dt>Grado</dt><dd>B.Tech, Ingeniería Física, IIT Delhi</dd></div>
           </dl>
         </div>
+      </div>
+    </section>
+
+    <section id="result" class="section result" aria-labelledby="result-title">
+      <div class="container result-layout">
+        <div class="result-copy">
+          <a class="byline" href="https://doi.org/10.3847/1538-4357/ae632b">Singh et al. · ApJ 1003, 110</a>
+          <h2 id="result-title">¿Dónde está el O VI que falta?</h2>
+          <p>¿Con qué frecuencia detectamos absorción por oxígeno cinco veces ionizado a lo largo de una línea de visión que atraviesa un grupo de galaxias? Medí esa fracción en dos simulaciones y la comparé con las observaciones.</p>
+          <dl class="measurements" dir="ltr">
+            <div><dt>COS-IGrM</dt><dd>44 ± 5%</dd></div>
+            <div><dt>TNG50</dt><dd>20.6 ± 2.6%</dd></div>
+            <div><dt>SIMBA</dt><dd>6.0 ± 0.8%</dd></div>
+          </dl>
+          <p>Ambas simulaciones dan valores demasiado bajos. ¿Hay muy poco oxígeno en el gas o es menor la proporción que se encuentra en el estado de ionización adecuado?</p>
+          <a class="text-link" href="/research/ovi/" hreflang="en">Página del proyecto (en inglés)</a>
+        </div>
+        <figure class="result-figure">
+              <a class="figure-media" href="/images/research/ovi/ovi-coverfrac-1600.webp" target="_blank" rel="noopener" aria-label="Abrir la figura completa de la fracción de cobertura de O VI, con ambos paneles">
+                <img src="/images/research/ovi/ovi-coverfrac-top-800.webp" srcset="/images/research/ovi/ovi-coverfrac-top-800.webp 800w, /images/research/ovi/ovi-coverfrac-top-1600.webp 1600w" sizes="(min-width: 900px) 460px, 92vw" width="800" height="646" loading="lazy" decoding="async" alt="Fracción de cobertura de O VI frente a la masa del halo del grupo, en tres intervalos. En todos ellos, las medias de TNG50 (azul) y SIMBA (rojo) quedan por debajo de las observaciones rayadas de COS-IGrM; SIMBA da los valores más bajos.">
+              </a>
+              <figcaption>En todos los intervalos de masa de halo, los grupos simulados muestran O VI en menos líneas de visión que las observadas por COS-IGrM (rayado): TNG50 en azul, SIMBA en rojo.<span class="figure-credit">Figura 5 (panel superior), Singh et al. 2026, <a href="https://doi.org/10.3847/1538-4357/ae632b" target="_blank" rel="noopener">ApJ 1003, 110</a>; de <a href="https://arxiv.org/abs/2604.18808" target="_blank" rel="noopener">arXiv:2604.18808</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.</span>
+              </figcaption>
+            </figure>
       </div>
     </section>
 
@@ -350,8 +383,7 @@
           <h2 data-split id="research-title">Proyectos de investigación en curso</h2>
         </div>
 
-        <!-- Shown only while the desktop rail is live (html.rail-ready);
-             choreography.js fills the count and wires the arrows. -->
+        <!-- Numbered stops on the animated rail, titled project links in the stacked layout. -->
         <div class="rail-nav" role="group" aria-label="Proyectos de investigación">
           <button class="rail-nav-btn" type="button" data-rail="prev" aria-label="Proyecto anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
           <div class="rail-nav-meter">
@@ -362,11 +394,12 @@
         </div>
 
         <div class="research-grid">
-          <article class="research-card featured reveal">
-            <div class="card-glow" aria-hidden="true"></div>
-            <h3>Investigación del IGM y el CGM</h3>
+          <article id="mgii" class="research-card featured reveal">
+            <div class="glow-clip" aria-hidden="true"><div class="card-glow"></div></div>
+            <h3 id="mgii-title">Investigación del IGM y el CGM</h3>
+            <a class="project-link" href="/research/mgii/" hreflang="en" aria-describedby="mgii-title">Página del proyecto (en inglés)</a>
             <p>Los medios intergaláctico (IGM) y circungaláctico (CGM) condicionan cómo se forman y evolucionan las galaxias. Quiero entender qué relación tienen con las galaxias los absorbedores de Mg II que se observan en los espectros de cuásares de fondo.</p>
-            <p>A partir de espectros simulados de absorción de cuásares generados con simulaciones cosmológicas como <a href="https://www.tng-project.org/" target="_blank" rel="noopener">IllustrisTNG</a> y <a href="http://simba.roe.ac.uk/" target="_blank" rel="noopener">SIMBA</a>, estudio si estos absorbedores proceden de material expulsado por galaxias con formación estelar o de grandes discos en rotación que acretan gas sobre ellas.</p>
+            <p>A partir de espectros simulados de absorción de cuásares generados con simulaciones cosmológicas como <a href="https://www.tng-project.org/" target="_blank" rel="noopener">IllustrisTNG</a> y <a href="https://arxiv.org/abs/1901.10203" target="_blank" rel="noopener">SIMBA</a>, estudio si estos absorbedores proceden de material expulsado por galaxias con formación estelar o de grandes discos en rotación que acretan gas sobre ellas.</p>
             <div class="tag-cloud">
               <span>Absorbedores de Mg II</span>
               <span>IllustrisTNG</span>
@@ -375,10 +408,12 @@
             </div>
           </article>
 
-          <article class="research-card has-figure reveal">
+          <article id="ovi" class="research-card has-figure reveal">
             <div class="research-copy">
-              <h3>O VI en el medio intragrupo</h3>
-              <p>Comparo la absorción de O VI en espectros sintéticos de cuásares de 14 grupos de galaxias de cada una de las simulaciones <a href="https://www.tng-project.org/data/downloads/TNG50-1/" target="_blank" rel="noopener">TNG50</a> y <a href="http://simba.roe.ac.uk/" target="_blank" rel="noopener">SIMBA</a>, con 90,000 líneas de visión por grupo, con los datos del <a href="https://doi.org/10.3847/1538-4357/ac283c" target="_blank" rel="noopener">sondeo COS-IGrM</a>. Ambas simulaciones se quedan por debajo de la fracción de cobertura observada: 20.6&nbsp;&plusmn;&nbsp;2.6% en TNG50 y 6.0&nbsp;&plusmn;&nbsp;0.8% en SIMBA, frente al 44&nbsp;&plusmn;&nbsp;5% de COS-IGrM. Alrededor del 95% de los absorbedores simulados están ligados gravitacionalmente, y en TNG50 los más intensos se sitúan a menos de unos 200&nbsp;kpc de galaxias con formación estelar, algo que no se observa en SIMBA. Publiqué este trabajo como primer autor en <a href="https://doi.org/10.3847/1538-4357/ae632b" target="_blank" rel="noopener">The Astrophysical Journal</a>.</p>
+              <h3 id="ovi-title">O VI en el medio intragrupo</h3>
+              <a class="project-link" href="/research/ovi/" hreflang="en" aria-describedby="ovi-title">Página del proyecto (en inglés)</a>
+              <p>Comparo la absorción de O VI en espectros sintéticos de cuásares de 14 grupos de galaxias de cada una de las simulaciones <a href="https://www.tng-project.org/data/downloads/TNG50-1/" target="_blank" rel="noopener">TNG50</a> y <a href="https://arxiv.org/abs/1901.10203" target="_blank" rel="noopener">SIMBA</a>, con 90,000 líneas de visión por grupo, con los datos del <a href="https://doi.org/10.3847/1538-4357/ac283c" target="_blank" rel="noopener">sondeo COS-IGrM</a>. Ambas simulaciones se quedan por debajo de la fracción de cobertura observada: 20.6&nbsp;&plusmn;&nbsp;2.6% en TNG50 y 6.0&nbsp;&plusmn;&nbsp;0.8% en SIMBA, frente al 44&nbsp;&plusmn;&nbsp;5% de COS-IGrM.</p>
+              <p>Alrededor del 95% de los absorbedores simulados están ligados gravitacionalmente, y en TNG50 los más intensos se sitúan a menos de unos 200&nbsp;kpc de galaxias con formación estelar, algo que no se observa en SIMBA. Publiqué este trabajo como primer autor en <a href="https://doi.org/10.3847/1538-4357/ae632b" target="_blank" rel="noopener">The Astrophysical Journal</a>.</p>
               <div class="tag-cloud">
                 <span>TNG50</span>
                 <span>SIMBA</span>
@@ -397,9 +432,11 @@
             </figure>
           </article>
 
-          <article class="research-card reveal">
-            <h3>Clasificación espectral de AGN y supernovas</h3>
-            <p>Estoy desarrollando un modelo de lógica bayesiana contingente (<a href="https://bayesianlogic.github.io/" target="_blank" rel="noopener">BLOG</a>) que clasifica espectros de AGN y supernovas a partir de la detección, la anchura y los cocientes de sus líneas de emisión. El modelo incluye la atenuación por polvo y la variabilidad, y sus distribuciones a priori se basan en un sistema de ajuste e identificación de líneas que desarrollé. Por el camino escribí una extensión del lenguaje BLOG para VS Code, con resaltado de sintaxis, disponible en <a href="https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax" target="_blank" rel="noopener">VS Code Marketplace</a> y en <a href="https://github.com/tanmay-starslab/blog-syntax" target="_blank" rel="noopener">GitHub</a>. Trabajo en este proyecto con el <a href="https://sidsrivast.github.io/" target="_blank" rel="noopener">Prof. Siddharth Srivastava</a> y el <a href="https://search.asu.edu/profile/435640" target="_blank" rel="noopener">Dr. Rolf Jansen</a>.</p>
+          <article id="classification" class="research-card reveal">
+            <h3 id="classification-title">Clasificación espectral de AGN y supernovas</h3>
+            <a class="project-link" href="/research/classification/" hreflang="en" aria-describedby="classification-title">Página del proyecto (en inglés)</a>
+            <p>Estoy desarrollando un modelo de lógica bayesiana contingente (<a href="https://bayesianlogic.github.io/" target="_blank" rel="noopener">BLOG</a>) que clasifica espectros de AGN y supernovas a partir de la detección, la anchura y los cocientes de sus líneas de emisión. El modelo incluye la atenuación por polvo y la variabilidad, y sus distribuciones a priori se basan en un sistema de ajuste e identificación de líneas que desarrollé.</p>
+            <p>Por el camino escribí una extensión del lenguaje BLOG para VS Code, con resaltado de sintaxis, disponible en <a href="https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax" target="_blank" rel="noopener">VS Code Marketplace</a> y en <a href="https://github.com/tanmay-starslab/blog-syntax" target="_blank" rel="noopener">GitHub</a>. Trabajo en este proyecto con el <a href="https://sidsrivast.github.io/" target="_blank" rel="noopener">Prof. Siddharth Srivastava</a> y el <a href="https://search.asu.edu/profile/435640" target="_blank" rel="noopener">Dr. Rolf Jansen</a>.</p>
             <div class="tag-cloud">
               <span>BLOG</span>
               <span>AGN</span>
@@ -410,8 +447,9 @@
             </div>
           </article>
 
-          <article class="research-card reveal">
-            <h3>Cinemática del medio circungaláctico externo</h3>
+          <article id="kinematics" class="research-card reveal">
+            <h3 id="kinematics-title">Cinemática del medio circungaláctico externo</h3>
+            <a class="project-link" href="/research/kinematics/" hreflang="en" aria-describedby="kinematics-title">Página del proyecto (en inglés)</a>
             <p>Busco gas en corrotación y en contrarrotación en el medio circungaláctico externo de galaxias L*, mediante espectroscopía sintética a lo largo de líneas de visión en <a href="https://www.tng-project.org/data/downloads/TNG50-1/" target="_blank" rel="noopener">TNG50-1</a>. He generado unos 75,000 espectros sintéticos en Ly&alpha;, C&nbsp;II&nbsp;&lambda;1334 y Si&nbsp;III&nbsp;&lambda;1206, y ahora estoy clasificando su cinemática y evaluando las incertidumbres.</p>
             <div class="tag-cloud">
               <span>TNG50-1</span>
@@ -422,14 +460,52 @@
             </div>
           </article>
 
-          <article class="research-card explorer-card reveal">
-            <h3>Explorador de líneas de visión TNG50</h3>
+          <article id="explorer" class="research-card explorer-card reveal">
+            <h3 id="explorer-title">Explorador de líneas de visión TNG50</h3>
+            <a class="project-link" href="/research/explorer/" hreflang="en" aria-describedby="explorer-title">Página del proyecto (en inglés)</a>
             <p>Desarrollé esta herramienta para explorar espectros simulados de cuásares a través del CGM de una galaxia de <a href="https://www.tng-project.org/data/downloads/TNG50-1/" target="_blank" rel="noopener">TNG50</a>, con cualquier resolución de espectrógrafo y S/N.</p>
             <div class="card-actions">
               <a class="card-button" href="https://galaxies.tanmaysingh.uk/" target="_blank" rel="noopener"><i class="bi bi-bullseye" aria-hidden="true"></i>Abrir el explorador</a>
             </div>
           </article>
 
+        </div>
+      </div>
+    </section>
+
+    <section id="notebook" class="section notebook" aria-labelledby="notebook-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="notebook-title">Cuaderno de investigación</h2></div>
+        <div class="notes-layout">
+          <div>
+            <article id="resolution">
+              <h3>¿Una línea de absorción o dos?</h3>
+              <p>Dos nubes que se mueven a velocidades distintas pueden producir dos mínimos en un espectro. A baja resolución se confunden en uno solo. Prueba a cambiar la resolución en este modelo ilustrativo.</p>
+              <figure class="spectrum-demo" dir="ltr">
+                <svg viewBox="0 0 500 120" aria-hidden="true" focusable="false">
+                  <path d="M0 15H500M0 65H500M0 115H500" stroke="currentColor" stroke-opacity=".22" fill="none"/>
+                  <path data-spectrum d="M0 15H142C193 15 190 104 211 104S230 34 250 34 268 90 289 90 310 15 358 15H500" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                </svg>
+                <div hidden><label for="resolving-power">Poder de resolución</label> <output for="resolving-power">15,000</output>
+                  <input type="range" id="resolving-power" min="3000" max="45000" step="1000" value="15000">
+                </div>
+              </figure>
+              <a class="text-link" href="https://galaxies.tanmaysingh.uk/">Explora el espectro simulado de un cuásar</a>
+            </article>
+            <article id="covering-fraction">
+              <h3>¿Qué significa el 44 %?</h3>
+              <p>Imagina que observamos un grupo de galaxias a lo largo de 100 líneas de visión distintas. Una fracción de cobertura del 44 % significa que detectaríamos O VI en unas 44 de ellas. Nos indica con qué frecuencia vemos el ion. Medir la masa total de oxígeno es otra cuestión.</p>
+              <a class="text-link" href="https://doi.org/10.3847/1538-4357/ae632b">Singh et al. · ApJ 1003, 110</a>
+            </article>
+          </div>
+          <aside aria-labelledby="next-title">
+            <h3 id="next-title">Preguntas que investigo</h3>
+            <ul>
+              <li><a href="#mgii">¿Podemos usar el Mg II para distinguir el gas de un disco en rotación del de un viento galáctico?</a></li>
+              <li><a href="#kinematics">¿Hasta qué distancia de una galaxia podemos seguir viendo gas que gira con sus estrellas?</a></li>
+              <li><a href="#ovi">¿Por qué es tan poco frecuente el O VI en los grupos de galaxias simulados?</a></li>
+            </ul>
+          </aside>
         </div>
       </div>
     </section>
@@ -442,7 +518,7 @@
         </div>
 
         <div class="project-mosaic">
-          <article class="project-card large reveal">
+          <article id="hanle" class="project-card large reveal">
             <figure class="project-figure is-plot">
               <a class="figure-media" href="/images/research/site-quality/site-quality-main-1600.webp" target="_blank" rel="noopener" aria-label="Abrir a tamaño completo el mapa de vapor de agua de Ladakh">
                 <img src="/images/research/site-quality/site-quality-main-800.webp" srcset="/images/research/site-quality/site-quality-main-800.webp 800w, /images/research/site-quality/site-quality-main-1600.webp 1600w" sizes="(min-width: 821px) 480px, 92vw" width="800" height="673" loading="lazy" decoding="async" alt="Mapa de la meseta de Ladakh sobre relieve sombreado. Las burbujas sobre la malla de ERA5 indican la proporción de meses con PWV igual o inferior a 1 mm, hasta cerca del 23%; las más grandes y rojas se concentran en el noreste. Aparecen rotulados Site A, Site B, Leh, Merak y Hanle.">
@@ -464,7 +540,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article id="eclipse" class="project-card reveal">
             <figure class="project-figure is-photo">
               <a class="figure-media" href="https://www.eso.org/public/images/eso1822l/" target="_blank" rel="noopener" aria-label="Ver la imagen original del eclipse en el sitio de ESO">
                 <img src="/images/research/solar-corona/solar-corona-800.webp" srcset="/images/research/solar-corona/solar-corona-800.webp 800w, /images/research/solar-corona/solar-corona-1600.webp 1600w" sizes="(min-width: 821px) 560px, 92vw" width="800" height="450" loading="lazy" decoding="async" alt="El disco oscuro de la Luna cubre el Sol durante el eclipse total de 2017; una corona pálida de finos filamentos radiales y bucles se extiende hacia fuera, con pequeñas protuberancias rojas en el borde derecho.">
@@ -487,7 +563,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article id="qkd" class="project-card reveal">
             <figure class="project-figure is-photo">
               <a class="figure-media" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2136702" target="_blank" rel="noopener" aria-label="Leer el comunicado del Press Information Bureau sobre este experimento">
                 <img src="/images/research/qkd-lab/qkd-lab.webp" width="699" height="393" loading="lazy" decoding="async" alt="Vista nocturna del campus del IIT Delhi: un fino haz láser verde cruza el horizonte por encima de árboles y edificios iluminados, con un edificio de varias plantas en primer plano a la derecha.">
@@ -508,7 +584,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article id="solar-waves" class="project-card reveal">
             <figure class="project-figure is-photo">
               <a class="figure-media" href="https://noirlab.edu/public/images/NSO-DKIST-Gband1_yellow-CC/" target="_blank" rel="noopener" aria-label="Ver la imagen original de la granulación en el sitio de NOIRLab">
                 <img src="/images/research/solar-waves/solar-waves-800.webp" srcset="/images/research/solar-waves/solar-waves-800.webp 800w, /images/research/solar-waves/solar-waves-1600.webp 1600w" sizes="(min-width: 821px) 560px, 92vw" width="800" height="450" loading="lazy" decoding="async" alt="Primer plano de la superficie del Sol: celdas de convección brillantes e irregulares de unos 1,000 km de diámetro, separadas por estrechos canales oscuros, en falso color amarillo anaranjado.">
@@ -529,7 +605,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article id="fano" class="project-card reveal">
             <figure class="project-figure is-plot">
               <a class="figure-media" href="/images/research/fano/fano-main-1600.webp" target="_blank" rel="noopener" aria-label="Abrir a tamaño completo la figura del perfil de Fano">
                 <img src="/images/research/fano/fano-main-800.webp" srcset="/images/research/fano/fano-main-800.webp 800w, /images/research/fano/fano-main-1600.webp 1600w" sizes="(min-width: 821px) 540px, 92vw" width="800" height="656" loading="lazy" decoding="async" alt="El plano complejo, con la trayectoria que describe el parámetro w cuando el ángulo de dispersión va de 0 a 180 grados. Los recuadros a 36, 64, 89 y 132 grados muestran picos y valles de resonancia de formas distintas.">
@@ -561,24 +637,27 @@
           <h2 data-split id="publications-title">Publicaciones y resúmenes</h2>
         </div>
 
+        <!-- publications:list -->
         <div class="publication-tools reveal">
-          <a class="btn btn-primary" href="https://scholar.google.com/citations?user=Sfeb8fMAAAAJ&hl=en" target="_blank" rel="noopener">
-            <i class="bi bi-mortarboard" aria-hidden="true"></i> Google Scholar
-          </a>
+          <a href="https://scholar.google.com/citations?user=Sfeb8fMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://orcid.org/0009-0001-5959-9105" target="_blank" rel="noopener">ORCID</a>
+          <a href="https://ui.adsabs.harvard.edu/search/q=orcid%3A%220009-0001-5959-9105%22" target="_blank" rel="noopener">NASA ADS</a>
         </div>
-
         <div class="publication-list" id="publication-list">
-          <article class="publication-card reveal">
-            <h3>Analysis of synthetic O VI absorption associated with galaxy groups in SIMBA and TNG50 simulations</h3>
-            <div class="publication-meta"><span>2026</span><span>ApJ 1003, 110</span><span>Primer autor</span></div>
-            <p>T Singh, S Borthakur, D Nelson, R Dav&eacute;, T McCabe</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Sfeb8fMAAAAJ&citation_for_view=Sfeb8fMAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">Scholar</a>
-              <a class="chip-link" href="https://doi.org/10.3847/1538-4357/ae632b" target="_blank" rel="noopener">Revista</a>
-              <a class="chip-link" href="https://arxiv.org/abs/2604.18808" target="_blank" rel="noopener">arXiv</a>
-              <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
-            </div>
-            <template data-bibtex>@article{Singh2026ApJ,
+          <div class="publication-group">
+            <h3>Artículos revisados por pares</h3>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Analysis of Synthetic O VI Absorption Associated with Galaxy Groups in SIMBA and TNG50 Simulations</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">ApJ 1003, 110</span><span>Primer autor</span></div>
+              <p lang="en" dir="ltr"><strong>T Singh</strong>, S Borthakur, D Nelson, R Davé, T McCabe</p>
+              <div class="publication-actions">
+                <a href="https://doi.org/10.3847/1538-4357/ae632b" target="_blank" rel="noopener">Revista</a>
+                <a href="https://arxiv.org/abs/2604.18808" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=identifier%3A%2210.3847%2F1538-4357%2Fae632b%22" target="_blank" rel="noopener">NASA ADS</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Sfeb8fMAAAAJ&amp;citation_for_view=Sfeb8fMAAAAJ:2osOgNQ5qMEC" target="_blank" rel="noopener">Scholar</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@article{Singh2026ApJ,
   author        = {Singh, Tanmay and Borthakur, Sanchayeeta and Nelson, Dylan and Dav{\'e}, Romeel and McCabe, Tyler},
   title         = {{Analysis of Synthetic O VI Absorption Associated with Galaxy Groups in SIMBA and TNG50 Simulations}},
   journal       = {The Astrophysical Journal},
@@ -592,19 +671,19 @@
   archivePrefix = {arXiv},
   primaryClass  = {astro-ph.GA}
 }</template>
-          </article>
-
-          <article class="publication-card reveal">
-            <h3>Site Quality Analysis for an Indian Submillimeter Telescope: A Reanalysis-Based Approach</h3>
-            <div class="publication-meta"><span>2026</span><span>AJ 171, 331</span><span>Primer autor</span></div>
-            <p>T Singh, M Sathyanarayana Rao, R Basu Thakur</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Sfeb8fMAAAAJ&citation_for_view=Sfeb8fMAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Scholar</a>
-              <a class="chip-link" href="https://doi.org/10.3847/1538-3881/ae5e4e" target="_blank" rel="noopener">Revista</a>
-              <a class="chip-link" href="https://arxiv.org/abs/2604.13487" target="_blank" rel="noopener">arXiv</a>
-              <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
-            </div>
-            <template data-bibtex>@article{Singh2026AJ,
+            </article>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Site Quality Analysis for an Indian Submillimeter Telescope: A Reanalysis-based Approach</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">AJ 171, 331</span><span>Primer autor</span></div>
+              <p lang="en" dir="ltr"><strong>T Singh</strong>, M Sathyanarayana Rao, R Basu Thakur</p>
+              <div class="publication-actions">
+                <a href="https://doi.org/10.3847/1538-3881/ae5e4e" target="_blank" rel="noopener">Revista</a>
+                <a href="https://arxiv.org/abs/2604.13487" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=identifier%3A%2210.3847%2F1538-3881%2Fae5e4e%22" target="_blank" rel="noopener">NASA ADS</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Sfeb8fMAAAAJ&amp;citation_for_view=Sfeb8fMAAAAJ:9yKSN-GCB0IC" target="_blank" rel="noopener">Scholar</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@article{Singh2026AJ,
   author        = {Singh, Tanmay and Sathyanarayana Rao, Mayuri and Basu Thakur, Ritoban},
   title         = {{Site Quality Analysis for an Indian Submillimeter Telescope: A Reanalysis-based Approach}},
   journal       = {The Astronomical Journal},
@@ -618,19 +697,19 @@
   archivePrefix = {arXiv},
   primaryClass  = {astro-ph.IM}
 }</template>
-          </article>
-
-          <article class="publication-card reveal">
-            <h3>Scattering angle dependence of Fano resonance profiles in cold atomic collisions analyzed with the complex valued <i>w</i> parameter</h3>
-            <div class="publication-meta"><span>2026</span><span>Indian J. Phys. 100, 2179&ndash;2187</span><span>Primer autor</span></div>
-            <p>T Singh, RA Singh, F Koike, M Iizawa, Y Azuma</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Sfeb8fMAAAAJ&citation_for_view=Sfeb8fMAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Scholar</a>
-              <a class="chip-link" href="https://doi.org/10.1007/s12648-026-03956-2" target="_blank" rel="noopener">Revista</a>
-              <a class="chip-link" href="https://arxiv.org/abs/2507.17674" target="_blank" rel="noopener">arXiv</a>
-              <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
-            </div>
-            <template data-bibtex>@article{Singh2026IJPhys,
+            </article>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Scattering angle dependence of Fano resonance profiles in cold atomic collisions analyzed with the complex valued <i>w</i> parameter</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">Indian J. Phys. 100, 2179–2187</span><span>Primer autor</span></div>
+              <p lang="en" dir="ltr"><strong>T Singh</strong>, RA Singh, F Koike, M Iizawa, Y Azuma</p>
+              <div class="publication-actions">
+                <a href="https://doi.org/10.1007/s12648-026-03956-2" target="_blank" rel="noopener">Revista</a>
+                <a href="https://arxiv.org/abs/2507.17674" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=identifier%3A%2210.1007%2Fs12648-026-03956-2%22" target="_blank" rel="noopener">NASA ADS</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Sfeb8fMAAAAJ&amp;citation_for_view=Sfeb8fMAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Scholar</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@article{Singh2026IJPhys,
   author        = {Singh, Tanmay and Singh, Raj Aryan and Koike, Fumihiro and Iizawa, Masatomi and Azuma, Yoshiro},
   title         = {{Scattering angle dependence of Fano resonance profiles in cold atomic collisions analyzed with the complex valued $w$ parameter}},
   journal       = {Indian Journal of Physics},
@@ -644,18 +723,18 @@
   archivePrefix = {arXiv},
   primaryClass  = {physics.atom-ph}
 }</template>
-          </article>
-
-          <article class="publication-card reveal">
-            <h3>Lighting up the circumgalactic medium: strong, jet-aligned H&alpha; emission around radio galaxies</h3>
-            <div class="publication-meta"><span>2026</span><span>ApJL 1009, L34</span><span>Coautor</span></div>
-            <p>N Roy, S Borthakur, T Heckman, T Singh</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://doi.org/10.3847/2041-8213/ae9cbd" target="_blank" rel="noopener">Revista</a>
-              <a class="chip-link" href="https://arxiv.org/abs/2606.30088" target="_blank" rel="noopener">arXiv</a>
-              <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
-            </div>
-            <template data-bibtex>@article{Roy2026ApJL,
+            </article>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Lighting Up the Circumgalactic Medium: Strong, Jet-aligned Hα Emission around Radio Galaxies</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">ApJL 1009, L34</span><span>Coautor</span></div>
+              <p lang="en" dir="ltr">N Roy, S Borthakur, T Heckman, <strong>T Singh</strong></p>
+              <div class="publication-actions">
+                <a href="https://doi.org/10.3847/2041-8213/ae9cbd" target="_blank" rel="noopener">Revista</a>
+                <a href="https://arxiv.org/abs/2606.30088" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=identifier%3A%2210.3847%2F2041-8213%2Fae9cbd%22" target="_blank" rel="noopener">NASA ADS</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@article{Roy2026ApJL,
   author        = {Roy, Namrata and Borthakur, Sanchayeeta and Heckman, Timothy and Singh, Tanmay},
   title         = {{Lighting Up the Circumgalactic Medium: Strong, Jet-aligned H$\alpha$ Emission around Radio Galaxies}},
   journal       = {The Astrophysical Journal Letters},
@@ -669,17 +748,20 @@
   archivePrefix = {arXiv},
   primaryClass  = {astro-ph.GA}
 }</template>
-          </article>
-
-          <article class="publication-card reveal">
-            <h3>Revealing cosmic ecosystems with the Hubble Space Telescope in 2030s and beyond</h3>
-            <div class="publication-meta"><span>2026</span><span>White paper, HST STScI call</span><span>Segundo autor</span></div>
-            <p>S Borthakur, T Singh, D French, et al.</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://arxiv.org/abs/2606.11506" target="_blank" rel="noopener">arXiv</a>
-              <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
-            </div>
-            <template data-bibtex>@misc{Borthakur2026HST,
+            </article>
+          </div>
+          <div class="publication-group">
+            <h3>Libros blancos y prepublicaciones</h3>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Revealing Cosmic Ecosystems with the Hubble Space Telescope in 2030s and Beyond</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">White paper, HST STScI call</span><span>Segundo autor</span></div>
+              <p lang="en" dir="ltr">S Borthakur, <strong>T Singh</strong>, D French, et al.</p>
+              <div class="publication-actions">
+                <a href="https://arxiv.org/abs/2606.11506" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://ui.adsabs.harvard.edu/search/q=identifier%3A%22arXiv%3A2606.11506%22" target="_blank" rel="noopener">NASA ADS</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@misc{Borthakur2026HST,
   author        = {Borthakur, Sanchayeeta and Singh, Tanmay and French, David and Faerman, Yakov and Rubin, Kate and Koplitz, Brad and Bordoloi, Rongmon and Cashman, Frances H. and Hayes, Matthew J. and Zheng, Yong and Burchett, Joseph N. and Charlton, Jane C. and Chen, Hsiao-Wen and Fox, Andrew J. and Guo, Yucheng and Heckman, Timothy M. and Howk, Christopher J. and Johnson, Sean D. and Kacprzak, Glenn G. and Kulkarni, Varsha P. and Lehner, Nicolas and Muzahid, Sowgat and Roy, Namrata and Scannapieco, Evan and Werk, Jessica K.},
   title         = {{Revealing Cosmic Ecosystems with the Hubble Space Telescope in 2030s and Beyond}},
   year          = {2026},
@@ -688,17 +770,31 @@
   primaryClass  = {astro-ph.IM},
   url           = {https://arxiv.org/abs/2606.11506}
 }</template>
-          </article>
-
-          <article class="publication-card reveal">
-            <h3>Analysis of synthetic O VI absorption in galaxy groups of SIMBA and IllustrisTNG simulations</h3>
-            <div class="publication-meta"><span>2026</span><span>American Astronomical Society Meeting Abstracts 247, 174.05</span></div>
-            <p>T Singh, S Borthakur, D Nelson, T McCabe</p>
-            <div class="publication-actions">
-              <a class="chip-link" href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Sfeb8fMAAAAJ&citation_for_view=Sfeb8fMAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Scholar</a>
-            </div>
-          </article>
+            </article>
+          </div>
+          <div class="publication-group">
+            <h3>Resúmenes de congresos</h3>
+            <article class="publication-card reveal">
+              <h4 lang="en" dir="ltr">Analysis of synthetic O VI absorption in galaxy groups of SIMBA and IllustrisTNG simulations</h4>
+              <div class="publication-meta"><span>2026</span><span dir="ltr">American Astronomical Society Meeting Abstracts 247, 174.05</span><span>Primer autor</span></div>
+              <p lang="en" dir="ltr"><strong>T Singh</strong>, S Borthakur, D Nelson, T McCabe</p>
+              <div class="publication-actions">
+                <a href="https://ui.adsabs.harvard.edu/search/q=title%3A%22Analysis%20of%20synthetic%20O%20VI%20absorption%20in%20galaxy%20groups%20of%20SIMBA%20and%20IllustrisTNG%20simulations%22" target="_blank" rel="noopener">NASA ADS</a>
+                <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=Sfeb8fMAAAAJ&amp;citation_for_view=Sfeb8fMAAAAJ:d1gkVwhDpl0C" target="_blank" rel="noopener">Scholar</a>
+                <button class="chip-link chip-cite" type="button" data-cite hidden><i class="bi bi-quote" aria-hidden="true"></i> <span data-cite-label>Citar</span></button>
+              </div>
+              <template data-bibtex>@inproceedings{Singh2026AAS,
+  author        = {Singh, Tanmay and Borthakur, Sanchayeeta and Nelson, Dylan and McCabe, Tyler},
+  title         = {{Analysis of synthetic O VI absorption in galaxy groups of SIMBA and IllustrisTNG simulations}},
+  booktitle     = {American Astronomical Society Meeting Abstracts},
+  year          = {2026},
+  volume        = {247},
+  pages         = {174.05}
+}</template>
+            </article>
+          </div>
         </div>
+        <!-- /publications:list -->
 
         <!-- Phones only, and only once publications.js runs: without scripting
              the button stays hidden and every card stays visible. -->
@@ -890,6 +986,12 @@
           </article>
         </div>
 
+      </div>
+    </section>
+
+    <section id="teaching" class="section teaching" aria-labelledby="teaching-title">
+      <div class="container">
+        <div class="section-heading"><h2 id="teaching-title">Docencia</h2></div>
         <div class="teaching-panel reveal">
           <div>
             <h3>AST 531: Graduate Galaxies &amp; Cosmology</h3>
@@ -926,13 +1028,9 @@
             <span><i class="bi bi-stars" aria-hidden="true"></i>Astrofotografía</span>
           </div>
           <div class="personal-copy">
-            <p>Fuera del ámbito académico, tengo intereses muy diversos que me mantienen activo e inspirado. Uno de mis pasatiempos favoritos es el ajedrez. Me encantará conectar con quien también juegue en chess.com; mi usuario es <a href="https://www.chess.com/member/voyager972" target="_blank" rel="noopener">Voyager972</a>. Leer es otra de mis pasiones, sobre todo divulgación científica y no ficción.</p>
-
-            <p>Me interesan mucho la geopolítica y la geografía. La música y el canto también ocupan un lugar importante en mi vida; disfruto especialmente de los gazales, la música sufí y las canciones hindi antiguas.</p>
-
-            <p>También me interesa la astrofotografía y aspiro a captar la belleza del cielo nocturno. Aunque todavía no he podido dedicarle tanto tiempo como quisiera, sigue siendo un objetivo que espero desarrollar en el futuro.</p>
-
-            <p>Gracias por visitar mi página. No dude en escribirme si comparte intereses similares o simplemente quiere ponerse en contacto.</p>
+            <p>Juego al ajedrez en Chess.com como <a href="https://www.chess.com/member/voyager972">Voyager972</a>. ¡Rétame a una partida!</p>
+            <p>Me gusta cantar y escuchar gazales, música sufí y canciones antiguas en hindi. Leo libros de divulgación científica y de no ficción, y me interesan la geografía y la geopolítica.</p>
+            <p>Me gustaría dedicar más tiempo a fotografiar el cielo nocturno.</p>
           </div>
         </div>
       </div>
@@ -1019,7 +1117,7 @@
   <!-- Deferred scripts execute in order. Decide the device budget before the sky starts. -->
   <script src="/assets/js/perf-tier.js?v=6" defer></script>
   <script src="/assets/js/theme-toggle.js?v=5" defer></script>
-  <script src="/assets/js/snapfolio-astro.js?v=9" defer></script>
+  <script src="/assets/js/snapfolio-astro.js?v=10" defer></script>
   <!-- Before plate-field.js: it reads the visit seed cosmos.js sets. -->
   <script src="/assets/js/cosmos.js?v=9" defer></script>
   <script src="/assets/js/warp.js?v=6" defer></script>
@@ -1028,9 +1126,11 @@
   <!-- Before choreography.js: the cards must have their phone height before
        ScrollTrigger measures the page. -->
   <script src="/assets/js/card-read-more.js?v=3" defer></script>
-  <script src="/assets/js/publications.js?v=2" defer></script>
+  <script src="/assets/js/research-controls.js?v=1" defer></script>
+  <script src="/assets/js/spectrum-demo.js?v=1" defer></script>
+  <script src="/assets/js/publications.js?v=3" defer></script>
   <script src="/assets/js/liquid-nav.js?v=2" defer></script>
-  <script src="/assets/js/liquid-glass.js?v=1" defer></script>
+  <script src="/assets/js/liquid-glass.js?v=2" defer></script>
   <!-- i18n:script -->
   <script src="/assets/js/i18n.js?v=3" defer></script>
   <!-- /i18n:script -->
@@ -1038,7 +1138,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js" defer></script>
-  <script src="/assets/js/choreography.js?v=13" defer></script>
+  <script src="/assets/js/choreography.js?v=14" defer></script>
 </body>
 
 </html>

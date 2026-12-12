@@ -1,5 +1,6 @@
 name: Multilingual site checks
 on:
+  workflow_dispatch:
   pull_request:
   push:
     branches: [master]
@@ -10,6 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Check publications and project pages
+        run: |
+          python3 tools/publications/build.py --check
+          python3 tools/projects/build.py --check
       - name: Check shared stylesheet
         run: python3 tools/build_css.py --check
       - name: Check catalogues and generated pages
@@ -20,6 +25,14 @@ jobs:
           python3 -m unittest discover -s tools/i18n -p 'test_*.py'
       - name: Check changed site scripts
         run: |
-          for script in assets/js/{i18n,motion-toggle,theme-toggle,card-read-more,contact-form,publications,snapfolio-astro,perf-tier,liquid-nav,warp,cosmos,choreography,plate-field}.js; do
+          for script in assets/js/{i18n,motion-toggle,theme-toggle,card-read-more,contact-form,publications,snapfolio-astro,perf-tier,liquid-nav,warp,cosmos,choreography,plate-field,liquid-glass,research-controls,spectrum-demo}.js; do
             node --check "$script"
           done
+
+  references:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_references.py

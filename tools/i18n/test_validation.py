@@ -1,10 +1,16 @@
 """Regression tests for translator mistakes the build must detect."""
 import unittest
 from build import check_locale, rewrite_url
-from verify import fragment_errors
+from verify import fragment_errors, missing_terms
 
 
 class ValidationTests(unittest.TestCase):
+    def test_scientific_names(self):
+        self.assertEqual(missing_terms("O VI", "O&nbsp;VI"), [])
+        self.assertEqual(missing_terms("Mg II in TNG50", "Mg II dans TNG50"), [])
+        self.assertEqual(missing_terms("Mg II in TNG50", "Mg I in TNG50"), ["Mg II"])
+        self.assertEqual(missing_terms("SIMBA", '<a href="/SIMBA">Model</a>'), ["SIMBA"])
+
     def test_missing_and_unknown_keys(self):
         problems, missing = check_locale("es", {"wrong": "Hola"}, {"hello": {"text": "Hello"}})
         self.assertEqual(missing, ["hello"])

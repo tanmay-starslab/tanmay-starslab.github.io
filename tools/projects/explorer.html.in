@@ -1,0 +1,15 @@
+<h1>The Sightline Explorer</h1>
+<p class="lead">I built a tool for looking through the gas around simulated galaxies. Pick a sightline and see how the absorption spectrum changes with the instrument.</p>
+
+<p><a class="launch" href="https://galaxies.tanmaysingh.uk/">Open the Sightline Explorer</a></p>
+
+<h2>Try observing the same gas twice</h2>
+<ol>
+  <li>Start with the TNG50 galaxy in the <strong>3D</strong> view. Select a sightline to see its spectra.</li>
+  <li>Choose <strong>Compare R</strong> to view the same gas at two different resolving powers. Look for two nearby dips that blend into one at lower resolution.</li>
+  <li>Switch to <strong>Compare S/N</strong> to change the signal-to-noise ratio. Can you still pick out the weaker lines?</li>
+</ol>
+
+<p>The gas along that sightline hasn’t changed. The difference is in what the instrument can resolve and what the noise can hide. Turn on <strong>Intrinsic</strong> to compare each spectrum with the signal before either effect.</p>
+<h2>What’s behind each dip?</h2>
+<p>The explorer uses simulated galaxies from <a href="https://www.tng-project.org/">IllustrisTNG</a> and other simulation suites. In the <a href="https://galaxies.tanmaysingh.uk/">explorer</a>, choose <strong>How was this made?</strong> to follow the light through the gas, one cell at a time. The full set of simulation credits is under <strong>Data and credits</strong>.</p>

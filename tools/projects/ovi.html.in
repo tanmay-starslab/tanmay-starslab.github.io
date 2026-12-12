@@ -1,0 +1,21 @@
+<h1>O VI in galaxy groups</h1>
+<p class="lead">The COS-IGrM survey detected O VI along 44% of sightlines through galaxy groups. We found it along 20.6% in TNG50 and 6.0% in SIMBA.</p>
+
+<p>I compared synthetic quasar spectra from 14 galaxy groups in TNG50 and 14 in SIMBA with the <a href="https://doi.org/10.3847/1538-4357/ac283c">COS-IGrM survey</a>. We chose groups with masses similar to those in the survey and generated 90,000 spectra per group.</p>
+<h2>How often did we detect oxygen?</h2>
+<p>We counted the fraction of sightlines showing absorption by oxygen that has lost five electrons (O VI). Astronomers call this the covering fraction. It tells us how often we see this particular ion and depends on the sensitivity of the measurement.</p>
+<table>
+  <caption>O VI covering fraction in galaxy groups</caption>
+  <thead><tr><th scope="col">Sample</th><th scope="col">Covering fraction</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">COS-IGrM</th><td>44 ± 5%</td></tr>
+    <tr><th scope="row">TNG50</th><td>20.6 ± 2.6%</td></tr>
+    <tr><th scope="row">SIMBA</th><td>6.0 ± 0.8%</td></tr>
+  </tbody>
+</table>
+
+$figure
+
+<h2>Does the nearest galaxy matter?</h2>
+<p>In TNG50, the strongest absorbers lay within about 200 kiloparsecs of star-forming galaxies. We didn’t see that pattern in SIMBA. One possibility is that the two simulations differ in how they model feedback from stars. Differences in numerical resolution could also play a role.</p>
+<p>I’m the first author of <a href="https://doi.org/10.3847/1538-4357/ae632b">the paper in <cite>The Astrophysical Journal</cite></a>. The <a href="https://arxiv.org/abs/2604.18808">open preprint</a> includes our sample selection and analysis of the absorbers’ velocities.</p>

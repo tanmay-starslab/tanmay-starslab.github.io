@@ -1,0 +1,123 @@
+/* Give stacked projects a compact table of contents. In the pinned layout
+   the same links become numbered stops beside the existing arrow controls. */
+@media screen {
+  html:not(.rail-ready) #research .rail-nav:has(.rail-index) { display: block; margin-bottom: 24px; }
+  html:not(.rail-ready) #research .rail-nav > :is(.rail-nav-btn, .rail-nav-meter) { display: none; }
+  html[dir="rtl"]:not(.rail-ready) #research .rail-index { direction: rtl; }
+  .rail-index a {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    min-height: 44px;
+    width: fit-content;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    text-decoration: none;
+  }
+  .rail-index span { color: var(--text); text-decoration: underline; text-underline-offset: 0.2em; }
+  html.rail-ready #research .rail-nav { gap: 8px; }
+  html.rail-ready #research .section-heading h2 {
+    font-size: clamp(1.8rem, 3vw, 2.65rem);
+    margin-bottom: 0;
+    white-space: normal;
+  }
+  /* With long translations or large text, the bottom of a card must
+     remain reachable even while the pin takes over page scrolling. */
+  html.rail-ready #research .research-card {
+    max-height: var(--available-card-height, none);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  html.rail-ready .rail-index { display: flex; }
+  html.rail-ready .rail-index a {
+    width: clamp(32px, 3vw, 44px);
+    justify-content: center;
+    color: var(--muted);
+    border-block-end: 2px solid transparent;
+  }
+  html.rail-ready .rail-index span { display: none; }
+  html.rail-ready .rail-index a:is(:hover, :focus-visible, [aria-current]) {
+    color: var(--accent);
+    border-color: currentColor;
+  }
+  :is(.research-card, .project-card)[id] { scroll-margin-top: 48px; }
+  html:not(.rail-ready) .research-card:target, .research-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+  .project-figure, a.figure-expand { position: relative; }
+  .figure-expand { cursor: zoom-in; }
+  a.figure-expand::after, button.figure-expand {
+    position: absolute;
+    inset-block-start: 6px;
+    inset-inline-end: 6px;
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 50%;
+    background: rgb(10 13 18 / 85%);
+    color: white;
+    font: 1.5rem/1 system-ui, sans-serif;
+  }
+  a.figure-expand::after, button.figure-expand::after { content: "+"; }
+}
+@media screen and (max-height: 710px) and (min-width: 1200px) {
+  html.rail-ready #research.section { padding-top: 24px; }
+}
+@media print { button.figure-expand, .figure-viewer[open] { display: none; } }
+
+.figure-viewer::backdrop { background: rgb(0 0 0 / 78%); }
+.figure-viewer[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(96vw, 1600px);
+  height: 94vh;
+  height: 94dvh;
+  margin: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  padding: 0;
+  overscroll-behavior: contain;
+}
+.figure-toolbar {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+}
+.figure-toolbar strong {
+  min-width: 0;
+  margin-inline-end: auto;
+  padding-inline: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.figure-toolbar button { flex: 0 0 44px; height: 44px; font-size: 1.4rem; }
+.figure-toolbar button:disabled { opacity: 0.5; }
+.figure-window {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  overflow: auto;
+  direction: ltr;
+  overscroll-behavior: contain;
+}
+.figure-window img {
+  display: block;
+  margin: auto;
+  height: auto;
+  max-width: none;
+}
+.figure-viewer > a {
+  padding: 12px;
+  text-align: center;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+:is(.figure-viewer :focus-visible, .figure-expand:focus-visible) {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}

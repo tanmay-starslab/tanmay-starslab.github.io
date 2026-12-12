@@ -1,0 +1,83 @@
+/* A single reading column for the permanent English articles.
+   Font subsets, focus styles and all three palettes come from site.css. */
+.project-page {
+  padding: 0 clamp(1.15rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
+}
+.project-page::before,
+.project-page::after { content: none; }
+.project-page .masthead,
+.project-page footer,
+.project-page footer nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+}
+.project-page .masthead,
+.project-page footer {
+  max-width: 58rem;
+  margin-inline: auto;
+  justify-content: space-between;
+  min-height: 5rem;
+  padding-block: 1rem;
+}
+.project-page .masthead { border-bottom: 1px solid var(--ink-edge); }
+.project-page footer { border-top: 1px solid var(--ink-edge); }
+.project-page a:not(.figure-media) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.project-page a:hover { text-decoration-thickness: 2px; }
+.project-page .masthead a {
+  font: 650 clamp(1.25rem, 5vw, 1.65rem) var(--font-display);
+  color: var(--text);
+  text-decoration: none;
+}
+.theme-toggle { font-size: 0.9rem; padding: 0.5rem 0; color: var(--accent); }
+.theme-toggle:not([data-theme-current]) { visibility: hidden; }
+
+.project-page article {
+  max-width: 44rem;
+  margin: clamp(2rem, 5vw, 4rem) auto;
+  font-size: clamp(1rem, 2.3vw, 1.1rem);
+  line-height: 1.78;
+}
+.project-page .return { font-size: 0.94rem; }
+.project-page h1 {
+  font-size: clamp(2.25rem, 6vw, 3.85rem);
+  margin-block: 1.2rem;
+  line-height: 1.08;
+}
+.project-page h2 {
+  font: 650 clamp(1.6rem, 4vw, 2.1rem)/1.15 var(--font-display);
+  text-wrap: balance;
+  margin: 2rem 0 0.75rem;
+}
+.project-page article p,
+.project-page li { color: var(--ink-text-2); }
+.project-page li { margin-block: 0.4em; }
+.project-page article .lead {
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+.project-page .launch { font-weight: 600; }
+.project-page table { width: 100%; margin: 1.5rem auto 2rem; }
+.project-page caption { text-align: left; padding-bottom: 0.5em; }
+.project-page :is(th, td) {
+  text-align: left;
+  padding: 0.45em;
+  border-bottom: 1px solid var(--ink-edge);
+}
+.project-page :is(th, td):last-child { text-align: right; }
+.project-page td { font-variant-numeric: tabular-nums; }
+.project-page figure { margin: 2rem auto; }
+.project-page .figure-media { background: white; padding: 0.6rem; }
+.project-page figcaption { font-size: 0.9rem; line-height: 1.6; margin-top: 0.6rem; }
+@media print {
+  .project-page :is(.return, .theme-toggle, footer nav) { display: none; }
+  .project-page figure, .project-page table { break-inside: avoid; }
+}

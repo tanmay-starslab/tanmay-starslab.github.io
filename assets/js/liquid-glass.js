@@ -20,7 +20,7 @@
   var now = function () { return performance.now() / 1000; };
 
   /* ================================================================== glossy controls */
-  var GLOSS = [".header-container .motion-toggle", ".social-links a", ".btn", ".hero-links a", ".card-button", ".chip-link", "#navmenu a"].join(",");
+  var GLOSS = [".header-container .motion-toggle", ".social-links a", ".btn", ".card-button", "#navmenu a"].join(",");
   function tagGloss(scope) {
     Array.prototype.forEach.call((scope || document).querySelectorAll(GLOSS), function (el) { el.classList.add("lg-gloss"); });
   }

@@ -4,7 +4,8 @@ from pathlib import Path
 import re
 
 CSS = Path(__file__).resolve().parents[1] / "assets/css"
-SOURCES = ("snapfolio-astro.css", "light-theme.css", "dark-theme.css")
+SOURCES = ("snapfolio-astro.css", "light-theme.css", "dark-theme.css",
+           "academic.css", "bibliography.css", "research-controls.css")
 OUTPUT = CSS / "site.css"
 
 # Preserve quoted values (including data URLs), escapes and /*! notices.

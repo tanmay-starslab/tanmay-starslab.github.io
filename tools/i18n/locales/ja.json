@@ -55,6 +55,7 @@
     "text": "研究",
     "context": "index.html #home: button; index.html #navmenu: navigation menu item; useful-links.html #navmenu: navigation menu item"
   },
+  "common.navmenu.research-notebook": "研究ノート",
   "common.navmenu.past-projects": {
     "text": "過去の研究",
     "context": "index.html #navmenu: navigation menu item; useful-links.html #navmenu: navigation menu item"
@@ -75,6 +76,7 @@
     "text": "学歴",
     "context": "index.html #navmenu: navigation menu item; index.html #timeline: section heading; useful-links.html #navmenu: navigation menu item"
   },
+  "common.navmenu.teaching": "授業",
   "common.navmenu.personal-interests": {
     "text": "趣味",
     "context": "index.html #navmenu: navigation menu item; index.html #personal-interests: section heading; useful-links.html #navmenu: navigation menu item"
@@ -115,14 +117,8 @@
     "text": "LinkedIn の Tanmay Singh",
     "context": "index.html #header: screen-reader label on <a>; useful-links.html #header: screen-reader label on <a>"
   },
-  "home.home.fourth-year-ph-d-student-astrophysics": {
-    "text": "博士課程4年 | 宇宙物理学",
-    "context": "index.html #home: role line under the name"
-  },
-  "home.home.hi-i-am-tanmay-currently-a": {
-    "text": "こんにちは！Tanmay です。現在、<a href=\"https://www.asu.edu/\" target=\"_blank\" rel=\"noopener\">Arizona State University</a> の <a href=\"https://sese.asu.edu/\" target=\"_blank\" rel=\"noopener\">School of Earth and Space Exploration</a> で博士課程に在籍し、<a href=\"https://search.asu.edu/profile/3187334\" target=\"_blank\" rel=\"noopener\">Sanchayeeta Borthakur 教授</a>の指導を受けています。主に宇宙論的シミュレーションを用いて、銀河の形成と、その進化に影響を与える過程を幅広く研究しています。",
-    "context": "index.html #home: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.home.i-study-the-gas-around-galaxies": "銀河の周りのガスを研究しています。ガスは銀河に流れ込んでいるのか、外に吹き出しているのか、それとも銀河とともに回転しているのか。こうした動きが遠方のクエーサーのスペクトルにどう現れるかをシミュレーションで調べています。",
+  "home.home.explore-a-simulated-quasar-spectrum": "模擬クエーサースペクトルを見てみる",
   "home.home.primary-actions": {
     "text": "主な操作",
     "context": "index.html #home: screen-reader label on <div>"
@@ -134,10 +130,6 @@
   "home.home.news": {
     "text": "お知らせ",
     "context": "index.html #home: paragraph"
-  },
-  "home.home.i-was-a-guest-instructor-for": {
-    "text": "ASU の AST 531（大学院 銀河と宇宙論）でゲスト講師を務めました",
-    "context": "index.html #home: span"
   },
   "home.home.jul-2026": {
     "text": "2026年7月",
@@ -159,6 +151,16 @@
     "text": "2026年5月",
     "context": "index.html #home: date; index.html #talks: date"
   },
+  "home.home.work-on-o-vi-in-galaxy": {
+    "text": "銀河群における O VI に関する研究が <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a> に掲載されました"
+  },
+  "home.home.spring-2026": {
+    "text": "2026年春"
+  },
+  "home.home.i-was-a-guest-instructor-for": {
+    "text": "ASU の AST 531（大学院 銀河と宇宙論）でゲスト講師を務めました",
+    "context": "index.html #home: span"
+  },
   "home.home.portrait-of-tanmay-singh": {
     "text": "Tanmay Singh の肖像",
     "context": "index.html #home: image alt text (describes the image for screen readers) on <img>"
@@ -171,10 +173,8 @@
     "text": "ASU に来る前は、2023年7月に <a href=\"https://en.wikipedia.org/wiki/IIT_Delhi\" target=\"_blank\" rel=\"noopener\">Indian Institute of Technology Delhi</a> で工学物理学の B.Tech を取得しました。また、2022年5月から7月にかけて、バンガロールの <a href=\"https://en.wikipedia.org/wiki/Raman_Research_Institute\" target=\"_blank\" rel=\"noopener\">Raman Research Institute</a> で訪問学生として研究しました。出身は <a href=\"https://en.wikipedia.org/wiki/Lucknow\" target=\"_blank\" rel=\"noopener\">Lucknow, India</a> です。",
     "context": "index.html #about: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
-  "home.about.my-current-research-uses-cosmological-simulation": {
-    "text": "現在は、宇宙論的シミュレーションと模擬クエーサー吸収スペクトルを用いて、銀河や銀河群に付随するガスを研究しています。また、<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">ベイズ論理</a>を用いた AGN と超新星の確率的スペクトル分類にも取り組んでいます。現在のプロジェクトについては<a href=\"#research\">研究のセクション</a>を、研究以外の関心については<a href=\"#personal-interests\">趣味</a>をご覧ください。",
-    "context": "index.html #about: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.about.at-asu-i-work-with-prof": "アリゾナ州立大学で<a href=\"https://search.asu.edu/profile/3187334\">Sanchayeeta Borthakur 教授</a>と銀河周辺や銀河群内のガスを研究しています。",
+  "home.about.i-also-use-bayesian-logic-to": "<a href=\"https://bayesianlogic.github.io/\">ベイズ論理</a>を使った活動銀河核と超新星のスペクトル分類にも取り組んでいます。",
   "home.about.quick-facts": {
     "text": "概要",
     "context": "index.html #about: screen-reader label on <dl>"
@@ -202,6 +202,26 @@
   "home.about.b-tech-engineering-physics-iit-delhi": {
     "text": "B.Tech、工学物理学、IIT Delhi",
     "context": "index.html #about: fact value"
+  },
+  "home.result.where-is-the-missing-o-vi": "見つからない O VI はどこに？",
+  "home.result.how-often-does-a-sightline-through": "銀河群を通る視線のうち、酸素の5価イオンによる吸収が見られる割合はどのくらいでしょうか。2つのシミュレーションでこの割合を測り、観測と比較しました。",
+  "home.result.both-simulations-fall-short-is-there": "どちらのシミュレーションでも観測より低い値になりました。ガスに含まれる酸素が少ないのか、それともこの電離状態にある酸素の割合が低いのでしょうか。",
+  "home.result.project-page-english": "プロジェクト詳細（英語）",
+  "home.research.open-the-full-o-vi-covering": {
+    "text": "O VI 被覆率の図全体（上下2パネル）を開く",
+    "context": "index.html #research: screen-reader label on <a>"
+  },
+  "home.research.o-vi-covering-fraction-against-group": {
+    "text": "群ハロー質量の3つのビンにおける O VI 被覆率。どのビンでも TNG50（青）と SIMBA（赤）の平均値はハッチで示した COS-IGrM の観測値を下回り、SIMBA が最も低い。",
+    "context": "index.html #research: image alt text (describes the image for screen readers) on <img>"
+  },
+  "home.research.in-every-halo-mass-bin-simulated": {
+    "text": "どのハロー質量ビンでも、シミュレーションの銀河群で O VI が検出される視線の割合は、COS-IGrM の観測値（ハッチ）より少なくなっています。青が TNG50、赤が SIMBA です。",
+    "context": "index.html #research: figure caption (keep the credit and its links as they are)"
+  },
+  "home.research.figure-5-top-panel-singh-et": {
+    "text": "Figure 5（上パネル）、Singh et al. 2026、<a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>。出典 <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>、<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>。",
+    "context": "index.html #research: figure caption (keep the credit and its links as they are); HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "home.research.ongoing-research-projects": {
     "text": "進行中の研究",
@@ -236,7 +256,7 @@
     "context": "index.html #research: paragraph"
   },
   "home.research.using-mock-quasar-absorption-spectra-generated": {
-    "text": "<a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a> や <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a> などの宇宙論的シミュレーションから生成した模擬クエーサー吸収スペクトルを用いて、これらの吸収体が星形成銀河から吹き出された物質に由来するのか、それとも銀河へガスを降着させる大規模な回転円盤に由来するのかを調べています。",
+    "text": "<a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a> や <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a> などの宇宙論的シミュレーションから生成した模擬クエーサー吸収スペクトルを用いて、これらの吸収体が星形成銀河から吹き出された物質に由来するのか、それとも銀河へガスを降着させる大規模な回転円盤に由来するのかを調べています。",
     "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "home.research.mg-ii-absorbers": {
@@ -251,34 +271,14 @@
     "text": "群内ガスにおける O VI",
     "context": "index.html #research: card / sub-section heading"
   },
-  "home.research.i-compare-o-vi-absorption-in": {
-    "text": "<a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a> と <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a> からそれぞれ14個の銀河群を選び、1群あたり90,000本の視線で作成した模擬クエーサースペクトル中の O VI 吸収を、<a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">COS-IGrM サーベイ</a>と比較しています。どちらのシミュレーションも観測された被覆率に届かず、COS-IGrM の 44&nbsp;&plusmn;&nbsp;5% に対し、TNG50 では 20.6&nbsp;&plusmn;&nbsp;2.6%、SIMBA では 6.0&nbsp;&plusmn;&nbsp;0.8% でした。模擬吸収体の約95%は重力的に束縛されており、TNG50 では最も強い吸収体が星形成銀河から約200&nbsp;kpc 以内に位置しますが、SIMBA ではこの傾向は見られません。この成果は筆頭著者論文として <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a> に掲載されました。",
-    "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
-  "home.research.open-the-full-o-vi-covering": {
-    "text": "O VI 被覆率の図全体（上下2パネル）を開く",
-    "context": "index.html #research: screen-reader label on <a>"
-  },
-  "home.research.o-vi-covering-fraction-against-group": {
-    "text": "群ハロー質量の3つのビンにおける O VI 被覆率。どのビンでも TNG50（青）と SIMBA（赤）の平均値はハッチで示した COS-IGrM の観測値を下回り、SIMBA が最も低い。",
-    "context": "index.html #research: image alt text (describes the image for screen readers) on <img>"
-  },
-  "home.research.in-every-halo-mass-bin-simulated": {
-    "text": "どのハロー質量ビンでも、シミュレーションの銀河群で O VI が検出される視線の割合は、COS-IGrM の観測値（ハッチ）より少なくなっています。青が TNG50、赤が SIMBA です。",
-    "context": "index.html #research: figure caption (keep the credit and its links as they are)"
-  },
-  "home.research.figure-5-top-panel-singh-et": {
-    "text": "Figure 5（上パネル）、Singh et al. 2026、<a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>。出典 <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>、<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>。",
-    "context": "index.html #research: figure caption (keep the credit and its links as they are); HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.research.i-compare-o-vi-absorption-in": "<a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a> と <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a> からそれぞれ14個の銀河群を選び、1群あたり90,000本の視線で作成した模擬クエーサースペクトル中の O VI 吸収を、<a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">COS-IGrM サーベイ</a>と比較しています。どちらのシミュレーションも観測された被覆率に届かず、COS-IGrM の 44&nbsp;&plusmn;&nbsp;5% に対し、TNG50 では 20.6&nbsp;&plusmn;&nbsp;2.6%、SIMBA では 6.0&nbsp;&plusmn;&nbsp;0.8% でした。",
+  "home.research.about-95-of-the-simulated-absorbers": "模擬吸収体の約95%は重力的に束縛されており、TNG50 では最も強い吸収体が星形成銀河から約200&nbsp;kpc 以内に位置しますが、SIMBA ではこの傾向は見られません。この成果は筆頭著者論文として <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a> に掲載されました。",
   "home.research.spectral-classification-of-agn-and-supernovae": {
     "text": "AGN と超新星のスペクトル分類",
     "context": "index.html #research: card / sub-section heading"
   },
-  "home.research.i-am-building-a-contingent-bayesian": {
-    "text": "輝線の検出、線幅、強度比から AGN と超新星のスペクトルを分類する、条件付きベイズ論理（<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>）モデルを構築しています。このモデルはダスト減光と変光を取り入れており、事前分布には私が構築した輝線フィッティングと同定パイプラインの結果を用いています。その過程で、シンタックスハイライトに対応した VS Code 用の BLOG 言語拡張機能も作成し、<a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a> と <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a> で公開しています。この研究は <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Siddharth Srivastava 教授</a>、<a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Rolf Jansen 博士</a>と共同で進めています。",
-    "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.research.i-am-building-a-contingent-bayesian": "輝線の検出、線幅、強度比から AGN と超新星のスペクトルを分類する、条件付きベイズ論理（<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>）モデルを構築しています。このモデルはダスト減光と変光を取り入れており、事前分布には私が構築した輝線フィッティングと同定パイプラインの結果を用いています。",
+  "home.research.along-the-way-i-wrote-a": "その過程で、シンタックスハイライトに対応した VS Code 用の BLOG 言語拡張機能も作成し、<a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a> と <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a> で公開しています。この研究は <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Siddharth Srivastava 教授</a>、<a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Rolf Jansen 博士</a>と共同で進めています。",
   "home.research.supernovae": {
     "text": "超新星",
     "context": "index.html #research: keyword tag (short)"
@@ -315,6 +315,15 @@
     "text": "Explorer を開く",
     "context": "index.html #research: button"
   },
+  "home.notebook.one-absorption-line-or-two": "吸収線は1本、それとも2本？",
+  "home.notebook.two-clouds-moving-at-different-velocities": "速度の異なる2つのガス雲がスペクトルに2つのくぼみを作ることがあります。分解能が低いと、両者は重なって見えます。この模式モデルで分解能を変えてみてください。",
+  "home.notebook.resolving-power": "波長分解能",
+  "home.notebook.what-does-44-mean": "44% とはどういう意味？",
+  "home.notebook.imagine-looking-through-a-galaxy-group": "銀河群を100本の異なる視線で観測するとします。被覆率44%とは、そのうち約44本で O VI が検出されるという意味です。この値が示すのはイオンが見つかる頻度です。酸素の総質量を求めるには別の考察が必要です。",
+  "home.notebook.questions-i-m-pursuing": "いま追っている問い",
+  "home.notebook.can-mg-ii-distinguish-gas-in": "Mg II から回転円盤のガスと銀河風を区別できるでしょうか。",
+  "home.notebook.how-far-from-a-galaxy-can": "銀河からどれくらい離れたところまで、星と同じ方向に回転するガスが見えるのでしょうか。",
+  "home.notebook.why-is-o-vi-so-rare": "シミュレーションの銀河群では、なぜ O VI がこれほど少ないのでしょうか。",
   "home.past-projects.earlier-research": {
     "text": "これまでの研究",
     "context": "index.html #past-projects: section heading"
@@ -499,6 +508,7 @@
     "text": "論文と学会要旨",
     "context": "index.html #publications: section heading"
   },
+  "home.publications.peer-reviewed-articles": "査読付き論文",
   "home.publications.first-author": {
     "text": "筆頭著者",
     "context": "index.html #publications: span"
@@ -515,10 +525,12 @@
     "text": "共著者",
     "context": "index.html #publications: span"
   },
+  "home.publications.white-papers-and-preprints": "白書・プレプリント",
   "home.publications.second-author": {
     "text": "第二著者",
     "context": "index.html #publications: span"
   },
+  "home.publications.conference-abstracts": "学会発表要旨",
   "home.publications.show-all-publications": {
     "text": "すべての論文を表示",
     "context": "index.html #publications: button"
@@ -711,6 +723,9 @@
     "text": "<strong>所属機関：</strong>Arizona State University | <strong>学部：</strong>School of Earth and Space Exploration (SESE)",
     "context": "index.html #timeline: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
+  "home.timeline.semester-spring-2026": {
+    "text": "<strong>学期：</strong>2026年春学期"
+  },
   "home.timeline.ast-121-introduction-to-astronomy-laboratory": {
     "text": "AST 121：天文学入門実習",
     "context": "index.html #timeline: card / sub-section heading"
@@ -751,22 +766,9 @@
     "text": "天体写真",
     "context": "index.html #personal-interests: span"
   },
-  "home.personal-interests.outside-of-my-academic-life-i": {
-    "text": "研究以外にも、刺激とやる気を与えてくれるさまざまな趣味があります。中でも好きなのがチェスです。chess.com でプレイしている方とはぜひつながりたいと思っています。ユーザー名は <a href=\"https://www.chess.com/member/voyager972\" target=\"_blank\" rel=\"noopener\">Voyager972</a> です。読書も大好きで、特にポピュラーサイエンスやノンフィクションをよく読みます。",
-    "context": "index.html #personal-interests: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
-  "home.personal-interests.i-have-a-keen-interest-in": {
-    "text": "地政学や地理にも強い関心があります。音楽と歌も私の生活に欠かせないもので、特にガザル、スーフィー音楽、昔のヒンディー語の歌が好きです。",
-    "context": "index.html #personal-interests: paragraph"
-  },
-  "home.personal-interests.i-am-also-interested-in-astrophotography": {
-    "text": "天体写真にも興味があり、夜空の美しさを写真に収めたいと思っています。思うように取り組めてはいませんが、これから腕を磨いていきたい目標の一つです。",
-    "context": "index.html #personal-interests: paragraph"
-  },
-  "home.personal-interests.thank-you-for-visiting-my-page": {
-    "text": "ページをご覧いただきありがとうございます。同じ趣味をお持ちの方も、そうでない方も、どうぞお気軽にご連絡ください。",
-    "context": "index.html #personal-interests: paragraph"
-  },
+  "home.personal-interests.i-play-chess-as-voyager972-on": "Chess.com では <a href=\"https://www.chess.com/member/voyager972\">Voyager972</a> という名前でチェスをしています。ぜひ対戦しましょう！",
+  "home.personal-interests.i-enjoy-singing-and-listening-to": "歌うことが好きで、ガザルやスーフィー音楽、昔のヒンディー語の歌をよく聴きます。科学の一般書やノンフィクションを読み、地理や地政学にも関心があります。",
+  "home.personal-interests.i-d-like-to-spend-more": "夜空の撮影にも、もっと時間をかけたいと思っています。",
   "home.contact.get-in-touch": {
     "text": "お問い合わせ",
     "context": "index.html #contact: section heading"
@@ -798,6 +800,10 @@
   "common.footer.2026-tanmay-singh-designed-by-bootstrapmade": {
     "text": "&copy; <span id=\"year\">2026</span> Tanmay Singh。デザイン：<a href=\"https://bootstrapmade.com/\" target=\"_blank\" rel=\"noopener\">BootstrapMade</a>（宇宙物理学をテーマにした独自のインターフェースに改変）。",
     "context": "index.html #footer: paragraph; useful-links.html #footer: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
+  },
+  "home.liquid-nav.sections": {
+    "text": "セクション",
+    "context": "index.html #head: browser tab / search result title; index.html #head: link-preview title; index.html #head: link-preview title (X/Twitter)"
   },
   "home.page.back-to-top": {
     "text": "ページの先頭へ",
@@ -1124,7 +1130,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.how-to-make-an-astrophysicist-a": {
-    "text": "<a href=\"https://www.howtobecomeanastronomer.com\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>：天文学の情報や機会がまとまった便利なサイト",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>：天文学の情報や機会がまとまった便利なサイト",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.you-and-your-research-article-youtube": {
@@ -1132,11 +1138,11 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.astronomy-in-everyday-life-iau": {
-    "text": "<a href=\"https://www.iau.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>：IAU",
+    "text": "<a href=\"https://iauarchive.eso.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>：IAU",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.why-is-astronomy-important-ask-a": {
-    "text": "<a href=\"https://www.space.com/11558-why-astronomy-important.html\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>：Ask a Spaceman!, Paul M. Sutter",
+    "text": "<a href=\"https://www.space.com/why-astronomy-is-important-today\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>：Ask a Spaceman!, Paul M. Sutter",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.astronomy-in-our-daily-lives-canadian": {
@@ -1148,7 +1154,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.sleeping-under-stars-planets-suggested-by": {
-    "text": "<a href=\"https://www.sleepingunderstars.com\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>：（Payton &amp; Michelle Bass さんのおすすめ）",
+    "text": "<a href=\"https://naplab.com/guides/sleeping-under-stars-planets/\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>：（Payton &amp; Michelle Bass さんのおすすめ）",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.how-to-send-and-reply-to": {
@@ -1172,15 +1178,15 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.questions-to-ask-as-a-prospective": {
-    "text": "<a href=\"https://www.caltech.edu/about/news/questions-ask-prospective-graduate-student-45306\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>：Ryan Rubenzahl, Caltech",
+    "text": "<a href=\"https://rrubenza.github.io/blog/grad_questions.html\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>：Ryan Rubenzahl, Caltech",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.ph-d-admission-series-lilian-horin": {
-    "text": "<a href=\"https://www.lilianhorin.com/\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>：Lilian Horin, Harvard",
+    "text": "<a href=\"https://www.lillianhorin.com/phd-life\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>：Lillian Horin, Harvard",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.ph-d-guide-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>：Astrophysics Girl",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/phd-guide/\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>：Astrophysics Girl",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.honest-advice-for-the-astronomy-grad": {
@@ -1196,7 +1202,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.funded-masters-programmes-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>：Astrophysics Girl",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/funded-masters-programmes/\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>：Astrophysics Girl",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.all-about-phd-applications-lucy-lai": {
@@ -1259,6 +1265,9 @@
     "text": "<a href=\"https://www.grammarly.com\" target=\"_blank\" rel=\"noopener\">Grammarly</a>：オンラインの英文法チェッカー（基本版は無料）。",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
+  "js.zoom_in": "拡大",
+  "js.zoom_out": "縮小",
+  "js.close": "閉じる",
   "ui.language": {
     "text": "言語",
     "context": "language picker button label (screen readers; the visible label is the current language's own name)"
@@ -1295,6 +1304,7 @@
     "text": "テーマ：{current}。{next}に切り替え。",
     "context": "theme button screen-reader label and tooltip; {current} is the theme in use, {next} the one a press switches to; keep both placeholders"
   },
+  "js.motion_system": "システムですでに視差効果やアニメーションを減らす設定になっています。",
   "js.read_more": {
     "text": "続きを読む",
     "context": "button that expands a shortened research card (phones)"
@@ -1371,6 +1381,7 @@
     "text": "メールアドレスを確認しています...",
     "context": "contact form status while checking the address"
   },
+  "js.form_sending": "送信中…",
   "js.form_domain": {
     "text": "このメールのドメインは存在しないか、メールを受信できないようです。アドレスをご確認ください。",
     "context": "contact form validation message"
@@ -1398,14 +1409,5 @@
   "js.form_offline": {
     "text": "送信できませんでした。接続を確認するか、{email} にメールしてください。",
     "context": "contact form error; keep {email}"
-  },
-  "js.motion_system": "システムですでに視差効果やアニメーションを減らす設定になっています。",
-  "js.form_sending": "送信中…",
-  "home.liquid-nav.sections": {
-    "text": "セクション",
-    "context": "index.html #head: browser tab / search result title; index.html #head: link-preview title; index.html #head: link-preview title (X/Twitter)"
-  },
-  "home.home.spring-2026": {"text": "2026年春"},
-  "home.timeline.semester-spring-2026": {"text": "<strong>学期：</strong>2026年春学期"},
-  "home.home.work-on-o-vi-in-galaxy": {"text": "銀河群における O VI に関する研究が <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a> に掲載されました"}
+  }
 }

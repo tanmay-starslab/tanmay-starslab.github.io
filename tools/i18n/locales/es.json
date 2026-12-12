@@ -41,6 +41,7 @@
   "common.navmenu.research": {
     "text": "Investigación"
   },
+  "common.navmenu.research-notebook": "Cuaderno de investigación",
   "common.navmenu.past-projects": {
     "text": "Proyectos anteriores"
   },
@@ -56,6 +57,7 @@
   "common.navmenu.education": {
     "text": "Formación"
   },
+  "common.navmenu.teaching": "Docencia",
   "common.navmenu.personal-interests": {
     "text": "Intereses personales"
   },
@@ -86,12 +88,8 @@
   "common.header.tanmay-singh-on-linkedin": {
     "text": "Tanmay Singh en LinkedIn"
   },
-  "home.home.fourth-year-ph-d-student-astrophysics": {
-    "text": "Estudiante de doctorado de cuarto año | Astrofísica"
-  },
-  "home.home.hi-i-am-tanmay-currently-a": {
-    "text": "¡Hola! Soy Tanmay, estudiante de doctorado en la <a href=\"https://sese.asu.edu/\" target=\"_blank\" rel=\"noopener\">School of Earth and Space Exploration</a> de la <a href=\"https://www.asu.edu/\" target=\"_blank\" rel=\"noopener\">Arizona State University</a>, bajo la dirección de la <a href=\"https://search.asu.edu/profile/3187334\" target=\"_blank\" rel=\"noopener\">Prof. Sanchayeeta Borthakur</a>. Mis intereses de investigación abarcan, en general, la formación de galaxias y los procesos que influyen en su evolución, principalmente a través de simulaciones cosmológicas."
-  },
+  "home.home.i-study-the-gas-around-galaxies": "Estudio el gas que rodea a las galaxias. ¿Cae hacia ellas, se aleja o gira con ellas? Uso simulaciones para ver cómo se reflejaría cada movimiento en el espectro de un cuásar lejano.",
+  "home.home.explore-a-simulated-quasar-spectrum": "Explora el espectro simulado de un cuásar",
   "home.home.primary-actions": {
     "text": "Acciones principales"
   },
@@ -100,9 +98,6 @@
   },
   "home.home.news": {
     "text": "Novedades"
-  },
-  "home.home.i-was-a-guest-instructor-for": {
-    "text": "Fui profesor invitado en AST 531, Graduate Galaxies & Cosmology, en la ASU"
   },
   "home.home.jul-2026": {
     "text": "jul. 2026"
@@ -119,6 +114,15 @@
   "home.home.may-2026": {
     "text": "may. 2026"
   },
+  "home.home.work-on-o-vi-in-galaxy": {
+    "text": "Se publicó en <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a> un trabajo sobre el O VI en grupos de galaxias"
+  },
+  "home.home.spring-2026": {
+    "text": "Primavera 2026"
+  },
+  "home.home.i-was-a-guest-instructor-for": {
+    "text": "Fui profesor invitado en AST 531, Graduate Galaxies & Cosmology, en la ASU"
+  },
   "home.home.portrait-of-tanmay-singh": {
     "text": "Retrato de Tanmay Singh"
   },
@@ -128,9 +132,8 @@
   "home.about.prior-to-coming-to-asu-i": {
     "text": "Antes de llegar a la ASU, obtuve el B.Tech en Ingeniería Física por el <a href=\"https://en.wikipedia.org/wiki/IIT_Delhi\" target=\"_blank\" rel=\"noopener\">Indian Institute of Technology Delhi</a> en julio de 2023. También fui estudiante visitante en el <a href=\"https://en.wikipedia.org/wiki/Raman_Research_Institute\" target=\"_blank\" rel=\"noopener\">Raman Research Institute</a> de Bangalore entre mayo y julio de 2022. Nací y crecí en <a href=\"https://en.wikipedia.org/wiki/Lucknow\" target=\"_blank\" rel=\"noopener\">Lucknow, India</a>."
   },
-  "home.about.my-current-research-uses-cosmological-simulation": {
-    "text": "Mi investigación actual combina simulaciones cosmológicas y espectros sintéticos de absorción de cuásares para estudiar el gas asociado a galaxias y grupos de galaxias. También trabajo en la clasificación espectral probabilística de AGN y supernovas mediante <a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">lógica bayesiana</a>. Hay más información sobre los proyectos actuales en la <a href=\"#research\">sección de investigación</a>, y sobre mis intereses fuera del ámbito académico en <a href=\"#personal-interests\">Intereses personales</a>."
-  },
+  "home.about.at-asu-i-work-with-prof": "En ASU trabajo con la <a href=\"https://search.asu.edu/profile/3187334\">profesora Sanchayeeta Borthakur</a> en el estudio del gas que rodea a las galaxias y del que hay en los grupos de galaxias.",
+  "home.about.i-also-use-bayesian-logic-to": "También uso la <a href=\"https://bayesianlogic.github.io/\">lógica bayesiana</a> para clasificar espectros de núcleos galácticos activos y supernovas.",
   "home.about.quick-facts": {
     "text": "Datos breves"
   },
@@ -151,6 +154,22 @@
   },
   "home.about.b-tech-engineering-physics-iit-delhi": {
     "text": "B.Tech, Ingeniería Física, IIT Delhi"
+  },
+  "home.result.where-is-the-missing-o-vi": "¿Dónde está el O VI que falta?",
+  "home.result.how-often-does-a-sightline-through": "¿Con qué frecuencia detectamos absorción por oxígeno cinco veces ionizado a lo largo de una línea de visión que atraviesa un grupo de galaxias? Medí esa fracción en dos simulaciones y la comparé con las observaciones.",
+  "home.result.both-simulations-fall-short-is-there": "Ambas simulaciones dan valores demasiado bajos. ¿Hay muy poco oxígeno en el gas o es menor la proporción que se encuentra en el estado de ionización adecuado?",
+  "home.result.project-page-english": "Página del proyecto (en inglés)",
+  "home.research.open-the-full-o-vi-covering": {
+    "text": "Abrir la figura completa de la fracción de cobertura de O VI, con ambos paneles"
+  },
+  "home.research.o-vi-covering-fraction-against-group": {
+    "text": "Fracción de cobertura de O VI frente a la masa del halo del grupo, en tres intervalos. En todos ellos, las medias de TNG50 (azul) y SIMBA (rojo) quedan por debajo de las observaciones rayadas de COS-IGrM; SIMBA da los valores más bajos."
+  },
+  "home.research.in-every-halo-mass-bin-simulated": {
+    "text": "En todos los intervalos de masa de halo, los grupos simulados muestran O VI en menos líneas de visión que las observadas por COS-IGrM (rayado): TNG50 en azul, SIMBA en rojo."
+  },
+  "home.research.figure-5-top-panel-singh-et": {
+    "text": "Figura 5 (panel superior), Singh et al. 2026, <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>; de <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>."
   },
   "home.research.ongoing-research-projects": {
     "text": "Proyectos de investigación en curso"
@@ -177,7 +196,7 @@
     "text": "Los medios intergaláctico (IGM) y circungaláctico (CGM) condicionan cómo se forman y evolucionan las galaxias. Quiero entender qué relación tienen con las galaxias los absorbedores de Mg II que se observan en los espectros de cuásares de fondo."
   },
   "home.research.using-mock-quasar-absorption-spectra-generated": {
-    "text": "A partir de espectros simulados de absorción de cuásares generados con simulaciones cosmológicas como <a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a> y <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a>, estudio si estos absorbedores proceden de material expulsado por galaxias con formación estelar o de grandes discos en rotación que acretan gas sobre ellas."
+    "text": "A partir de espectros simulados de absorción de cuásares generados con simulaciones cosmológicas como <a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a> y <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a>, estudio si estos absorbedores proceden de material expulsado por galaxias con formación estelar o de grandes discos en rotación que acretan gas sobre ellas."
   },
   "home.research.mg-ii-absorbers": {
     "text": "Absorbedores de Mg II"
@@ -188,27 +207,13 @@
   "home.research.o-vi-in-the-intra-group": {
     "text": "O VI en el medio intragrupo"
   },
-  "home.research.i-compare-o-vi-absorption-in": {
-    "text": "Comparo la absorción de O VI en espectros sintéticos de cuásares de 14 grupos de galaxias de cada una de las simulaciones <a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a> y <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a>, con 90,000 líneas de visión por grupo, con los datos del <a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">sondeo COS-IGrM</a>. Ambas simulaciones se quedan por debajo de la fracción de cobertura observada: 20.6&nbsp;&plusmn;&nbsp;2.6% en TNG50 y 6.0&nbsp;&plusmn;&nbsp;0.8% en SIMBA, frente al 44&nbsp;&plusmn;&nbsp;5% de COS-IGrM. Alrededor del 95% de los absorbedores simulados están ligados gravitacionalmente, y en TNG50 los más intensos se sitúan a menos de unos 200&nbsp;kpc de galaxias con formación estelar, algo que no se observa en SIMBA. Publiqué este trabajo como primer autor en <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a>."
-  },
-  "home.research.open-the-full-o-vi-covering": {
-    "text": "Abrir la figura completa de la fracción de cobertura de O VI, con ambos paneles"
-  },
-  "home.research.o-vi-covering-fraction-against-group": {
-    "text": "Fracción de cobertura de O VI frente a la masa del halo del grupo, en tres intervalos. En todos ellos, las medias de TNG50 (azul) y SIMBA (rojo) quedan por debajo de las observaciones rayadas de COS-IGrM; SIMBA da los valores más bajos."
-  },
-  "home.research.in-every-halo-mass-bin-simulated": {
-    "text": "En todos los intervalos de masa de halo, los grupos simulados muestran O VI en menos líneas de visión que las observadas por COS-IGrM (rayado): TNG50 en azul, SIMBA en rojo."
-  },
-  "home.research.figure-5-top-panel-singh-et": {
-    "text": "Figura 5 (panel superior), Singh et al. 2026, <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>; de <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>."
-  },
+  "home.research.i-compare-o-vi-absorption-in": "Comparo la absorción de O VI en espectros sintéticos de cuásares de 14 grupos de galaxias de cada una de las simulaciones <a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a> y <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a>, con 90,000 líneas de visión por grupo, con los datos del <a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">sondeo COS-IGrM</a>. Ambas simulaciones se quedan por debajo de la fracción de cobertura observada: 20.6&nbsp;&plusmn;&nbsp;2.6% en TNG50 y 6.0&nbsp;&plusmn;&nbsp;0.8% en SIMBA, frente al 44&nbsp;&plusmn;&nbsp;5% de COS-IGrM.",
+  "home.research.about-95-of-the-simulated-absorbers": "Alrededor del 95% de los absorbedores simulados están ligados gravitacionalmente, y en TNG50 los más intensos se sitúan a menos de unos 200&nbsp;kpc de galaxias con formación estelar, algo que no se observa en SIMBA. Publiqué este trabajo como primer autor en <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a>.",
   "home.research.spectral-classification-of-agn-and-supernovae": {
     "text": "Clasificación espectral de AGN y supernovas"
   },
-  "home.research.i-am-building-a-contingent-bayesian": {
-    "text": "Estoy desarrollando un modelo de lógica bayesiana contingente (<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>) que clasifica espectros de AGN y supernovas a partir de la detección, la anchura y los cocientes de sus líneas de emisión. El modelo incluye la atenuación por polvo y la variabilidad, y sus distribuciones a priori se basan en un sistema de ajuste e identificación de líneas que desarrollé. Por el camino escribí una extensión del lenguaje BLOG para VS Code, con resaltado de sintaxis, disponible en <a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a> y en <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a>. Trabajo en este proyecto con el <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Siddharth Srivastava</a> y el <a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Dr. Rolf Jansen</a>."
-  },
+  "home.research.i-am-building-a-contingent-bayesian": "Estoy desarrollando un modelo de lógica bayesiana contingente (<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>) que clasifica espectros de AGN y supernovas a partir de la detección, la anchura y los cocientes de sus líneas de emisión. El modelo incluye la atenuación por polvo y la variabilidad, y sus distribuciones a priori se basan en un sistema de ajuste e identificación de líneas que desarrollé.",
+  "home.research.along-the-way-i-wrote-a": "Por el camino escribí una extensión del lenguaje BLOG para VS Code, con resaltado de sintaxis, disponible en <a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a> y en <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a>. Trabajo en este proyecto con el <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Prof. Siddharth Srivastava</a> y el <a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Dr. Rolf Jansen</a>.",
   "home.research.supernovae": {
     "text": "Supernovas"
   },
@@ -236,6 +241,15 @@
   "home.research.open-explorer": {
     "text": "Abrir el explorador"
   },
+  "home.notebook.one-absorption-line-or-two": "¿Una línea de absorción o dos?",
+  "home.notebook.two-clouds-moving-at-different-velocities": "Dos nubes que se mueven a velocidades distintas pueden producir dos mínimos en un espectro. A baja resolución se confunden en uno solo. Prueba a cambiar la resolución en este modelo ilustrativo.",
+  "home.notebook.resolving-power": "Poder de resolución",
+  "home.notebook.what-does-44-mean": "¿Qué significa el 44 %?",
+  "home.notebook.imagine-looking-through-a-galaxy-group": "Imagina que observamos un grupo de galaxias a lo largo de 100 líneas de visión distintas. Una fracción de cobertura del 44 % significa que detectaríamos O VI en unas 44 de ellas. Nos indica con qué frecuencia vemos el ion. Medir la masa total de oxígeno es otra cuestión.",
+  "home.notebook.questions-i-m-pursuing": "Preguntas que investigo",
+  "home.notebook.can-mg-ii-distinguish-gas-in": "¿Podemos usar el Mg II para distinguir el gas de un disco en rotación del de un viento galáctico?",
+  "home.notebook.how-far-from-a-galaxy-can": "¿Hasta qué distancia de una galaxia podemos seguir viendo gas que gira con sus estrellas?",
+  "home.notebook.why-is-o-vi-so-rare": "¿Por qué es tan poco frecuente el O VI en los grupos de galaxias simulados?",
   "home.past-projects.earlier-research": {
     "text": "Investigación anterior"
   },
@@ -374,6 +388,7 @@
   "home.publications.publications-and-abstracts": {
     "text": "Publicaciones y resúmenes"
   },
+  "home.publications.peer-reviewed-articles": "Artículos revisados por pares",
   "home.publications.first-author": {
     "text": "Primer autor"
   },
@@ -386,9 +401,11 @@
   "home.publications.co-author": {
     "text": "Coautor"
   },
+  "home.publications.white-papers-and-preprints": "Libros blancos y prepublicaciones",
   "home.publications.second-author": {
     "text": "Segundo autor"
   },
+  "home.publications.conference-abstracts": "Resúmenes de congresos",
   "home.publications.show-all-publications": {
     "text": "Ver todas las publicaciones"
   },
@@ -533,6 +550,9 @@
   "home.timeline.institution-arizona-state-university-department": {
     "text": "<strong>Institución:</strong> Arizona State University | <strong>Departamento:</strong> School of Earth and Space Exploration (SESE)"
   },
+  "home.timeline.semester-spring-2026": {
+    "text": "<strong>Semestre:</strong> primavera de 2026"
+  },
   "home.timeline.ast-121-introduction-to-astronomy-laboratory": {
     "text": "AST 121: Introduction to Astronomy Laboratory"
   },
@@ -563,18 +583,9 @@
   "home.personal-interests.astrophotography": {
     "text": "Astrofotografía"
   },
-  "home.personal-interests.outside-of-my-academic-life-i": {
-    "text": "Fuera del ámbito académico, tengo intereses muy diversos que me mantienen activo e inspirado. Uno de mis pasatiempos favoritos es el ajedrez. Me encantará conectar con quien también juegue en chess.com; mi usuario es <a href=\"https://www.chess.com/member/voyager972\" target=\"_blank\" rel=\"noopener\">Voyager972</a>. Leer es otra de mis pasiones, sobre todo divulgación científica y no ficción."
-  },
-  "home.personal-interests.i-have-a-keen-interest-in": {
-    "text": "Me interesan mucho la geopolítica y la geografía. La música y el canto también ocupan un lugar importante en mi vida; disfruto especialmente de los gazales, la música sufí y las canciones hindi antiguas."
-  },
-  "home.personal-interests.i-am-also-interested-in-astrophotography": {
-    "text": "También me interesa la astrofotografía y aspiro a captar la belleza del cielo nocturno. Aunque todavía no he podido dedicarle tanto tiempo como quisiera, sigue siendo un objetivo que espero desarrollar en el futuro."
-  },
-  "home.personal-interests.thank-you-for-visiting-my-page": {
-    "text": "Gracias por visitar mi página. No dude en escribirme si comparte intereses similares o simplemente quiere ponerse en contacto."
-  },
+  "home.personal-interests.i-play-chess-as-voyager972-on": "Juego al ajedrez en Chess.com como <a href=\"https://www.chess.com/member/voyager972\">Voyager972</a>. ¡Rétame a una partida!",
+  "home.personal-interests.i-enjoy-singing-and-listening-to": "Me gusta cantar y escuchar gazales, música sufí y canciones antiguas en hindi. Leo libros de divulgación científica y de no ficción, y me interesan la geografía y la geopolítica.",
+  "home.personal-interests.i-d-like-to-spend-more": "Me gustaría dedicar más tiempo a fotografiar el cielo nocturno.",
   "home.contact.get-in-touch": {
     "text": "Contacto"
   },
@@ -598,6 +609,9 @@
   },
   "common.footer.2026-tanmay-singh-designed-by-bootstrapmade": {
     "text": "&copy; <span id=\"year\">2026</span> Tanmay Singh. Diseño de <a href=\"https://bootstrapmade.com/\" target=\"_blank\" rel=\"noopener\">BootstrapMade</a>, adaptado con una interfaz astrofísica propia."
+  },
+  "home.liquid-nav.sections": {
+    "text": "Secciones"
   },
   "home.page.back-to-top": {
     "text": "Volver arriba"
@@ -843,16 +857,16 @@
     "text": "<a href=\"https://astrobites.org\" target=\"_blank\" rel=\"noopener\">Astrobites</a>: resúmenes de artículos de investigación para estudiantes de grado"
   },
   "links.page.how-to-make-an-astrophysicist-a": {
-    "text": "<a href=\"https://www.howtobecomeanastronomer.com\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>: un sitio web con abundantes recursos y oportunidades en astronomía"
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>: un sitio web con abundantes recursos y oportunidades en astronomía"
   },
   "links.page.you-and-your-research-article-youtube": {
     "text": "<a href=\"https://www.youtube.com/watch?v=a1zDuOPkMSw\" target=\"_blank\" rel=\"noopener\">You and Your Research</a>: [Artículo][Vídeo de YouTube], Richard Hamming"
   },
   "links.page.astronomy-in-everyday-life-iau": {
-    "text": "<a href=\"https://www.iau.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>: IAU"
+    "text": "<a href=\"https://iauarchive.eso.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>: IAU"
   },
   "links.page.why-is-astronomy-important-ask-a": {
-    "text": "<a href=\"https://www.space.com/11558-why-astronomy-important.html\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>: Ask a Spaceman!, Paul M. Sutter"
+    "text": "<a href=\"https://www.space.com/why-astronomy-is-important-today\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>: Ask a Spaceman!, Paul M. Sutter"
   },
   "links.page.astronomy-in-our-daily-lives-canadian": {
     "text": "<a href=\"https://www.asc-csa.gc.ca/eng/sciences/astronomy-in-everyday-life.asp\" target=\"_blank\" rel=\"noopener\">Astronomy in our daily lives</a>: Agencia Espacial Canadiense"
@@ -861,7 +875,7 @@
     "text": "<a href=\"https://www.constellation-guide.com\" target=\"_blank\" rel=\"noopener\">Constelaciones</a>: (sugerido por Tina &amp; Stacy Martin)"
   },
   "links.page.sleeping-under-stars-planets-suggested-by": {
-    "text": "<a href=\"https://www.sleepingunderstars.com\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>: (sugerido por Payton &amp; Michelle Bass)"
+    "text": "<a href=\"https://naplab.com/guides/sleeping-under-stars-planets/\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>: (sugerido por Payton &amp; Michelle Bass)"
   },
   "links.page.how-to-send-and-reply-to": {
     "text": "<a href=\"https://matt.might.net/articles/how-to-email/\" target=\"_blank\" rel=\"noopener\">How to send and reply to Email</a>: Matt Might"
@@ -879,13 +893,13 @@
     "text": "<a href=\"http://matt.might.net/articles/phd-school-in-pictures/\" target=\"_blank\" rel=\"noopener\">The illustrated guide to a Ph.D.</a>: Matt Might, University of Utah"
   },
   "links.page.questions-to-ask-as-a-prospective": {
-    "text": "<a href=\"https://www.caltech.edu/about/news/questions-ask-prospective-graduate-student-45306\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>: Ryan Rubenzahl, Caltech"
+    "text": "<a href=\"https://rrubenza.github.io/blog/grad_questions.html\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>: Ryan Rubenzahl, Caltech"
   },
   "links.page.ph-d-admission-series-lilian-horin": {
-    "text": "<a href=\"https://www.lilianhorin.com/\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>: Lilian Horin, Harvard"
+    "text": "<a href=\"https://www.lillianhorin.com/phd-life\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>: Lillian Horin, Harvard"
   },
   "links.page.ph-d-guide-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>: Astrophysics Girl"
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/phd-guide/\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>: Astrophysics Girl"
   },
   "links.page.honest-advice-for-the-astronomy-grad": {
     "text": "Honest advice for the Astronomy grad school application process"
@@ -897,7 +911,7 @@
     "text": "<a href=\"https://astrobites.org\" target=\"_blank\" rel=\"noopener\">Guide to Graduate School</a>: Astrobites"
   },
   "links.page.funded-masters-programmes-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>: Astrophysics Girl"
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/funded-masters-programmes/\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>: Astrophysics Girl"
   },
   "links.page.all-about-phd-applications-lucy-lai": {
     "text": "<a href=\"https://lucylai.com\" target=\"_blank\" rel=\"noopener\">All about PhD applications</a>: Lucy Lai"
@@ -944,6 +958,9 @@
   "links.page.grammarly-online-english-grammar-check-basic": {
     "text": "<a href=\"https://www.grammarly.com\" target=\"_blank\" rel=\"noopener\">Grammarly</a>: corrector gramatical de inglés en línea (la versión básica es gratuita)."
   },
+  "js.zoom_in": "Acercar",
+  "js.zoom_out": "Alejar",
+  "js.close": "Cerrar",
   "ui.language": {
     "text": "Idioma"
   },
@@ -971,6 +988,7 @@
   "js.theme_button": {
     "text": "Tema: {current}. Cambiar a {next}."
   },
+  "js.motion_system": "Tu sistema ya solicita reducir el movimiento.",
   "js.read_more": {
     "text": "Leer más"
   },
@@ -1028,6 +1046,7 @@
   "js.form_checking": {
     "text": "Comprobando su dirección de correo..."
   },
+  "js.form_sending": "Enviando...",
   "js.form_domain": {
     "text": "Ese dominio de correo no parece existir o no acepta mensajes. Revise la dirección."
   },
@@ -1048,13 +1067,5 @@
   },
   "js.form_offline": {
     "text": "No se pudo enviar. Revise su conexión o escríbame a {email}."
-  },
-  "js.motion_system": "Tu sistema ya solicita reducir el movimiento.",
-  "js.form_sending": "Enviando...",
-  "home.liquid-nav.sections": {
-    "text": "Secciones"
-  },
-  "home.home.spring-2026": {"text": "Primavera 2026"},
-  "home.timeline.semester-spring-2026": {"text": "<strong>Semestre:</strong> primavera de 2026"},
-  "home.home.work-on-o-vi-in-galaxy": {"text": "Se publicó en <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a> un trabajo sobre el O VI en grupos de galaxias"}
+  }
 }

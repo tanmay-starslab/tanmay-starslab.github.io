@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Generated with tools/projects/build.py from tools/projects/$slug.html.in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  $theme
+  <title>$title | Tanmay Singh</title>
+  <meta name="description" content="$summary">
+  <meta name="author" content="Tanmay Singh">
+  <link rel="canonical" href="$url">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tanmay Singh">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="$title">
+  <meta property="og:url" content="$url">
+  <meta property="og:description" content="$summary">
+  <meta property="og:image" content="$image">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="$title — Tanmay Singh">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@TanmayS32807693">
+  <meta name="twitter:title" content="$title">
+  <meta name="twitter:description" content="$summary">
+  <meta name="twitter:image" content="$image">
+  <meta name="twitter:image:alt" content="$title — Tanmay Singh">
+  <script type="application/ld+json">
+$jsonld
+  </script>
+  <link rel="icon" href="/images/favicon/favicon-32.png">
+  <link rel="stylesheet" href="$site_css">
+  <link rel="stylesheet" href="/assets/css/project.css?v=1">
+  <link rel="preload" href="/assets/fonts/plate-display-common.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plate-text-common.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="$theme_toggle" defer></script>
+  <script src="$analytics" async></script>$figure_js
+</head>
+<body class="project-page">
+  <header class="masthead">
+    <a href="/">Tanmay Singh</a>
+    <button type="button" class="theme-toggle"><span>Theme</span></button>
+  </header>
+  <main>
+    <article>
+      <a class="return" href="/#$slug">← Back to research</a>
+$content
+    </article>
+  </main>
+  <footer>
+    <nav aria-label="More from Tanmay Singh">
+      <a href="/#publications">Publications</a>
+      <a href="/#notebook">Research notebook</a>
+    </nav>
+    <a href="mailto:$email">$email</a>
+  </footer>
+</body>
+</html>

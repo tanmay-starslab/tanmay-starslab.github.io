@@ -1,0 +1,9 @@
+<h1>Telling active galaxies and supernovae apart</h1>
+<p class="lead">How much can the emission lines in a spectrum tell us about its source? I’m building a Bayesian model to classify active galactic nuclei and supernovae.</p>
+
+<p>Consider two emission lines that we would normally expect to see together. If we detect only one, how much weight should we put on the missing line? Dust can dim one wavelength more than another, and the source itself can change over time.</p>
+<h2>From measured lines to a classification</h2>
+<p>I built a pipeline that identifies and fits spectral lines. I use its measurements to inform the priors in a model written in <a href="https://bayesianlogic.github.io/">Bayesian logic (BLOG)</a>. The model uses which lines are detected, how broad they are and the ratios of their strengths. It also accounts for dust attenuation and variability.</p>
+<p>I’m working on this with <a href="https://sidsrivast.github.io/">Siddharth Srivastava</a> and <a href="https://search.asu.edu/profile/435640">Rolf Jansen</a>.</p>
+<h2>Writing BLOG in VS Code</h2>
+<p>While working on the model, I wrote a syntax highlighter for BLOG. You can <a href="https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax">install the extension</a> or <a href="https://github.com/tanmay-starslab/blog-syntax">read the source on GitHub</a>.</p>

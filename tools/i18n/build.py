@@ -307,6 +307,9 @@ def build_sitemap(site, avail):
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{a}" href="{page_url(a, page)}"/>')
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{page_url("en", page)}"/>')
             out.append("  </url>")
+    for path in sorted((site / "research").glob("*/index.html")):
+        url = L.BASE_URL + "/" + path.parent.relative_to(site).as_posix() + "/"
+        out.append(f"  <url><loc>{url}</loc></url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
 

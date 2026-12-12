@@ -1,0 +1,9 @@
+<h1>What do Mg II lines tell us about gas around galaxies?</h1>
+<p class="lead">A quasar can illuminate gas far from a galaxy’s stars. I use synthetic spectra to ask whether that gas is leaving the galaxy or feeding it.</p>
+
+<p>When a quasar’s light passes through a cloud containing singly ionized magnesium, the cloud leaves two absorption lines in the spectrum. The pair is easy to recognise. Working out how the cloud got there is harder.</p>
+
+<h2>A wind or a rotating disk?</h2>
+<p>One possibility is that star formation in a nearby galaxy drove the gas out into its surroundings. Another is that we’re looking through a large rotating disk that’s drawing in fresh gas. In either case, an observer measures only the part of the motion along the line of sight.</p>
+<p>I use the <a href="https://www.tng-project.org/">IllustrisTNG</a> and <a href="https://arxiv.org/abs/1901.10203">SIMBA</a> simulations to make mock quasar spectra. In a simulation I can trace a sightline back through the gas that produced the absorption. That gives me a way to ask which features of a spectrum can distinguish these two explanations.</p>
+<p>There’s a related question further out in the halo. <a href="/research/kinematics/">Does the gas rotate with the galaxy?</a></p>

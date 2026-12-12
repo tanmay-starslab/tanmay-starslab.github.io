@@ -168,54 +168,31 @@
      style back — so the narrow, printed and reduced-motion pages are the
      original vertical stack and not a stack wearing a dead transform.
 
-     KEYBOARD, stated precisely rather than reassuringly. Right now NO research
-     card contains a focusable element — measured, all four report zero — so:
-       - a sighted keyboard user reaches every card by scrolling, which is what
-         drives the rail, so nothing is unreachable;
-       - a screen reader reads all four from the DOM regardless of the
-         transform, since nothing here is hidden or aria-hidden;
-       - and the focusin handler below therefore never fires today.
-     It stays because these cards are about to gain links (figures, papers), and
-     the day they do, the rail breaks in a way that is invisible to testing: it
-     moves by TRANSFORM, so a panel focused off-screen is, as far as the browser
-     is concerned, already in view — the native scroll-into-view does nothing
-     and the focused card stays invisible with the focus ring off-screen.
-     Converting the panel's offset into a page scroll position is the only thing
-     that works. It is a guard, not a feature, and this comment is the only
-     thing stopping it being read as one. */
-  mm.add("(min-width: 900px) and (prefers-reduced-motion: no-preference)", function () {
+     Native fragment jumps cannot account for the transformed row. Use a
+     shared set of measured stops for links, keyboard focus and the arrows. */
+  mm.add("(min-width: 901px) and (min-height: 640px) and (prefers-reduced-motion: no-preference)", function () {
     var rail = document.querySelector("#research .research-grid");
     var section = document.querySelector("#research");
     if (!rail || !section) return;
     var panels = g.utils.toArray("#research .research-card");
     if (panels.length < 2) return;
 
-    // The CSS that turns #research into a 2164px flex row is gated on this
-    // class, and this line is the only place it is added — after GSAP has
-    // loaded, after matchMedia has matched, and immediately before the tween
-    // that moves the rail is created. Gated on html.js instead, a blocked CDN
-    // left two of the four cards off-screen with no scroll affordance and no
-    // keyboard path. The revert below removes it, so dropping below 900px or
-    // switching on reduced motion also returns the stack.
+    // Leave all cards in a readable stack if the animation CDN is blocked.
     document.documentElement.classList.add("rail-ready");
 
-    // Travel is MEASURED, not derived from the panel count. The usual recipe
-    // is xPercent: -100 * (n - 1), which is only correct when each panel is
-    // exactly one viewport wide. Here four 520px cards in a 1400px viewport
-    // gave 1560px of tween against 844px of pinned scroll: the rail ran off
-    // the left edge well before the pin released and the reader spent the last
-    // third of the section looking at nothing.
-    // The rail does not start at x = 0 on screen — it starts at its parent's
-    // left inset, measured at 310px in a 1400px viewport (the rail's own left
-    // is 322; the container's 12px padding is not part of this quantity, which
-    // is why the last card ends 28px inside the edge rather than the 40 the
-    // constant below suggests). Leaving the inset out entirely left that card's
-    // right edge 242px OFF-screen at the end of the pin: the reader scrolls the
-    // whole section and never sees the end of it.
+    // Align both ends of the row with the reading column. On ultrawide
+    // displays this keeps the last two stops distinct.
+    var container = rail.parentElement;
     var travel = function () {
-      var inset = rail.parentNode ? rail.parentNode.getBoundingClientRect().left : 0;
-      return Math.max(0, rail.scrollWidth + inset - window.innerWidth + 40);
+      var style = getComputedStyle(container);
+      return Math.max(0, rail.scrollWidth - container.clientWidth +
+        parseFloat(style.paddingLeft) + parseFloat(style.paddingRight));
     };
+    function fitCards() {
+      var top = rail.getBoundingClientRect().top - section.getBoundingClientRect().top;
+      rail.style.setProperty("--available-card-height", Math.max(240, window.innerHeight - top - 16) + "px");
+    }
+    fitCards();
 
     // One transform on the rail, not four on the cards: a single promoted
     // layer, and it leaves the cards' own transform property free for the
@@ -238,27 +215,6 @@
       }
     });
 
-    function focusRecovery(e) {
-      var panel = e.target.closest(".research-card");
-      if (!panel) return;
-      // Keyboard focus only. A mouse or touch press focuses the link on pointerdown; scrolling the rail then moves the
-      // card under the pointer and the click lands elsewhere, so a card's link needed two clicks (owner, 2026-11-15).
-      try { if (!e.target.matches(":focus-visible")) return; } catch (err) { /* old browsers: keep the guard */ }
-      var st = railTween.scrollTrigger;
-      if (panels.indexOf(panel) < 0 || !st) return;
-      // Progress comes from the panel's own offset, so it stays correct with
-      // unequal panel widths and with the featured card sized differently.
-      var t = travel();
-      var p = t > 0 ? Math.min(1, Math.max(0, panel.offsetLeft / t)) : 0;
-      window.scrollTo({ top: st.start + p * (st.end - st.start), behavior: "auto" });
-    }
-    rail.addEventListener("focusin", focusRecovery);
-
-    // Progress readout and arrows. A pinned rail gives no hint that more cards
-    // follow, so "1 / 5" and a bar say it, and the arrows give a click and
-    // keyboard path through it. A card counts as reached when its right edge
-    // is on screen: by the leftmost-card measure the last two cards share
-    // progress 1 at this width, and the counter could never say 5 / 5.
     var nav = section.querySelector(".rail-nav");
     var navOff = function () {};
     if (nav) {
@@ -274,27 +230,54 @@
       var pending = -1, pendingAt = 0;
       nav.querySelector("[data-rail-total]").textContent = panels.length;
 
+      var jumps = nav.querySelectorAll(".rail-index a");
       var measureStops = function () {
         var t = travel();
-        var base = rail.getBoundingClientRect().left - (g.getProperty(rail, "x") || 0);
-        var last = panels.length - 1;
-        stops = panels.map(function (p, i) {
-          if (i === 0 || t <= 0) return 0;
-          if (i === last) return 1;
-          var right = base + p.offsetLeft + p.offsetWidth;
-          return Math.min(1, Math.max(0, (right - window.innerWidth + 28) / t));
+        var width = rail.scrollWidth - t;
+        stops = panels.map(function (panel, i) {
+          if (!i || !t) return 0;
+          if (i === panels.length - 1) return 1;
+          var center = panel.offsetLeft - panels[0].offsetLeft + panel.offsetWidth / 2;
+          return Math.min(1, Math.max(0, (center - width / 2) / t));
         });
       };
       var indexAt = function (p) {
         var k = 0;
-        for (var i = 0; i < stops.length; i++) if (stops[i] <= p + 0.01) k = i;
+        while (k + 1 < stops.length && p >= (stops[k] + stops[k + 1]) / 2) k++;
         return k;
       };
+      function jumpTo(k) {
+        var st = railTween.scrollTrigger;
+        if (!st || k < 0) return;
+        pending = -1;
+        window.scrollTo({ top: Math.round(st.start + stops[k] * (st.end - st.start)), behavior: "instant" });
+        // A keyboard focus ring must be visible right away, even if a smooth
+        // arrow command was still playing. Leave wheel scrolling scrubbed.
+        window.ScrollTrigger.update();
+        var scrub = st.getTween();
+        if (scrub) scrub.progress(1);
+      }
+      function focusRecovery(e) {
+        // Moving the rail under the pointer between down and up eats clicks.
+        if (!e.target.matches(":focus-visible")) return;
+        jumpTo(panels.indexOf(e.target.closest(".research-card")));
+      }
+      function followHash() {
+        if (!location.hash) return;
+        var card = document.getElementById(location.hash.slice(1));
+        if (card) jumpTo(panels.indexOf(card));
+      }
+      function onLoad() {
+        // Run once after the font and image refresh has measured pin spacing.
+        requestAnimationFrame(followHash);
+      }
       var paint = function () {
         var p = railTween.progress();
         var k = indexAt(p);
         barEl.style.transform = "scaleX(" + p.toFixed(4) + ")";
         if (k === shown) return;
+        if (jumps[shown]) jumps[shown].removeAttribute("aria-current");
+        if (jumps[k]) jumps[k].setAttribute("aria-current", "location");
         shown = k;
         curEl.textContent = k + 1;
         prevBtn.setAttribute("aria-disabled", k === 0 ? "true" : "false");
@@ -318,7 +301,24 @@
         var btn = e.target.closest("[data-rail]");
         if (btn) go(btn.getAttribute("data-rail") === "next" ? 1 : -1);
       };
-      var onRefresh = function () { measureStops(); shown = -1; paint(); };
+      var onRefresh = function () { fitCards(); measureStops(); paint(); };
+      function onJump(e) {
+        var link = e.target.closest("a[href^='#']");
+        if (!link || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button) return;
+        var panel = document.getElementById(link.hash.slice(1));
+        var k = panels.indexOf(panel);
+        if (k < 0) return;
+        e.preventDefault();
+        // Same-hash clicks must work too. Use native history for back/forward
+        // and let the language picker receive the new fragment.
+        if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+        window.dispatchEvent(new HashChangeEvent("hashchange"));
+        panel.focus({ preventScroll: true });
+      }
+      document.addEventListener("click", onJump);
+      rail.addEventListener("focusin", focusRecovery);
+      window.addEventListener("hashchange", followHash);
+      window.addEventListener("load", onLoad);
 
       nav.addEventListener("click", onClick);
       railTween.eventCallback("onUpdate", paint);
@@ -327,6 +327,11 @@
       paint();
 
       navOff = function () {
+        document.removeEventListener("click", onJump);
+        rail.removeEventListener("focusin", focusRecovery);
+        window.removeEventListener("hashchange", followHash);
+        window.removeEventListener("load", onLoad);
+        if (jumps[shown]) jumps[shown].removeAttribute("aria-current");
         nav.removeEventListener("click", onClick);
         railTween.eventCallback("onUpdate", null);
         window.ScrollTrigger.removeEventListener("refresh", onRefresh);
@@ -337,7 +342,7 @@
     return function () {
       document.documentElement.classList.remove("rail-ready");
       navOff();
-      rail.removeEventListener("focusin", focusRecovery);
+      rail.style.removeProperty("--available-card-height");
       g.set(rail, { clearProps: "all" });
       g.set(panels, { clearProps: "all" });
     };

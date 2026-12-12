@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Generated with tools/projects/build.py from tools/projects/kinematics.html.in. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    /* Theme before first paint, so the page never flashes the wrong one: the
+       visitor's own choice if they have made one (light, dark or midnight; a
+       "dark" stored before midnight existed is the new dark), otherwise their
+       system's (light -> light, dark -> dark). */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) { /* blocked storage */ }
+      if (t !== "light" && t !== "dark" && t !== "midnight") {
+        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <title>Does the outer gas rotate with the galaxy? | Tanmay Singh</title>
+  <meta name="description" content="I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.">
+  <meta name="author" content="Tanmay Singh">
+  <link rel="canonical" href="https://tanmaysingh.uk/research/kinematics/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Tanmay Singh">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Does the outer gas rotate with the galaxy?">
+  <meta property="og:url" content="https://tanmaysingh.uk/research/kinematics/">
+  <meta property="og:description" content="I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.">
+  <meta property="og:image" content="https://tanmaysingh.uk/research/kinematics/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Does the outer gas rotate with the galaxy? — Tanmay Singh">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@TanmayS32807693">
+  <meta name="twitter:title" content="Does the outer gas rotate with the galaxy?">
+  <meta name="twitter:description" content="I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.">
+  <meta name="twitter:image" content="https://tanmaysingh.uk/research/kinematics/preview.jpg">
+  <meta name="twitter:image:alt" content="Does the outer gas rotate with the galaxy? — Tanmay Singh">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "url": "https://tanmaysingh.uk/research/kinematics/",
+      "headline": "Does the outer gas rotate with the galaxy?",
+      "description": "I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.",
+      "inLanguage": "en",
+      "image": "https://tanmaysingh.uk/research/kinematics/preview.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Tanmay Singh",
+        "url": "https://tanmaysingh.uk/"
+      }
+    }
+  </script>
+  <link rel="icon" href="/images/favicon/favicon-32.png">
+  <link rel="stylesheet" href="/assets/css/site.css?v=2">
+  <link rel="stylesheet" href="/assets/css/project.css?v=1">
+  <link rel="preload" href="/assets/fonts/plate-display-common.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plate-text-common.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/assets/js/theme-toggle.js?v=5" defer></script>
+  <script src="/assets/js/analytics.js?v=2" async></script>
+</head>
+<body class="project-page">
+  <header class="masthead">
+    <a href="/">Tanmay Singh</a>
+    <button type="button" class="theme-toggle"><span>Theme</span></button>
+  </header>
+  <main>
+    <article>
+      <a class="return" href="/#kinematics">← Back to research</a>
+      <h1>Does the outer gas rotate with the galaxy?</h1>
+      <p class="lead">I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.</p>
+
+      <p>Imagine looking at a rotating galaxy from the side. The stars on one side are moving towards us and those on the other side are moving away. Now move the sightline off the visible disk, into the surrounding gas. How far out can we still see the same pattern?</p>
+      <h2>Measuring the motion of the gas</h2>
+      <p>I study the outer circumgalactic medium of galaxies around the characteristic luminosity L* in <a href="https://www.tng-project.org/data/downloads/TNG50-1/">TNG50-1</a>. I use three absorption lines to measure velocities along sightlines through their halos.</p>
+      <ul>
+        <li>Lyα from neutral hydrogen</li>
+        <li>C II λ1334 from singly ionized carbon</li>
+        <li>Si III λ1206 from doubly ionized silicon</li>
+      </ul>
+      <p>I’m classifying the motions in these spectra and estimating the uncertainties. The tricky part is that several clouds can contribute to one absorption profile, and each velocity measures just one component of a cloud’s motion.</p>
+      <p>In the <a href="/research/explorer/">Sightline Explorer</a>, select two different sightlines through the same galaxy. How do the absorption profiles change?</p>
+    </article>
+  </main>
+  <footer>
+    <nav aria-label="More from Tanmay Singh">
+      <a href="/#publications">Publications</a>
+      <a href="/#notebook">Research notebook</a>
+    </nav>
+    <a href="mailto:tsingh65@asu.edu">tsingh65@asu.edu</a>
+  </footer>
+</body>
+</html>

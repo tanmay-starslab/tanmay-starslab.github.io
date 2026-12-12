@@ -1934,6 +1934,14 @@ html.intro-skipped #intro-scrim {
   min-height: 660px;
 }
 
+/* Contain the rotating highlight inside the card's scrollable bounds. */
+.research-card.featured > .glow-clip {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  border-radius: inherit;
+}
 .card-glow {
   position: absolute;
   inset: auto -20% -35% 18%;
@@ -3302,7 +3310,7 @@ sub { font-size: 0.72em; vertical-align: -0.18em; }
   animation: rimSweep 16s linear infinite;
 }
 
-.research-card.featured > .card-glow {
+.research-card.featured .card-glow {
   position: absolute;
   inset: 0;          /* -3px was clipped away by the card's overflow: hidden */
   height: auto;      /* the base rule's height: 300px orphaned this on a
@@ -3322,7 +3330,7 @@ sub { font-size: 0.72em; vertical-align: -0.18em; }
 
 @media (prefers-reduced-motion: reduce) {
   .research-card.featured::after,
-  .research-card.featured > .card-glow { animation: none !important; }
+  .research-card.featured .card-glow { animation: none !important; }
 }
 
 /* forced-colors drops backdrop-filter, box-shadow and pseudo backgrounds, so
@@ -4262,7 +4270,7 @@ html[data-gpu="software"] .hero-portrait,
 html[data-gpu="software"] .hero-portrait .portrait-halo,
 html[data-gpu="software"] .hero-portrait .portrait-rim,
 html[data-gpu="software"] .research-card.featured::after,
-html[data-gpu="software"] .research-card.featured > .card-glow {
+html[data-gpu="software"] .research-card.featured .card-glow {
   animation: none !important;
 }
 

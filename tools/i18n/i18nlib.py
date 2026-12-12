@@ -54,6 +54,9 @@ LANG_ORDER = list(LANGS)
 
 # Strings that are not in the HTML. {placeholders} must survive translation.
 UI_STRINGS = {
+    "js.zoom_in": ("Zoom in", "figure control"),
+    "js.zoom_out": ("Zoom out", "figure control"),
+    "js.close": ("Close", "figure control"),
     "ui.language": ("Language", "language picker button label (screen readers; the visible label is the current language's own name)"),
     "ui.machine_note": ('This page was machine-translated from English. <a href="{en_url}">Read the original</a>.',
                         "small note in the page footer of every translated page; keep the link tag and {en_url} as is"),
@@ -101,6 +104,7 @@ UI_STRINGS = {
 # products, datasets or codes: the owner's name, institutions, simulations,
 # surveys, software, journals.
 KEEP_EXACT = {
+    "NASA ADS", "ORCID", "Singh et al. · ApJ 1003, 110",
     "Tanmay Singh", "Arizona State University", "School of Earth and Space Exploration", "Indian Institute of Technology Delhi",
     "IIT Delhi", "Raman Research Institute", "TNG50", "TNG50-1", "IllustrisTNG", "SIMBA", "COS-IGrM", "HST/COS G130M", "CLOUDY",
     "XGBoost", "BLOG", "AGN", "RHT", "ACF", "MHD", "ERA5", "PWV", "MURaM", "OpenCV", "NumPy", "Python", "Cascade", "Code Ocean",
@@ -123,7 +127,7 @@ def _has(chain, tag=None, cls=None, id_=None):
 
 _ROLE_RE = re.compile(r"^(First|Second|Co)[- ]author$")
 KEEP_WHERE = [
-    ("paper title", lambda ch, t: ch[-1][0] == "h3" and _has(ch, cls="publication-card")),
+    ("paper title", lambda ch, t: ch[-1][0] in ("h3", "h4") and _has(ch, cls="publication-card")),
     ("author list", lambda ch, t: ch[-1][0] == "p" and _has(ch, cls="publication-card")),
     ("journal / volume", lambda ch, t: _has(ch, cls="publication-meta") and not _ROLE_RE.match(t)),  # the role is translated
     ("talk title", lambda ch, t: _has(ch, cls="cv-title") and _has(ch, id_="talks")),

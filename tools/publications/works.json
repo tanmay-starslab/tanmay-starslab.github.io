@@ -1,0 +1,142 @@
+[
+  {
+    "key": "Singh2026ApJ",
+    "kind": "article",
+    "author": [
+      "Singh, Tanmay",
+      "Borthakur, Sanchayeeta",
+      "Nelson, Dylan",
+      "Davé, Romeel",
+      "McCabe, Tyler"
+    ],
+    "title": "Analysis of Synthetic O VI Absorption Associated with Galaxy Groups in SIMBA and TNG50 Simulations",
+    "journal": "The Astrophysical Journal",
+    "year": "2026",
+    "month": "may",
+    "volume": "1003",
+    "number": "1",
+    "pages": "110",
+    "doi": "10.3847/1538-4357/ae632b",
+    "eprint": "2604.18808",
+    "primaryClass": "astro-ph.GA",
+    "short": "ApJ",
+    "scholar": "2osOgNQ5qMEC"
+  },
+  {
+    "key": "Singh2026AJ",
+    "kind": "article",
+    "author": [
+      "Singh, Tanmay",
+      "Sathyanarayana Rao, Mayuri",
+      "Basu Thakur, Ritoban"
+    ],
+    "title": "Site Quality Analysis for an Indian Submillimeter Telescope: A Reanalysis-based Approach",
+    "journal": "The Astronomical Journal",
+    "year": "2026",
+    "month": "may",
+    "volume": "171",
+    "number": "6",
+    "pages": "331",
+    "doi": "10.3847/1538-3881/ae5e4e",
+    "eprint": "2604.13487",
+    "primaryClass": "astro-ph.IM",
+    "short": "AJ",
+    "scholar": "9yKSN-GCB0IC"
+  },
+  {
+    "key": "Singh2026IJPhys",
+    "kind": "article",
+    "author": [
+      "Singh, Tanmay",
+      "Singh, Raj Aryan",
+      "Koike, Fumihiro",
+      "Iizawa, Masatomi",
+      "Azuma, Yoshiro"
+    ],
+    "title": "Scattering angle dependence of Fano resonance profiles in cold atomic collisions analyzed with the complex valued $w$ parameter",
+    "journal": "Indian Journal of Physics",
+    "year": "2026",
+    "month": "mar",
+    "volume": "100",
+    "number": "6",
+    "pages": "2179--2187",
+    "doi": "10.1007/s12648-026-03956-2",
+    "eprint": "2507.17674",
+    "primaryClass": "physics.atom-ph",
+    "short": "Indian J. Phys.",
+    "scholar": "u5HHmVD_uO8C"
+  },
+  {
+    "key": "Roy2026ApJL",
+    "kind": "article",
+    "author": [
+      "Roy, Namrata",
+      "Borthakur, Sanchayeeta",
+      "Heckman, Timothy",
+      "Singh, Tanmay"
+    ],
+    "title": "Lighting Up the Circumgalactic Medium: Strong, Jet-aligned Hα Emission around Radio Galaxies",
+    "journal": "The Astrophysical Journal Letters",
+    "year": "2026",
+    "month": "sep",
+    "volume": "1009",
+    "number": "2",
+    "pages": "L34",
+    "doi": "10.3847/2041-8213/ae9cbd",
+    "eprint": "2606.30088",
+    "primaryClass": "astro-ph.GA",
+    "short": "ApJL"
+  },
+  {
+    "key": "Borthakur2026HST",
+    "kind": "misc",
+    "author": [
+      "Borthakur, Sanchayeeta",
+      "Singh, Tanmay",
+      "French, David",
+      "Faerman, Yakov",
+      "Rubin, Kate",
+      "Koplitz, Brad",
+      "Bordoloi, Rongmon",
+      "Cashman, Frances H.",
+      "Hayes, Matthew J.",
+      "Zheng, Yong",
+      "Burchett, Joseph N.",
+      "Charlton, Jane C.",
+      "Chen, Hsiao-Wen",
+      "Fox, Andrew J.",
+      "Guo, Yucheng",
+      "Heckman, Timothy M.",
+      "Howk, Christopher J.",
+      "Johnson, Sean D.",
+      "Kacprzak, Glenn G.",
+      "Kulkarni, Varsha P.",
+      "Lehner, Nicolas",
+      "Muzahid, Sowgat",
+      "Roy, Namrata",
+      "Scannapieco, Evan",
+      "Werk, Jessica K."
+    ],
+    "title": "Revealing Cosmic Ecosystems with the Hubble Space Telescope in 2030s and Beyond",
+    "year": "2026",
+    "eprint": "2606.11506",
+    "primaryClass": "astro-ph.IM",
+    "short": "White paper, HST STScI call"
+  },
+  {
+    "key": "Singh2026AAS",
+    "kind": "inproceedings",
+    "author": [
+      "Singh, Tanmay",
+      "Borthakur, Sanchayeeta",
+      "Nelson, Dylan",
+      "McCabe, Tyler"
+    ],
+    "title": "Analysis of synthetic O VI absorption in galaxy groups of SIMBA and IllustrisTNG simulations",
+    "booktitle": "American Astronomical Society Meeting Abstracts",
+    "year": "2026",
+    "volume": "247",
+    "pages": "174.05",
+    "scholar": "d1gkVwhDpl0C"
+  }
+]

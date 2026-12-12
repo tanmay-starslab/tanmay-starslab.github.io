@@ -46,7 +46,7 @@
     // clipboard is the BibTeX exactly as written.
     const bibtex = tpl.content.textContent.trim();
     const label = btn.querySelector("[data-cite-label]");
-    const title = card.querySelector("h3");
+    const title = card.querySelector("h3, h4");
     btn.setAttribute("aria-label", tr("js.cite_for", "Copy BibTeX for {title}").replace("{title}", title ? title.textContent.trim() : tr("js.this_paper", "this paper")));
     btn.hidden = false;
 

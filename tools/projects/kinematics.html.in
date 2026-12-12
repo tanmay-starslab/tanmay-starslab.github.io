@@ -1,0 +1,13 @@
+<h1>Does the outer gas rotate with the galaxy?</h1>
+<p class="lead">I’ve generated about 75,000 synthetic spectra to look for gas moving with or against the rotation of galaxies in the TNG50-1 simulation.</p>
+
+<p>Imagine looking at a rotating galaxy from the side. The stars on one side are moving towards us and those on the other side are moving away. Now move the sightline off the visible disk, into the surrounding gas. How far out can we still see the same pattern?</p>
+<h2>Measuring the motion of the gas</h2>
+<p>I study the outer circumgalactic medium of galaxies around the characteristic luminosity L* in <a href="https://www.tng-project.org/data/downloads/TNG50-1/">TNG50-1</a>. I use three absorption lines to measure velocities along sightlines through their halos.</p>
+<ul>
+  <li>Lyα from neutral hydrogen</li>
+  <li>C II λ1334 from singly ionized carbon</li>
+  <li>Si III λ1206 from doubly ionized silicon</li>
+</ul>
+<p>I’m classifying the motions in these spectra and estimating the uncertainties. The tricky part is that several clouds can contribute to one absorption profile, and each velocity measures just one component of a cloud’s motion.</p>
+<p>In the <a href="/research/explorer/">Sightline Explorer</a>, select two different sightlines through the same galaxy. How do the absorption profiles change?</p>

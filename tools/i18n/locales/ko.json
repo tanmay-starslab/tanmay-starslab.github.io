@@ -55,6 +55,7 @@
     "text": "연구",
     "context": "index.html #home: button; index.html #navmenu: navigation menu item; useful-links.html #navmenu: navigation menu item"
   },
+  "common.navmenu.research-notebook": "연구 노트",
   "common.navmenu.past-projects": {
     "text": "이전 프로젝트",
     "context": "index.html #navmenu: navigation menu item; useful-links.html #navmenu: navigation menu item"
@@ -75,6 +76,7 @@
     "text": "학력",
     "context": "index.html #navmenu: navigation menu item; index.html #timeline: section heading; useful-links.html #navmenu: navigation menu item"
   },
+  "common.navmenu.teaching": "강의",
   "common.navmenu.personal-interests": {
     "text": "개인 관심사",
     "context": "index.html #navmenu: navigation menu item; index.html #personal-interests: section heading; useful-links.html #navmenu: navigation menu item"
@@ -115,14 +117,8 @@
     "text": "LinkedIn의 Tanmay Singh",
     "context": "index.html #header: screen-reader label on <a>; useful-links.html #header: screen-reader label on <a>"
   },
-  "home.home.fourth-year-ph-d-student-astrophysics": {
-    "text": "박사과정 4년차 | 천체물리학",
-    "context": "index.html #home: role line under the name"
-  },
-  "home.home.hi-i-am-tanmay-currently-a": {
-    "text": "안녕하세요! 저는 Tanmay입니다. 현재 <a href=\"https://www.asu.edu/\" target=\"_blank\" rel=\"noopener\">Arizona State University</a> <a href=\"https://sese.asu.edu/\" target=\"_blank\" rel=\"noopener\">School of Earth and Space Exploration</a>에서 <a href=\"https://search.asu.edu/profile/3187334\" target=\"_blank\" rel=\"noopener\">Sanchayeeta Borthakur 교수</a>의 지도를 받는 박사과정 학생입니다. 주로 우주론적 시뮬레이션을 활용해 은하의 형성과 그 진화에 영향을 미치는 과정을 폭넓게 연구하고 있습니다.",
-    "context": "index.html #home: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.home.i-study-the-gas-around-galaxies": "저는 은하 주변의 가스를 연구합니다. 가스는 은하로 흘러들어갈까요, 밖으로 흘러나올까요, 아니면 은하와 함께 회전할까요? 시뮬레이션을 통해 각 운동이 멀리 있는 퀘이사의 스펙트럼에 어떻게 나타나는지 살펴봅니다.",
+  "home.home.explore-a-simulated-quasar-spectrum": "모의 퀘이사 스펙트럼 살펴보기",
   "home.home.primary-actions": {
     "text": "주요 버튼",
     "context": "index.html #home: screen-reader label on <div>"
@@ -134,10 +130,6 @@
   "home.home.news": {
     "text": "소식",
     "context": "index.html #home: paragraph"
-  },
-  "home.home.i-was-a-guest-instructor-for": {
-    "text": "ASU 대학원 과목 AST 531(은하와 우주론)에서 객원 강사를 맡았습니다",
-    "context": "index.html #home: span"
   },
   "home.home.jul-2026": {
     "text": "2026년 7월",
@@ -159,6 +151,16 @@
     "text": "2026년 5월",
     "context": "index.html #home: date; index.html #talks: date"
   },
+  "home.home.work-on-o-vi-in-galaxy": {
+    "text": "은하군의 O VI에 관한 연구가 <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a>에 게재되었습니다"
+  },
+  "home.home.spring-2026": {
+    "text": "2026년 봄"
+  },
+  "home.home.i-was-a-guest-instructor-for": {
+    "text": "ASU 대학원 과목 AST 531(은하와 우주론)에서 객원 강사를 맡았습니다",
+    "context": "index.html #home: span"
+  },
   "home.home.portrait-of-tanmay-singh": {
     "text": "Tanmay Singh의 초상 사진",
     "context": "index.html #home: image alt text (describes the image for screen readers) on <img>"
@@ -171,10 +173,8 @@
     "text": "ASU에 오기 전, 2023년 7월 <a href=\"https://en.wikipedia.org/wiki/IIT_Delhi\" target=\"_blank\" rel=\"noopener\">Indian Institute of Technology Delhi</a>에서 공학물리학 B.Tech 학위를 받았습니다. 2022년 5월부터 7월까지는 Bangalore의 <a href=\"https://en.wikipedia.org/wiki/Raman_Research_Institute\" target=\"_blank\" rel=\"noopener\">Raman Research Institute</a>에서 방문 학생으로 연구했습니다. <a href=\"https://en.wikipedia.org/wiki/Lucknow\" target=\"_blank\" rel=\"noopener\">인도 Lucknow</a>에서 태어나고 자랐습니다.",
     "context": "index.html #about: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
-  "home.about.my-current-research-uses-cosmological-simulation": {
-    "text": "현재는 우주론적 시뮬레이션과 합성 퀘이사 흡수 스펙트럼을 이용해 은하와 은하군에 연관된 기체를 연구하고 있습니다. 또한 <a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">베이지안 논리</a>를 이용한 AGN과 초신성의 확률적 분광 분류도 연구하고 있습니다. 진행 중인 프로젝트는 <a href=\"#research\">연구 섹션</a>에서, 연구 외의 관심사는 <a href=\"#personal-interests\">개인 관심사</a>에서 더 보실 수 있습니다.",
-    "context": "index.html #about: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.about.at-asu-i-work-with-prof": "애리조나 주립대학교에서 <a href=\"https://search.asu.edu/profile/3187334\">Sanchayeeta Borthakur 교수님</a>과 함께 은하 주변과 은하군 내부의 가스를 연구합니다.",
+  "home.about.i-also-use-bayesian-logic-to": "<a href=\"https://bayesianlogic.github.io/\">베이즈 논리</a>를 이용해 활동은하핵과 초신성의 스펙트럼을 분류하는 연구도 합니다.",
   "home.about.quick-facts": {
     "text": "간단한 정보",
     "context": "index.html #about: screen-reader label on <dl>"
@@ -202,6 +202,26 @@
   "home.about.b-tech-engineering-physics-iit-delhi": {
     "text": "B.Tech, 공학물리학, IIT Delhi",
     "context": "index.html #about: fact value"
+  },
+  "home.result.where-is-the-missing-o-vi": "사라진 O VI는 어디에 있을까요?",
+  "home.result.how-often-does-a-sightline-through": "은하군을 통과하는 시선 중 전자 다섯 개를 잃은 산소 이온의 흡수가 보이는 비율은 얼마나 될까요? 두 시뮬레이션에서 이 비율을 측정해 관측 결과와 비교했습니다.",
+  "home.result.both-simulations-fall-short-is-there": "두 시뮬레이션 모두 관측값에 못 미쳤습니다. 가스에 산소가 적은 걸까요, 아니면 이 이온화 상태에 있는 산소의 비율이 낮은 걸까요?",
+  "home.result.project-page-english": "프로젝트 소개(영어)",
+  "home.research.open-the-full-o-vi-covering": {
+    "text": "O VI 피복률 그림 전체(두 패널) 열기",
+    "context": "index.html #research: screen-reader label on <a>"
+  },
+  "home.research.o-vi-covering-fraction-against-group": {
+    "text": "은하군 헤일로 질량 세 구간에 따른 O VI 피복률. 모든 구간에서 TNG50(파란색)과 SIMBA(빨간색)의 평균은 빗금 친 COS-IGrM 관측값보다 낮으며, SIMBA가 가장 낮습니다.",
+    "context": "index.html #research: image alt text (describes the image for screen readers) on <img>"
+  },
+  "home.research.in-every-halo-mass-bin-simulated": {
+    "text": "모든 헤일로 질량 구간에서 시뮬레이션 은하군은 COS-IGrM 관측(빗금)보다 더 적은 시선에서 O VI를 보입니다. TNG50은 파란색, SIMBA는 빨간색입니다.",
+    "context": "index.html #research: figure caption (keep the credit and its links as they are)"
+  },
+  "home.research.figure-5-top-panel-singh-et": {
+    "text": "그림 5(위 패널), Singh et al. 2026, <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>; 출처 <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>.",
+    "context": "index.html #research: figure caption (keep the credit and its links as they are); HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "home.research.ongoing-research-projects": {
     "text": "진행 중인 연구 프로젝트",
@@ -236,7 +256,7 @@
     "context": "index.html #research: paragraph"
   },
   "home.research.using-mock-quasar-absorption-spectra-generated": {
-    "text": "<a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a>와 <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a> 같은 우주론적 시뮬레이션에서 생성한 모의 퀘이사 흡수 스펙트럼을 이용해, 이 흡수체가 별 형성 은하에서 분출된 물질에서 비롯되는지, 아니면 은하로 기체를 강착시키는 거대한 회전 원반에서 비롯되는지 살펴보고 있습니다.",
+    "text": "<a href=\"https://www.tng-project.org/\" target=\"_blank\" rel=\"noopener\">IllustrisTNG</a>와 <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a> 같은 우주론적 시뮬레이션에서 생성한 모의 퀘이사 흡수 스펙트럼을 이용해, 이 흡수체가 별 형성 은하에서 분출된 물질에서 비롯되는지, 아니면 은하로 기체를 강착시키는 거대한 회전 원반에서 비롯되는지 살펴보고 있습니다.",
     "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "home.research.mg-ii-absorbers": {
@@ -251,34 +271,14 @@
     "text": "은하군 내 매질의 O VI",
     "context": "index.html #research: card / sub-section heading"
   },
-  "home.research.i-compare-o-vi-absorption-in": {
-    "text": "<a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a>과 <a href=\"http://simba.roe.ac.uk/\" target=\"_blank\" rel=\"noopener\">SIMBA</a>에서 각각 14개 은하군을 골라 은하군마다 90,000개 시선의 합성 퀘이사 스펙트럼을 만들고, 그 O VI 흡수를 <a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">COS-IGrM 서베이</a>와 비교합니다. 두 시뮬레이션 모두 관측된 피복률에 미치지 못합니다. COS-IGrM의 44&nbsp;&plusmn;&nbsp;5%에 비해 TNG50은 20.6&nbsp;&plusmn;&nbsp;2.6%, SIMBA는 6.0&nbsp;&plusmn;&nbsp;0.8%입니다. 시뮬레이션 흡수체의 약 95%는 중력적으로 속박되어 있으며, TNG50에서는 가장 강한 흡수체가 별 형성 은하로부터 약 200&nbsp;kpc 이내에 놓이지만 SIMBA에서는 이런 경향이 나타나지 않습니다. 이 연구는 <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a>에 제1저자 논문으로 발표했습니다.",
-    "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
-  "home.research.open-the-full-o-vi-covering": {
-    "text": "O VI 피복률 그림 전체(두 패널) 열기",
-    "context": "index.html #research: screen-reader label on <a>"
-  },
-  "home.research.o-vi-covering-fraction-against-group": {
-    "text": "은하군 헤일로 질량 세 구간에 따른 O VI 피복률. 모든 구간에서 TNG50(파란색)과 SIMBA(빨간색)의 평균은 빗금 친 COS-IGrM 관측값보다 낮으며, SIMBA가 가장 낮습니다.",
-    "context": "index.html #research: image alt text (describes the image for screen readers) on <img>"
-  },
-  "home.research.in-every-halo-mass-bin-simulated": {
-    "text": "모든 헤일로 질량 구간에서 시뮬레이션 은하군은 COS-IGrM 관측(빗금)보다 더 적은 시선에서 O VI를 보입니다. TNG50은 파란색, SIMBA는 빨간색입니다.",
-    "context": "index.html #research: figure caption (keep the credit and its links as they are)"
-  },
-  "home.research.figure-5-top-panel-singh-et": {
-    "text": "그림 5(위 패널), Singh et al. 2026, <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ 1003, 110</a>; 출처 <a href=\"https://arxiv.org/abs/2604.18808\" target=\"_blank\" rel=\"noopener\">arXiv:2604.18808</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>.",
-    "context": "index.html #research: figure caption (keep the credit and its links as they are); HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.research.i-compare-o-vi-absorption-in": "<a href=\"https://www.tng-project.org/data/downloads/TNG50-1/\" target=\"_blank\" rel=\"noopener\">TNG50</a>과 <a href=\"https://arxiv.org/abs/1901.10203\" target=\"_blank\" rel=\"noopener\">SIMBA</a>에서 각각 14개 은하군을 골라 은하군마다 90,000개 시선의 합성 퀘이사 스펙트럼을 만들고, 그 O VI 흡수를 <a href=\"https://doi.org/10.3847/1538-4357/ac283c\" target=\"_blank\" rel=\"noopener\">COS-IGrM 서베이</a>와 비교합니다. 두 시뮬레이션 모두 관측된 피복률에 미치지 못합니다. COS-IGrM의 44&nbsp;&plusmn;&nbsp;5%에 비해 TNG50은 20.6&nbsp;&plusmn;&nbsp;2.6%, SIMBA는 6.0&nbsp;&plusmn;&nbsp;0.8%입니다.",
+  "home.research.about-95-of-the-simulated-absorbers": "시뮬레이션 흡수체의 약 95%는 중력적으로 속박되어 있으며, TNG50에서는 가장 강한 흡수체가 별 형성 은하로부터 약 200&nbsp;kpc 이내에 놓이지만 SIMBA에서는 이런 경향이 나타나지 않습니다. 이 연구는 <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">The Astrophysical Journal</a>에 제1저자 논문으로 발표했습니다.",
   "home.research.spectral-classification-of-agn-and-supernovae": {
     "text": "AGN과 초신성의 분광 분류",
     "context": "index.html #research: card / sub-section heading"
   },
-  "home.research.i-am-building-a-contingent-bayesian": {
-    "text": "방출선의 검출 여부, 선폭, 선 세기 비를 바탕으로 AGN과 초신성 스펙트럼을 분류하는 조건부 베이지안 논리(<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>) 모델을 만들고 있습니다. 이 모델은 먼지 감쇠와 변광을 반영하며, 제가 직접 만든 선 맞춤 및 식별 파이프라인이 사전 분포를 정해 줍니다. 그 과정에서 구문 강조를 지원하는 VS Code용 BLOG 언어 확장도 만들었으며, <a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a>와 <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a>에서 받을 수 있습니다. 이 연구는 <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Siddharth Srivastava 교수</a>, <a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Rolf Jansen 박사</a>와 함께 진행하고 있습니다.",
-    "context": "index.html #research: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
+  "home.research.i-am-building-a-contingent-bayesian": "방출선의 검출 여부, 선폭, 선 세기 비를 바탕으로 AGN과 초신성 스펙트럼을 분류하는 조건부 베이지안 논리(<a href=\"https://bayesianlogic.github.io/\" target=\"_blank\" rel=\"noopener\">BLOG</a>) 모델을 만들고 있습니다. 이 모델은 먼지 감쇠와 변광을 반영하며, 제가 직접 만든 선 맞춤 및 식별 파이프라인이 사전 분포를 정해 줍니다.",
+  "home.research.along-the-way-i-wrote-a": "그 과정에서 구문 강조를 지원하는 VS Code용 BLOG 언어 확장도 만들었으며, <a href=\"https://marketplace.visualstudio.com/items?itemName=TanmaySingh97.blog-bayesian-logic-syntax\" target=\"_blank\" rel=\"noopener\">VS Code Marketplace</a>와 <a href=\"https://github.com/tanmay-starslab/blog-syntax\" target=\"_blank\" rel=\"noopener\">GitHub</a>에서 받을 수 있습니다. 이 연구는 <a href=\"https://sidsrivast.github.io/\" target=\"_blank\" rel=\"noopener\">Siddharth Srivastava 교수</a>, <a href=\"https://search.asu.edu/profile/435640\" target=\"_blank\" rel=\"noopener\">Rolf Jansen 박사</a>와 함께 진행하고 있습니다.",
   "home.research.supernovae": {
     "text": "초신성",
     "context": "index.html #research: keyword tag (short)"
@@ -315,6 +315,15 @@
     "text": "탐색기 열기",
     "context": "index.html #research: button"
   },
+  "home.notebook.one-absorption-line-or-two": "흡수선이 하나일까요, 둘일까요?",
+  "home.notebook.two-clouds-moving-at-different-velocities": "속도가 다른 두 가스 구름은 스펙트럼에 두 개의 골을 만들 수 있습니다. 분해능이 낮으면 둘이 겹쳐 보입니다. 이 예시 모형에서 분해능을 바꿔 보세요.",
+  "home.notebook.resolving-power": "분해능",
+  "home.notebook.what-does-44-mean": "44%는 무슨 뜻일까요?",
+  "home.notebook.imagine-looking-through-a-galaxy-group": "서로 다른 100개의 시선을 따라 은하군을 관측한다고 가정해 봅시다. 피복률이 44%라면 약 44개의 시선에서 O VI가 검출됩니다. 이는 이 이온이 얼마나 자주 보이는지를 알려 줍니다. 산소의 총질량을 측정하는 것은 별개의 문제입니다.",
+  "home.notebook.questions-i-m-pursuing": "연구 중인 질문",
+  "home.notebook.can-mg-ii-distinguish-gas-in": "Mg II로 회전하는 원반의 가스와 은하풍을 구별할 수 있을까요?",
+  "home.notebook.how-far-from-a-galaxy-can": "은하에서 얼마나 멀리까지 별과 함께 회전하는 가스를 볼 수 있을까요?",
+  "home.notebook.why-is-o-vi-so-rare": "모의 은하군에서는 왜 O VI가 이렇게 드물까요?",
   "home.past-projects.earlier-research": {
     "text": "이전 연구",
     "context": "index.html #past-projects: section heading"
@@ -499,6 +508,7 @@
     "text": "논문 및 초록",
     "context": "index.html #publications: section heading"
   },
+  "home.publications.peer-reviewed-articles": "동료 심사 논문",
   "home.publications.first-author": {
     "text": "제1저자",
     "context": "index.html #publications: span"
@@ -515,10 +525,12 @@
     "text": "공저자",
     "context": "index.html #publications: span"
   },
+  "home.publications.white-papers-and-preprints": "백서와 사전 공개 논문",
   "home.publications.second-author": {
     "text": "제2저자",
     "context": "index.html #publications: span"
   },
+  "home.publications.conference-abstracts": "학회 발표 초록",
   "home.publications.show-all-publications": {
     "text": "모든 논문 보기",
     "context": "index.html #publications: button"
@@ -711,6 +723,9 @@
     "text": "<strong>기관:</strong> Arizona State University | <strong>학과:</strong> School of Earth and Space Exploration (SESE)",
     "context": "index.html #timeline: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
+  "home.timeline.semester-spring-2026": {
+    "text": "<strong>학기:</strong> 2026년 봄"
+  },
   "home.timeline.ast-121-introduction-to-astronomy-laboratory": {
     "text": "AST 121: 천문학 입문 실험",
     "context": "index.html #timeline: card / sub-section heading"
@@ -751,22 +766,9 @@
     "text": "천체사진",
     "context": "index.html #personal-interests: span"
   },
-  "home.personal-interests.outside-of-my-academic-life-i": {
-    "text": "연구 외에도 저에게 활력과 영감을 주는 다양한 관심사가 있습니다. 가장 좋아하는 취미 중 하나는 체스입니다. chess.com에서 체스를 두신다면 언제든 반갑게 함께하고 싶습니다. 제 아이디는 <a href=\"https://www.chess.com/member/voyager972\" target=\"_blank\" rel=\"noopener\">Voyager972</a>입니다. 독서도 무척 좋아하며, 특히 대중 과학서와 논픽션을 즐겨 읽습니다.",
-    "context": "index.html #personal-interests: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
-  },
-  "home.personal-interests.i-have-a-keen-interest-in": {
-    "text": "지정학과 지리에도 관심이 많습니다. 음악과 노래도 제 삶에서 큰 부분을 차지하며, 특히 가잘, 수피 음악, 옛 힌디 노래를 즐겨 듣습니다.",
-    "context": "index.html #personal-interests: paragraph"
-  },
-  "home.personal-interests.i-am-also-interested-in-astrophotography": {
-    "text": "천체사진에도 관심이 있어 밤하늘의 아름다움을 담아 보고 싶습니다. 아직 원하는 만큼 활발히 하지는 못했지만, 앞으로 꼭 키워 가고 싶은 목표입니다.",
-    "context": "index.html #personal-interests: paragraph"
-  },
-  "home.personal-interests.thank-you-for-visiting-my-page": {
-    "text": "제 페이지를 방문해 주셔서 감사합니다. 관심사가 비슷하거나 그냥 인사를 나누고 싶으시다면 편하게 연락 주세요.",
-    "context": "index.html #personal-interests: paragraph"
-  },
+  "home.personal-interests.i-play-chess-as-voyager972-on": "Chess.com에서 <a href=\"https://www.chess.com/member/voyager972\">Voyager972</a>라는 이름으로 체스를 둡니다. 대국을 신청해 주세요!",
+  "home.personal-interests.i-enjoy-singing-and-listening-to": "노래 부르기를 좋아하고 가잘과 수피 음악, 오래된 힌디어 노래를 즐겨 듣습니다. 대중 과학서와 논픽션을 읽으며 지리와 지정학에도 관심이 많습니다.",
+  "home.personal-interests.i-d-like-to-spend-more": "밤하늘을 촬영하는 데 더 많은 시간을 보내고 싶습니다.",
   "home.contact.get-in-touch": {
     "text": "연락하기",
     "context": "index.html #contact: section heading"
@@ -798,6 +800,10 @@
   "common.footer.2026-tanmay-singh-designed-by-bootstrapmade": {
     "text": "&copy; <span id=\"year\">2026</span> Tanmay Singh. <a href=\"https://bootstrapmade.com/\" target=\"_blank\" rel=\"noopener\">BootstrapMade</a> 디자인을 바탕으로 천체물리학 맞춤 인터페이스를 더했습니다.",
     "context": "index.html #footer: paragraph; useful-links.html #footer: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
+  },
+  "home.liquid-nav.sections": {
+    "text": "섹션",
+    "context": "index.html #head: browser tab / search result title; index.html #head: link-preview title; index.html #head: link-preview title (X/Twitter)"
   },
   "home.page.back-to-top": {
     "text": "맨 위로",
@@ -1124,7 +1130,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.how-to-make-an-astrophysicist-a": {
-    "text": "<a href=\"https://www.howtobecomeanastronomer.com\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>: 천문학 자료와 기회를 풍부하게 모아 둔 웹사이트",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/\" target=\"_blank\" rel=\"noopener\">How to make an Astrophysicist</a>: 천문학 자료와 기회를 풍부하게 모아 둔 웹사이트",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.you-and-your-research-article-youtube": {
@@ -1132,11 +1138,11 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.astronomy-in-everyday-life-iau": {
-    "text": "<a href=\"https://www.iau.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>: IAU",
+    "text": "<a href=\"https://iauarchive.eso.org/public/themes/astronomy_in_everyday_life/\" target=\"_blank\" rel=\"noopener\">Astronomy in Everyday Life</a>: IAU",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.why-is-astronomy-important-ask-a": {
-    "text": "<a href=\"https://www.space.com/11558-why-astronomy-important.html\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>: Ask a Spaceman!, Paul M. Sutter",
+    "text": "<a href=\"https://www.space.com/why-astronomy-is-important-today\" target=\"_blank\" rel=\"noopener\">Why is astronomy important?</a>: Ask a Spaceman!, Paul M. Sutter",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.astronomy-in-our-daily-lives-canadian": {
@@ -1148,7 +1154,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.sleeping-under-stars-planets-suggested-by": {
-    "text": "<a href=\"https://www.sleepingunderstars.com\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>: (Payton &amp; Michelle Bass 추천)",
+    "text": "<a href=\"https://naplab.com/guides/sleeping-under-stars-planets/\" target=\"_blank\" rel=\"noopener\">Sleeping Under Stars &amp; Planets</a>: (Payton &amp; Michelle Bass 추천)",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.how-to-send-and-reply-to": {
@@ -1172,15 +1178,15 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.questions-to-ask-as-a-prospective": {
-    "text": "<a href=\"https://www.caltech.edu/about/news/questions-ask-prospective-graduate-student-45306\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>: Ryan Rubenzahl, Caltech",
+    "text": "<a href=\"https://rrubenza.github.io/blog/grad_questions.html\" target=\"_blank\" rel=\"noopener\">Questions to Ask as a Prospective Graduate Student</a>: Ryan Rubenzahl, Caltech",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.ph-d-admission-series-lilian-horin": {
-    "text": "<a href=\"https://www.lilianhorin.com/\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>: Lilian Horin, Harvard",
+    "text": "<a href=\"https://www.lillianhorin.com/phd-life\" target=\"_blank\" rel=\"noopener\">Ph.D. Admission Series</a>: Lillian Horin, Harvard",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.ph-d-guide-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>: Astrophysics Girl",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/phd-guide/\" target=\"_blank\" rel=\"noopener\">Ph.D. Guide</a>: Astrophysics Girl",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.honest-advice-for-the-astronomy-grad": {
@@ -1196,7 +1202,7 @@
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.funded-masters-programmes-astrophysics-girl": {
-    "text": "<a href=\"https://astrophysicsgirl.com\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>: Astrophysics Girl",
+    "text": "<a href=\"https://astrophysicsgirl.wordpress.com/funded-masters-programmes/\" target=\"_blank\" rel=\"noopener\">Funded Masters Programmes</a>: Astrophysics Girl",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
   "links.page.all-about-phd-applications-lucy-lai": {
@@ -1259,6 +1265,9 @@
     "text": "<a href=\"https://www.grammarly.com\" target=\"_blank\" rel=\"noopener\">Grammarly</a>: 온라인 영어 문법 검사기(기본 버전 무료).",
     "context": "useful-links.html #page: paragraph; HTML fragment: keep every tag and attribute exactly, move them with the words they wrap"
   },
+  "js.zoom_in": "확대",
+  "js.zoom_out": "축소",
+  "js.close": "닫기",
   "ui.language": {
     "text": "언어",
     "context": "language picker button label (screen readers; the visible label is the current language's own name)"
@@ -1295,6 +1304,7 @@
     "text": "테마: {current}. {next} 테마로 전환.",
     "context": "theme button screen-reader label and tooltip; {current} is the theme in use, {next} the one a press switches to; keep both placeholders"
   },
+  "js.motion_system": "시스템에서 이미 동작 줄이기를 요청하고 있습니다.",
   "js.read_more": {
     "text": "더 보기",
     "context": "button that expands a shortened research card (phones)"
@@ -1371,6 +1381,7 @@
     "text": "이메일 주소를 확인하는 중...",
     "context": "contact form status while checking the address"
   },
+  "js.form_sending": "보내는 중…",
   "js.form_domain": {
     "text": "이 이메일 도메인은 존재하지 않거나 메일을 받지 않는 것 같습니다. 주소를 확인해 주세요.",
     "context": "contact form validation message"
@@ -1398,14 +1409,5 @@
   "js.form_offline": {
     "text": "전송되지 않았습니다. 인터넷 연결을 확인하시거나 {email}로 이메일을 보내 주세요.",
     "context": "contact form error; keep {email}"
-  },
-  "js.motion_system": "시스템에서 이미 동작 줄이기를 요청하고 있습니다.",
-  "js.form_sending": "보내는 중…",
-  "home.liquid-nav.sections": {
-    "text": "섹션",
-    "context": "index.html #head: browser tab / search result title; index.html #head: link-preview title; index.html #head: link-preview title (X/Twitter)"
-  },
-  "home.home.spring-2026": {"text": "2026년 봄"},
-  "home.timeline.semester-spring-2026": {"text": "<strong>학기:</strong> 2026년 봄"},
-  "home.home.work-on-o-vi-in-galaxy": {"text": "은하군의 O VI에 관한 연구가 <a href=\"https://doi.org/10.3847/1538-4357/ae632b\" target=\"_blank\" rel=\"noopener\">ApJ</a>에 게재되었습니다"}
+  }
 }
