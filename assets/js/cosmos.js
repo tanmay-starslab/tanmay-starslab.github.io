@@ -28,7 +28,7 @@
 
    ?seed=12345 reproduces a sky exactly. Reduced motion (OS setting or the
    page's toggle) gets the same random sky and one still frame of the merger. */
-(function () {
+(window.__whenNight || function (init) { init(); })(function () {
   "use strict";
 
   var skyHost = document.getElementById("galaxy-canvas");
@@ -334,7 +334,7 @@
     return [Math.sin(inc) * Math.cos(node), Math.sin(inc) * Math.sin(node), Math.cos(inc)];
   }
 
-  function newEncounter(deferCatchUp) {
+  function newEncounter() {
     var r = rng;
     var q = range(r, 0.3, 1), rp = range(r, 0.9, 1.6), M = 1 + q;
     var pro1 = r() < 0.7, pro2 = r() < 0.6;
@@ -366,7 +366,6 @@
       count: (encounter ? encounter.count : 0) + 1
     };
     simT = 0; mergedFor = 0; settledFor = 0;
-    if (!deferCatchUp) advance(encounter.join, 0.03);
   }
 
   // Leapfrog (kick-drift-kick). Cores feel each other, plus a drag on their
@@ -416,7 +415,6 @@
     if (sep < 0.25) mergedFor += dt; else mergedFor = 0;
     if (mergedFor > 3) settledFor += dt;
   }
-  function advance(T, dt) { for (var t = 0; t < T; t += dt) step(Math.min(dt, T - t)); }
 
   // ---- drawing ------------------------------------------------------------
   var W = 0, H = 0, dpr = 1, S = 1, cx = 0, cy = 0, textBox = null, heroBottom = 0;
@@ -587,7 +585,13 @@
     // Merged and settled: fade the remnant out and bring in a new encounter.
     if (settledFor > 14 || simT > 70) fadeDir = -1;
     fade = Math.max(0, Math.min(1, fade + fadeDir * dtMs / 1600));
-    if (fadeDir < 0 && fade === 0) { newEncounter(); fadeDir = 1; measure(); }
+    if (fadeDir < 0 && fade === 0) {
+      // The old pair has faded out. Yield while seeding its successor, just
+      // as on first load, instead of doing hundreds of steps in this frame.
+      booted = false;
+      whenIdle(prepareEncounter);
+      return;
+    }
 
     var scrollFade = Math.max(0.22, 1 - window.scrollY / (H * 1.1));
     if (copyEl && (window.scrollY !== frame.lastY)) { frame.lastY = window.scrollY; measure(); }
@@ -661,37 +665,38 @@
     fade = 1; for (var i = 0; i < 3; i++) draw(1);   // three passes so the trail fill does not dim it
   }
 
-  // ---- boot ---------------------------------------------------------------------
-  // Not at script time: after the first paint, when the browser is idle (see
-  // __whenIdle in perf-tier.js). The sky raster and the merger's catch-up
-  // simulation (advance() to the join time) are the two biggest blocks of
-  // main-thread work this page does at load, so they are split across idle
-  // slots rather than run as one long task. Until the sky is drawn the photograph
-  // shows, and the merger fades in from zero as it always did, so the only
-  // visible difference is when, not what.
+  // ---- boot and subsequent encounters ---------------------------------------
   var whenIdle = window.__whenIdle || function (fn) { fn(); };
   var skyDrawn = false;
   whenIdle(function () {
-    drawSky(); skyDrawn = true;
-    whenIdle(function () {
-      layout();
-      newEncounter(true);
-      // The catch-up to the join time is hundreds of N-body steps: measured
-      // as a single ~300ms task on a 4x-throttled CPU. Run it in slices of a
-      // few milliseconds instead, with exactly advance()'s step sequence, so
-      // the encounter we arrive at is the same one, without the long task.
-      var T = encounter.join, t = 0;
-      (function slice() {
-        var until = performance.now() + 8;
-        while (t < T && performance.now() < until) { step(Math.min(0.03, T - t)); t += 0.03; }
-        if (t < T) { whenIdle(slice); return; }
-        measure();
-        booted = true;
-        if (frozen) { stillFrame(); }
-        else { fade = 0; fadeDir = 1; start(); if (!heroNear) { fade = 1; restFrame(); } }
-      })();
-    });
+    drawSky();
+    skyDrawn = true;
+    whenIdle(prepareEncounter);
   });
+
+  function prepareEncounter() {
+    newEncounter();
+    // Keep the exact leapfrog sequence, but return control to the browser
+    // between chunks. No frame or click may use a partially advanced pair.
+    var T = encounter.join, t = 0;
+    function slice() {
+      var until = performance.now() + 8;
+      while (t < T && performance.now() < until) {
+        step(Math.min(0.03, T - t));
+        t += 0.03;
+      }
+      if (t < T) { whenIdle(slice); return; }
+      if (W !== window.innerWidth || H !== window.innerHeight) layout();
+      else measure();
+      booted = true;
+      if (frozen) { stillFrame(); return; }
+      fade = 0;
+      fadeDir = 1;
+      if (!heroNear) { fade = 1; restFrame(); }
+      start();
+    }
+    slice();
+  }
 
   var resizeTimer = 0;
   window.addEventListener("resize", function () {
@@ -727,13 +732,13 @@
   }
 
   window.addEventListener("pointermove", function (e) {
-    if (frozen || COARSE) return;
+    if (!booted || frozen || COARSE || daylight()) return;
     aim.yaw = (e.clientX / W - 0.5) * 0.5;
     aim.pitch = (e.clientY / H - 0.5) * 0.32;
   }, { passive: true });
 
   document.addEventListener("click", function (e) {
-    if (frozen || !isEmptySky(e)) return;
+    if (!booted || frozen || daylight() || !isEmptySky(e)) return;
     dropDwarf(e.clientX, e.clientY);
     hideHint();
   });
@@ -825,4 +830,4 @@
   function onRM() { frozen = motionOff(); if (frozen) hideHint(); if (!booted) return; if (frozen) stillFrame(); else start(); }
   if (typeof rmQuery.addEventListener === "function") rmQuery.addEventListener("change", onRM);
   else if (typeof rmQuery.addListener === "function") rmQuery.addListener(onRM);
-})();
+});

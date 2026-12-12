@@ -12,7 +12,7 @@
    between. Emission is additive light, so screen is the physically correct
    operator and — unlike source-over with a partial alpha — it can never
    subtract light from the star photograph underneath. */
-(function () {
+(window.__whenNight || function (init) { init(); })(function () {
   "use strict";
 
   var rm = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -479,7 +479,14 @@
     rafId = window.requestAnimationFrame(render);
   }
 
+  function syncTheme() {
+    if (document.documentElement.getAttribute("data-theme") === "light") pause();
+    else start();
+  }
+  window.addEventListener("themechange", syncTheme);
+
   function start() {
+    if (document.documentElement.getAttribute("data-theme") === "light") return;
     if (!running || !visible || !shown || dead || rafId) return;
     rafId = window.requestAnimationFrame(render);
   }
@@ -511,6 +518,7 @@
     running = false;
     pause();
     hide();
+    window.removeEventListener("themechange", syncTheme);
     window.removeEventListener("resize", resize);
     window.removeEventListener("pointermove", onPointer);
     if (ro) { ro.disconnect(); ro = null; }
@@ -578,4 +586,4 @@
 
   start();
   });
-})();
+});

@@ -169,6 +169,19 @@
     } catch (e) {}
   };
 
+  // Light hides every sky layer. Wait for the first night theme before
+  // allocating canvases, seeding the simulation or compiling its shader.
+  // Event listeners run in registration order, so cosmos still seeds the field.
+  window.__whenNight = function (init) {
+    function checkTheme() {
+      if (document.documentElement.getAttribute("data-theme") === "light") return;
+      window.removeEventListener("themechange", checkTheme);
+      init();
+    }
+    window.addEventListener("themechange", checkTheme);
+    checkTheme();
+  };
+
   /* AFTER FIRST PAINT, WHEN IDLE — the start gate for the heavy layers.
 
      cosmos.js (the sky raster and the merger's catch-up simulation) and

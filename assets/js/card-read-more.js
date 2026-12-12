@@ -82,13 +82,16 @@
   // cards are left alone.
   function measure() {
     if (!phone.matches) return;
-    items.forEach(function (it) {
-      if (it.text.classList.contains("is-open")) return;
-      it.text.classList.remove("is-short");
+    // Clamp all candidates, measure in one layout pass, then apply results.
+    var closed = items.filter(function (it) { return !it.text.classList.contains("is-open"); });
+    closed.forEach(function (it) { it.text.classList.remove("is-short"); });
+    var short = closed.map(function (it) {
       var line = parseFloat(getComputedStyle(it.text).lineHeight) || 26;
-      var short = it.text.scrollHeight - it.text.clientHeight <= line * 2 + 2;
-      it.text.classList.toggle("is-short", short);
-      it.btn.hidden = short;
+      return it.text.scrollHeight - it.text.clientHeight <= line * 2 + 2;
+    });
+    closed.forEach(function (it, i) {
+      it.text.classList.toggle("is-short", short[i]);
+      it.btn.hidden = short[i];
     });
   }
 

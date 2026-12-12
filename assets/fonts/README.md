@@ -32,3 +32,8 @@ Satoshi 0 · Instrument Serif 0 · Instrument Sans 0 · Newsreader 0 · Spectral
 `unicode-range`; upstream coverage is not served-subset coverage.
 `--layout-features='*'` is load-bearing — pyftsubset's default retain-list
 drops `tnum`, `onum`, `smcp` and every stylistic set.
+
+**Common glyphs.** Run `python3 tools/subset_fonts.py` with `fonttools[woff]`
+installed to regenerate the five `*-common.woff2` files. The script checks
+the ranges in `snapfolio-astro.css` against the source fonts. Keep the
+originals for extended text and the common files for the initial page load.
