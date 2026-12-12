@@ -226,13 +226,15 @@
       scrollTrigger: {
         trigger: section,
         pin: true,
+        // Switching to fixed positioning at the pin boundaries shifts the
+        // whole section. Keep it in flow and pin with a transform instead.
+        pinType: "transform",
         scrub: 1,
         // end is a FUNCTION so invalidateOnRefresh can re-measure after a
         // resize or a late font load; a number captured at setup time pins for
         // the wrong distance the moment anything reflows.
         end: function () { return "+=" + travel(); },
-        invalidateOnRefresh: true,
-        anticipatePin: 1
+        invalidateOnRefresh: true
       }
     });
 
@@ -367,8 +369,9 @@
   window.addEventListener("load", function () { window.ScrollTrigger.refresh(); });
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(function () {
-      window.ScrollTrigger.refresh();
+      // Splitting the heading above Research changes the pin's start offset.
       riseHeadings();
+      window.ScrollTrigger.refresh();
     });
   } else {
     riseHeadings();
