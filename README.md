@@ -16,6 +16,14 @@ The live site is a custom one-page academic astrophysics portfolio adapted from 
 - `images/project-site.webp`, `images/project-solar.webp`, `images/project-waves.webp` - project-card visual textures.
 - `files/cv.pdf` - linked CV.
 
+## Shared styles
+
+Edit `assets/css/snapfolio-astro.css`, `light-theme.css` or `dark-theme.css`,
+then run `python3 tools/build_css.py` before previewing. Commit the generated
+`assets/css/site.css` alongside the sources. Both pages use this compact
+stylesheet in every language. The [font notes](assets/fonts/README.md)
+cover rebuilding the common glyph files when changing the typefaces.
+
 ## Local Preview
 
 From the repository root:

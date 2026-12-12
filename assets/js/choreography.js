@@ -46,12 +46,13 @@
   // and that is precisely when no scroll callback runs. 0.90 per frame reaches
   // zero in about a second at 60fps, which is roughly how long a flick reads as
   // still moving.
-  g.ticker.add(function () {
-    if (cam.trail > 0) {
-      cam.trail *= 0.90;
-      if (cam.trail < 0.002) cam.trail = 0;
+  function decayTrail() {
+    cam.trail *= 0.90;
+    if (cam.trail < 0.002) {
+      cam.trail = 0;
+      g.ticker.remove(decayTrail);
     }
-  });
+  }
 
   var mm = g.matchMedia();
 
@@ -98,7 +99,10 @@
         // moving, so "flick and it streaks, stop and it settles" was half a
         // feature. The decay below is what makes the second half true.
         var v = Math.min(Math.abs(self.getVelocity()) / 2400, 1);
-        if (v > cam.trail) cam.trail = v;
+        if (v > cam.trail) {
+          if (!cam.trail) g.ticker.add(decayTrail);
+          cam.trail = v;
+        }
       }
     }
   })

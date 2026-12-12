@@ -11,10 +11,21 @@
  * background. prefers-reduced-motion: no ambient motion, no droplets or ripples, instant moves. Without WebGL, or
  * after a lost context, a plain CSS drop (.ln-drop) takes over.
  */
-(function () {
+(function initNav() {
   "use strict";
   var nav = document.getElementById("liquid-nav");
   if (!nav) return;
+  // CSS owns the breakpoints. Most screens use the drawer or sidebar,
+  // so wait for the pill to acquire a box before creating a WebGL context.
+  if (!nav.offsetWidth && "ResizeObserver" in window) {
+    var watch = new ResizeObserver(function () {
+      if (!nav.offsetWidth) return;
+      watch.disconnect();
+      initNav();
+    });
+    watch.observe(nav);
+    return;
+  }
   var pill = nav.querySelector(".ln-pill");
   var items = Array.prototype.slice.call(nav.querySelectorAll(".ln-item"));
   var canvas = nav.querySelector(".ln-canvas");

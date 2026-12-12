@@ -233,57 +233,75 @@
   // at all. ANCHOR is the same 220px line the old code used, just expressed in
   // the coordinate space that survives `position: fixed`.
   const ANCHOR = 220;
-  function navmenuScrollspy() {
+  const sections = Array.from(navLinks, link => ({
+    link, section: document.getElementById(link.hash.slice(1))
+  }));
+  let currentLink;
+  function sectionAtAnchor() {
     let best = null, bestTop = -Infinity;
-    navLinks.forEach((link) => {
-      const section = document.querySelector(link.hash);
-      if (!section) { link.classList.remove("active"); return; }
+    for (const { link, section } of sections) {
+      if (!section) continue;
       const rect = section.getBoundingClientRect();
-      // A pinned section and the one after it can both straddle the anchor for
-      // a frame, so take the lowest section whose top is still above it rather
-      // than lighting both.
+      // During pinning two sections can straddle the anchor. Take the lower one.
       if (rect.top <= ANCHOR && rect.bottom > ANCHOR && rect.top > bestTop) {
-        best = link; bestTop = rect.top;
+        best = link;
+        bestTop = rect.top;
       }
-      link.classList.remove("active");
-      link.removeAttribute("aria-current");
-    });
-    // Above the first section nothing is active, which is correct: the reader
-    // is in the hero, and the hero's own entry claims it on its own terms.
-    // aria-current tells a screen reader what the highlight tells the eye.
-    if (best) { best.classList.add("active"); best.setAttribute("aria-current", "location"); }
+    }
+    return best;
   }
 
+  function highlight(link) {
+    // The glass indicator observes these classes. Rewriting the same active
+    // link would wake it and force another layout on every scroll frame.
+    if (currentLink === link) return;
+    currentLink = link;
+    navLinks.forEach(item => {
+      item.classList.toggle("active", item === link);
+      if (item === link) item.setAttribute("aria-current", "location");
+      else item.removeAttribute("aria-current");
+    });
+  }
+
+  let lastOutside;
   function updateTimelineFill() {
     if (!timeline) return;
     const rect = timeline.getBoundingClientRect();
-    const viewportAnchor = window.innerHeight * 0.58;
-    const total = rect.height - window.innerHeight * 0.18;
-    const progress = Math.min(1, Math.max(0, (viewportAnchor - rect.top) / Math.max(total, 1)));
+    const height = window.innerHeight;
+    const total = Math.max(rect.height - height * 0.18, 1);
+    const progress = Math.min(1, Math.max(0, (height * 0.58 - rect.top) / total));
+    // Beyond either end all items have the same state. Apply it once, even
+    // on a jump that skips the whole timeline.
+    const below = rect.top >= height * 0.62;
+    const above = rect.bottom <= height * 0.22;
+    if ((below || above) && progress === lastOutside) return;
+    lastOutside = below || above ? progress : null;
+    const bounds = below || above ? null : Array.from(timelineItems, item => item.getBoundingClientRect());
     timeline.style.setProperty("--timeline-progress", `${(progress * 100).toFixed(2)}%`);
-
-    timelineItems.forEach((item) => {
-      const itemRect = item.getBoundingClientRect();
-      const active = itemRect.top < window.innerHeight * 0.62 && itemRect.bottom > window.innerHeight * 0.22;
-      const past = itemRect.top < window.innerHeight * 0.48;
+    timelineItems.forEach((item, i) => {
+      const active = !!bounds && bounds[i].top < height * 0.62 && bounds[i].bottom > height * 0.22;
+      const past = bounds ? bounds[i].top < height * 0.48 : above;
       item.classList.toggle("is-active", active);
       item.classList.toggle("is-past", past || active);
     });
   }
 
-  window.addEventListener("load", () => {
-    toggleScrollTop();
-    navmenuScrollspy();
+  let scrollQueued = false;
+  function syncScrollState() {
+    scrollQueued = false;
+    const best = sectionAtAnchor();
     updateTimelineFill();
-  });
-
-  document.addEventListener("scroll", () => {
+    highlight(best);
     toggleScrollTop();
-    navmenuScrollspy();
-    updateTimelineFill();
-  }, { passive: true });
-
-  window.addEventListener("resize", updateTimelineFill, { passive: true });
+  }
+  function queueScrollState() {
+    if (scrollQueued) return;
+    scrollQueued = true;
+    window.requestAnimationFrame(syncScrollState);
+  }
+  window.addEventListener("load", queueScrollState);
+  document.addEventListener("scroll", queueScrollState, { passive: true });
+  window.addEventListener("resize", queueScrollState, { passive: true });
 
   const revealItems = document.querySelectorAll(".reveal");
 
@@ -291,53 +309,29 @@
     revealItems.forEach((item) => item.classList.add("is-visible"));
     window.__revealReady = true;
   } else {
+    // Observe once, then retire each target. The horizontal research cards
+    // used to reveal together on vertical entry, including the clipped ones.
+    const grid = document.querySelector("#research .research-grid");
+    function reveal(item) {
+      item.classList.add("is-visible");
+      revealObserver.unobserve(item);
+    }
     const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          revealObserver.unobserve(entry.target);
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        if (target === grid) {
+          if (document.documentElement.classList.contains("rail-ready")) {
+            grid.querySelectorAll(".reveal").forEach(reveal);
+          }
+        } else {
+          reveal(target);
         }
       });
     }, { threshold: 0.12 });
 
-    revealItems.forEach((item) => revealObserver.observe(item));
-    // Tells the inline watchdog the reveal system is live, so it leaves the
-    // html.js-reveal gate armed.
+    revealItems.forEach(item => revealObserver.observe(item));
+    if (grid) revealObserver.observe(grid);
     window.__revealReady = true;
-
-    // syncRevealVisibility reads getBoundingClientRect on every .reveal node,
-    // which forces synchronous layout. Unthrottled on scroll that ran once per
-    // scroll event; now it runs at most once per frame, and the listeners
-    // remove themselves as soon as every node is visible.
-    let syncQueued = false;
-    const pending = new Set(revealItems);
-    function releaseSync() {
-      document.removeEventListener("scroll", queueSync);
-      window.removeEventListener("resize", queueSync);
-      window.removeEventListener("load", queueSync);
-    }
-    function runSync() {
-      syncQueued = false;
-      pending.forEach((item) => {
-        if (item.classList.contains("is-visible")) { pending.delete(item); return; }
-        const rect = item.getBoundingClientRect();
-        if (rect.top < window.innerHeight * 0.92 && rect.bottom > window.innerHeight * 0.04) {
-          item.classList.add("is-visible");
-          pending.delete(item);
-        }
-      });
-      if (pending.size === 0) releaseSync();
-    }
-    function queueSync() {
-      if (syncQueued) return;
-      syncQueued = true;
-      window.requestAnimationFrame(runSync);
-    }
-    window.addEventListener("load", queueSync);
-    document.addEventListener("scroll", queueSync, { passive: true });
-    window.addEventListener("resize", queueSync, { passive: true });
-    window.setTimeout(queueSync, 120);
-    window.setTimeout(queueSync, 600);
   }
 
   const root = document.documentElement;

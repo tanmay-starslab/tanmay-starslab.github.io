@@ -17,7 +17,7 @@
    canvas is cleared and left alone once it has stopped. Reduced motion (the OS
    setting or the page's own toggle, which reloads) skips the layer entirely:
    it exists only as a response to motion. */
-(function () {
+(window.__whenNight || function (init) { init(); })(function () {
   "use strict";
 
   var root = document.documentElement;
@@ -168,6 +168,14 @@
   function start() { if (!rafId && armed && !document.hidden && root.getAttribute("data-theme") !== "light") rafId = window.requestAnimationFrame(frame); }
 
   layout();
+  window.addEventListener("themechange", function () {
+    lastY = window.scrollY;
+    if (root.getAttribute("data-theme") !== "light") return;
+    if (rafId) window.cancelAnimationFrame(rafId);
+    rafId = prev = warp = vel = 0;
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  });
   window.addEventListener("scroll", start, { passive: true });
   window.addEventListener("resize", function () { layout(); draw(); }, { passive: true });
   document.addEventListener("visibilitychange", function () {
@@ -179,4 +187,4 @@
   // the visitor flying anywhere. Only scrolls after the page has settled count.
   function arm() { window.setTimeout(function () { lastY = window.scrollY; armed = true; }, 400); }
   if (document.readyState === "complete") arm(); else window.addEventListener("load", arm);
-})();
+});
