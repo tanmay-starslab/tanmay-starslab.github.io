@@ -46,62 +46,6 @@
   const timeline = document.querySelector("[data-timeline]");
   const timelineItems = document.querySelectorAll(".timeline-item");
   const body = document.documentElement;
-  const introEvents = ["click", "wheel", "keydown", "touchstart"];
-  let introHoldTimer = null;
-  let introCompleteTimer = null;
-  let introSkipTimer = null;
-  const introSkipOptions = { capture: true, passive: false };
-
-  function bindIntroSkip() {
-    introEvents.forEach((eventName) => window.addEventListener(eventName, skipIntro, introSkipOptions));
-  }
-
-  function unbindIntroSkip() {
-    introEvents.forEach((eventName) => window.removeEventListener(eventName, skipIntro, true));
-  }
-
-  function completeIntro() {
-    if (!body || !body.classList.contains("intro-active")) return;
-    body.classList.remove("intro-active", "intro-hold", "intro-moving", "intro-skipped");
-    body.classList.add("intro-complete");
-    unbindIntroSkip();
-  }
-
-  function startIntroMove() {
-    if (!body || !body.classList.contains("intro-active")) return;
-    body.classList.remove("intro-hold");
-    body.classList.add("intro-moving");
-  }
-
-  function skipIntro(event) {
-    if (!body || !body.classList.contains("intro-active")) return;
-    if (event) {
-      if (event.cancelable) event.preventDefault();
-      event.stopPropagation();
-    }
-    window.clearTimeout(introHoldTimer);
-    window.clearTimeout(introCompleteTimer);
-    window.clearTimeout(introSkipTimer);
-    body.classList.remove("intro-hold");
-    body.classList.add("intro-moving", "intro-skipped");
-    introSkipTimer = window.setTimeout(completeIntro, window.innerWidth < 1200 ? 520 : 620);
-  }
-
-  if (body && body.classList.contains("intro-active")) {
-    if (reduceMotion) {
-      completeIntro();
-    } else if (window.innerWidth < 1200) {
-      introHoldTimer = window.setTimeout(startIntroMove, 460);
-      introCompleteTimer = window.setTimeout(completeIntro, 1320);
-      bindIntroSkip();
-    } else {
-      // 520 + 900 of travel. The old pair held 650 and ran 2000ms of transform,
-      // which is a long time to keep a reader in front of a rectangle.
-      introHoldTimer = window.setTimeout(startIntroMove, 520);
-      introCompleteTimer = window.setTimeout(completeIntro, 1480);
-      bindIntroSkip();
-    }
-  }
 
   if (year) {
     year.textContent = new Date().getFullYear();
@@ -299,6 +243,7 @@
     scrollQueued = true;
     window.requestAnimationFrame(syncScrollState);
   }
+  queueScrollState(); // Show the active section even while external assets are loading.
   window.addEventListener("load", queueScrollState);
   document.addEventListener("scroll", queueScrollState, { passive: true });
   window.addEventListener("resize", queueScrollState, { passive: true });
@@ -335,6 +280,7 @@
   }
 
   const root = document.documentElement;
+  const vignette = document.querySelector(".cosmic-vignette");
   const pointer = {
     x: window.innerWidth / 2,
     y: window.innerHeight / 2,
@@ -347,15 +293,18 @@
   let pointerQueued = false;
   function flushPointer() {
     pointerQueued = false;
+    if (!pointer.active || reduceMotion) return;
     const parallaxX = (pointer.x / window.innerWidth - 0.5) * 18;
     const parallaxY = (pointer.y / window.innerHeight - 0.5) * 18;
-    root.style.setProperty("--cursor-x", `${pointer.x}px`);
-    root.style.setProperty("--cursor-y", `${pointer.y}px`);
+    if (vignette && root.getAttribute("data-theme") !== "light") {
+      vignette.style.setProperty("--cursor-x", `${pointer.x}px`);
+      vignette.style.setProperty("--cursor-y", `${pointer.y}px`);
+    }
     root.style.setProperty("--parallax-x", parallaxX.toFixed(2));
     root.style.setProperty("--parallax-y", parallaxY.toFixed(2));
   }
   window.addEventListener("pointermove", (event) => {
-    if (reduceMotion) return;   // otherwise parallax jitters with easing off
+    if (reduceMotion || event.pointerType === "touch") return;
     pointer.x = event.clientX;
     pointer.y = event.clientY;
     pointer.active = true;
@@ -365,9 +314,8 @@
   }, { passive: true });
 
   document.documentElement.addEventListener("pointerleave", () => {
+    if (!pointer.active) return;
     pointer.active = false;
-    pointerQueued = true;   // swallow any frame already queued
-    window.requestAnimationFrame(() => { pointerQueued = false; });
     root.style.setProperty("--parallax-x", "0");
     root.style.setProperty("--parallax-y", "0");
   });
