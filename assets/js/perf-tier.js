@@ -245,4 +245,91 @@
       document.documentElement.setAttribute("data-gpu", softwareGL ? "software" : "hardware");
     }
   } catch (e) {}
+
+  // This deferred script follows the local controls and card sizing. Fetch
+  // optional effects only when their existing display rules can use them.
+  // Resolve against this script so / and every translated page share a cache.
+  var base = document.currentScript.src.replace(/[^/]+$/, "");
+  var home = !!document.getElementById("home");
+  var root = document.documentElement;
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  function motionAllowed() {
+    return !reduced.matches && !root.classList.contains("motion-off");
+  }
+
+  function load(src, ordered) {
+    var script = document.createElement("script");
+    script.async = !ordered;
+    script.src = src;
+    document.head.appendChild(script);
+  }
+
+  // The tablet bar is hidden on both phones and desktops. Let CSS decide
+  // when it appears, including after rotation, zoom and window resizing.
+  var nav = document.getElementById("liquid-nav");
+  if (nav) {
+    var loadNav = function () { load(base + "liquid-nav.js?v=2"); };
+    if (nav.offsetWidth || !("ResizeObserver" in window)) {
+      loadNav();
+    } else {
+      var watch = new ResizeObserver(function () {
+        if (!nav.offsetWidth) return;
+        watch.disconnect();
+        loadNav();
+      });
+      watch.observe(nav);
+    }
+  }
+
+  // Keep the still sky for reduced motion. The field needs the visit seed
+  // from cosmos, but neither should queue behind third-party scripts.
+  window.__whenNight(function () {
+    var sky = document.createElement("script");
+    sky.src = base + "cosmos.js?v=10";
+    if (home && tier.gl && !saveData && motionAllowed()) {
+      sky.onload = sky.onerror = function () {
+        // A deep link below the hero can skip the shader entirely.
+        var hero = document.getElementById("home");
+        function loadField() {
+          window.__whenNight(function () {
+            if (motionAllowed() && !tier.downgraded) load(base + "plate-field.js?v=7");
+          });
+        }
+        if (!("IntersectionObserver" in window)) return loadField();
+        var near = new IntersectionObserver(function (entries) {
+          if (!entries[entries.length - 1].isIntersecting) return;
+          near.disconnect();
+          loadField();
+        }, { rootMargin: "120px" });
+        near.observe(hero);
+      };
+    }
+    document.head.appendChild(sky);
+    if (home && tier.name !== "minimal" && motionAllowed()) load(base + "warp.js?v=6");
+  });
+
+  if (!home || !motionAllowed() || saveData) return;
+
+  // On narrow screens only the WebGL camera consumes the scroll timeline.
+  // Listen until first use so resizing or switching to night still works.
+  var wide = window.matchMedia("(min-width: 900px)");
+  function checkScrollEffects() {
+    if (!motionAllowed()) return;
+    if (!wide.matches && (!tier.gl || root.getAttribute("data-theme") === "light")) return;
+    window.removeEventListener("themechange", checkScrollEffects);
+    if (wide.removeEventListener) wide.removeEventListener("change", checkScrollEffects);
+    else if (wide.removeListener) wide.removeListener(checkScrollEffects);
+
+    // async=false on inserted classic scripts downloads in parallel and
+    // executes in insertion order without holding DOMContentLoaded.
+    var cdn = "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/";
+    load(cdn + "gsap.min.js", true);
+    load(cdn + "ScrollTrigger.min.js", true);
+    load(cdn + "SplitText.min.js", true);
+    load(base + "choreography.js?v=13", true);
+  }
+  window.addEventListener("themechange", checkScrollEffects);
+  if (wide.addEventListener) wide.addEventListener("change", checkScrollEffects);
+  else if (wide.addListener) wide.addListener(checkScrollEffects);
+  checkScrollEffects();
 })();

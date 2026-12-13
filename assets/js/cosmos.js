@@ -827,7 +827,7 @@
     shown = !document.hidden;
     if (shown) start();
   });
-  function onRM() { frozen = motionOff(); if (frozen) hideHint(); if (!booted) return; if (frozen) stillFrame(); else start(); }
+  function onRM() { frozen = motionOff() || stillSky || governed; if (frozen) hideHint(); if (!booted) return; if (frozen) stillFrame(); else start(); }
   if (typeof rmQuery.addEventListener === "function") rmQuery.addEventListener("change", onRM);
   else if (typeof rmQuery.addListener === "function") rmQuery.addListener(onRM);
 });

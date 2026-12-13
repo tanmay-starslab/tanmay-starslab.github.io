@@ -94,21 +94,19 @@
   * Adapted for Tanmay Singh's academic astrophysics website.
   ======================================================== -->
   <script>
-    /* The intro is progressive enhancement. The classes that hide page content
-       are added here by script rather than shipped in the HTML, so if scripting
-       is unavailable the page renders fully visible instead of blank. The
-       timeout is a failsafe for when snapfolio-astro.js is blocked or throws. */
+    /* Keep the first paint independent of the deferred scripts. */
     (function () {
       var el = document.documentElement;
+      try {
+        if (window.localStorage && localStorage.getItem("motion") === "off") el.classList.add("motion-off");
+      } catch (e) { /* blocked storage: motion stays on */ }
       el.classList.add("js-reveal");
       window.setTimeout(function () {
         if (!window.__revealReady) el.classList.remove("js-reveal");
       }, 800);
       try {
         if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-        try {
-          if (window.localStorage && localStorage.getItem("motion") === "off") return;
-        } catch (e) { /* blocked storage: motion stays on */ }
+        if (el.classList.contains("motion-off")) return;
         /* The arrival plays once per visit. Moving between this page and the
            home page reloads it; replaying the intro there swung the sidebar
            card to the middle of the screen and back on every click. */
@@ -119,12 +117,20 @@
         } catch (e) { /* blocked storage: fall back to the referrer test */ }
         var fromSite = document.referrer.indexOf(window.location.origin + "/") === 0;
         if (seen || fromSite || window.location.hash) return;
+        // Only the permanent desktop sidebar has an entrance. Use its short
+        // transition without trapping the first tap, scroll or keystroke.
+        if (!window.matchMedia("(min-width: 1200px)").matches) return;
         el.classList.add("intro-active", "intro-hold");
         window.setTimeout(function () {
           if (!el.classList.contains("intro-active")) return;
-          el.classList.remove("intro-active", "intro-hold", "intro-moving");
+          el.classList.remove("intro-hold");
+          el.classList.add("intro-moving", "intro-skipped");
+        }, 100);
+        window.setTimeout(function () {
+          if (!el.classList.contains("intro-active")) return;
+          el.classList.remove("intro-active", "intro-hold", "intro-moving", "intro-skipped");
           el.classList.add("intro-complete");
-        }, 2500);
+        }, 720);
       } catch (e) {
         el.classList.remove("intro-active", "intro-hold");
       }
@@ -210,7 +216,7 @@
   <main id="main" class="main useful-main">
     <section class="section useful-hero" aria-labelledby="useful-title">
       <div class="container">
-        <div class="section-heading reveal">
+        <div class="section-heading">
           <h1 id="useful-title">उपयोगी लिंक</h1>
           <p>पिछली वेबसाइट से लिए गए खगोलविज्ञान, खगोल भौतिकी, प्रोग्रामिंग, ग्रेजुएट स्कूल और व्यक्तिगत वेबसाइट से जुड़े संसाधनों का संग्रह।</p>
         </div>
@@ -383,15 +389,14 @@
 
   <a href="#main" class="scroll-top" aria-label="ऊपर जाएँ"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Deferred scripts execute in order. Decide the device budget before the sky starts. -->
-  <script src="/assets/js/perf-tier.js?v=6" defer></script>
   <script src="/assets/js/theme-toggle.js?v=5" defer></script>
-  <script src="/assets/js/snapfolio-astro.js?v=9" defer></script>
-  <script src="/assets/js/cosmos.js?v=9" defer></script>
+  <script src="/assets/js/snapfolio-astro.js?v=10" defer></script>
   <script src="/assets/js/liquid-glass.js?v=1" defer></script>
   <!-- i18n:script -->
   <script src="/assets/js/i18n.js?v=3" defer></script>
   <!-- /i18n:script -->
+  <!-- Load optional effects after controls and card sizing. -->
+  <script src="/assets/js/perf-tier.js?v=7" defer></script>
 </body>
 
 </html>
